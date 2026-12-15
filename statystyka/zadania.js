@@ -112,6 +112,32 @@ const G = {
       [0, 1].flatMap(i => [`${'AB'[i]} po sortowaniu: ${lista(W[i].slice(0, 4))} | ${lista(W[i].slice(4))}`, `${'AB'[i]}: mediana ${f(med(W[i]))}, Q1 = ${f(q[i][0])}, Q3 = ${f(q[i][1])}, IQR = ${f(I[i])}, Q = ${f(I[i] / 2)}`]).concat(`Mniejszy IQR ma ${A}, więc tam wyniki są stabilniejsze.`),
       { p: 'Max minus min to rozstęp, a nie IQR.', d: { W, I } });
   },
+  sredniaProsta() {
+    const k = r(2, 6), m = r(8, 25), d = miesz([-2 * k, -k, 0, k, 2 * k].map(x => m + x));
+    return mk(1, `Oblicz średnią arytmetyczną pięciu liczb.${dane(d)}`, f(m), [f(m + k), f(m - k), f(m * 5)],
+      [`Suma liczb: ${f(suma(d))}`, `Średnia: ${f(suma(d))} / 5 = ${f(m)}`], { d: { d, m } });
+  },
+  medianaProsta() {
+    const n = los([5, 6]), s = rosnaco(n, r(5, 30), 2, 9), a = miesz(s), m = med(s);
+    const bez = (a[(n - 1) >> 1] + a[n >> 1]) / 2;
+    const zle = [bez !== m ? bez : s[0], s[1], s[n - 2]].map(x => f(x));
+    return mk(1, `Oblicz medianę dla tych liczb.${dane(a)}`, f(m), zle,
+      [`Najpierw posortuj: ${lista(s)}`, n % 2 ? `Środkowa liczba to ${f(m)}` : `Średnia dwóch środkowych: (${f(s[2])} + ${f(s[3])}) / 2 = ${f(m)}`],
+      { p: 'Nie licz mediany z nieposortowanych danych.', d: { s, m } });
+  },
+  modaProsta() {
+    const b = rosnaco(4, r(2, 15), 2, 6), mo = b[r(0, 3)], a = miesz([...b, mo, mo]);
+    const zle = b.filter(x => x !== mo).slice(0, 3).map(x => f(x));
+    return mk(1, `Jaka jest moda (dominanta) w tym zestawie?${dane(a)}`, f(mo), zle,
+      [`Liczba ${f(mo)} występuje 3 razy, a każda inna tylko raz.`], { d: { a, mo } });
+  },
+  rozrzutPojecie() {
+    const m = r(20, 50), A = [m - 2, m - 1, m, m + 1, m + 2], B = [m - 12, m - 6, m, m + 6, m + 12];
+    const zam = Math.random() < .5, [Z1, Z2] = zam ? [B, A] : [A, B], ok = zam ? 'A' : 'B';
+    return mk(1, `Oba zestawy mają średnią ${m}. Który ma większy rozrzut?${tab(['Zestaw', 'Liczby'], [['A', lista(Z1)], ['B', lista(Z2)]])}`,
+      `Zestaw ${ok}`, [`Zestaw ${ok === 'A' ? 'B' : 'A'}`, 'Oba mają taki sam rozrzut', 'Nie da się ocenić'],
+      [`Rozstęp A = ${Z1[4] - Z1[0]}, rozstęp B = ${Z2[4] - Z2[0]}. Większy rozrzut ma zestaw ${ok}.`], { d: { ok } });
+  },
   kwartylPojecie() {
     const t = r(1, 3);
     if (t === 1) {

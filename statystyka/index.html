@@ -31,7 +31,7 @@ h3{font-size:15px;color:var(--szary);margin:22px 0 8px}
 .glowny{width:100%;background:var(--akcent);color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700;font-size:16px}
 .glowny:disabled{opacity:.35}
 .drugi{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px}
-.rzad{display:flex;gap:8px;margin-top:12px}.rzad>*{flex:1}
+.rzad{display:flex;gap:8px;margin-top:12px}.rzad>*{flex:1;min-width:0}
 .gora{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--szary);margin-bottom:8px}
 .gora button{border:0;background:none;color:var(--szary);font-weight:600;padding:8px 0}
 .postep{height:5px;background:var(--linia);border-radius:3px;overflow:hidden;margin-bottom:14px}.postep i{display:block;height:100%;background:var(--akcent)}
@@ -41,7 +41,7 @@ h3{font-size:15px;color:var(--szary);margin:22px 0 8px}
 table{border-collapse:collapse;width:100%;margin-top:12px;font-size:15px;font-weight:400;font-variant-numeric:tabular-nums}
 th{text-align:left;font-size:13px;color:var(--szary);font-weight:600}th,td{padding:7px 8px;border-bottom:1px solid var(--linia);vertical-align:top}
 .ramka{overflow-x:auto}
-.opcje{display:grid;gap:8px;margin-top:16px}
+.opcje{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:16px}
 .opcja{text-align:left;background:var(--karta);border:1.5px solid var(--linia);border-radius:12px;padding:13px 14px;min-height:50px;font-size:16px}
 .opcja.wyb{border-color:var(--akcent);background:var(--akcent-tlo)}
 .opcja.ok{border-color:var(--dobrze);background:var(--dobrze-tlo)}.opcja.zle{border-color:var(--zle);background:var(--zle-tlo)}
@@ -67,7 +67,7 @@ nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
 .sc-sek p{margin-bottom:8px;font-size:16px}.sc-sek p:last-child{margin-bottom:0}
 .sc-przyklad{background:var(--akcent-tlo);border-radius:10px;padding:10px 12px;font-size:15px;margin-top:8px}
 .kafelki{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
-.kaf{min-width:40px;min-height:44px;padding:6px 10px;border:1.5px solid var(--linia);border-radius:10px;background:var(--karta);font-weight:700;font-size:17px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;justify-content:center}
+.kaf{min-width:40px;max-width:100%;min-height:44px;padding:6px 10px;border:1.5px solid var(--linia);border-radius:10px;background:var(--karta);font-weight:700;font-size:17px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;justify-content:center;overflow-wrap:anywhere}
 .kaf.aktywny{border-color:var(--akcent);background:var(--akcent-tlo);color:var(--akcent)}
 .kaf.ok{border-color:var(--dobrze);background:var(--dobrze-tlo);color:var(--dobrze)}
 .kaf.przyc{border-color:var(--akcent);cursor:pointer}
@@ -163,15 +163,89 @@ function typyTematu(t){const a=[];for(let i=0;i<t.ile;i++)a.push(t.g[i%t.g.lengt
 const kaf=a=>a.map((x,i)=>`<span class="kaf ${x.c||''}" ${x.d!=null?`data-i="${x.d}"`:''}>${x.v}</span>`).join('');
 const ETAPY_SC=[
   {n:'Środek danych',pkt:10,kroki:[
-    {id:'srednia-wazona',tyt:'Średnia i średnia ważona',opis:'Na dole stoi suma wag.',wkrotce:1},
-    {id:'mediana',tyt:'Mediana',opis:'Sortowanie i środek.',wkrotce:1},
-    {id:'moda',tyt:'Moda',opis:'Najczęstsza wartość.',wkrotce:1},
-    {id:'ksztalt-srodek',tyt:'Średnia czy mediana?',opis:'Jedna skrajna wartość i skośność.',wkrotce:1}
+    {id:'srednia-wazona',tyt:'Średnia i średnia ważona',opis:'Na dole stoi suma wag.',temat:'sr',
+      lud:{t:['Zwykła średnia to suma liczb podzielona przez ich liczbę.','Gdy oceny lub godziny mają różną wagę, każdą liczbę mnożysz przez jej wagę.','Na końcu dzielisz przez sumę wag, a nie przez liczbę wierszy.'],p:'Ocena 4 (2 ECTS) i 5 (4 ECTS): (4·2 + 5·4) / (2 + 4) = 28 / 6 = 4,67.',
+        rys:f=>([
+          {k:[{v:'4 (2 ECTS)'},{v:'5 (4 ECTS)'}],m:'Dwa przedmioty o różnych wagach.'},
+          {k:[{v:'4·2 + 5·4 = 28',c:'aktywny'}],m:'Licznik: mnożysz każdą wartość przez jej wagę i dodajesz.'},
+          {k:[{v:'28 / (2+4) = 4,67',c:'ok'}],m:'Mianownik: dzielisz przez sumę wag (6), a nie przez 2.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Ocena 3 ma wagę 2 ECTS, a ocena 5 ma wagę 6 ECTS. Jaki jest licznik (suma x·w)?',opcje:[{t:'36',ok:1},{t:'8',ok:0},{t:'16',ok:0}],ok:'Dobrze. 3·2 + 5·6 = 6 + 30 = 36.',zle:'Pomnóż każdą ocenę przez jej wagę i dodaj wyniki.'},
+        {p:'Przez ile podzielisz 36, żeby dostać średnią ważoną?',opcje:[{t:'8 (suma wag)',ok:1},{t:'2 (liczba ocen)',ok:0}],ok:'Dobrze. 36 / (2 + 6) = 4,5.',zle:'Na dole zawsze stoi suma wag, czyli 2 + 6 = 8.'}
+      ]},
+      gen:()=>[Z.gen('sredniaProsta'),Z.gen('wazona'),Z.gen('wazona')]},
+    {id:'mediana',tyt:'Mediana',opis:'Sortowanie i środek.',temat:'ksz',
+      lud:{t:['Mediana to wartość środkowa, gdy dane są ustawione rosnąco.','Pierwszy krok to zawsze posortowanie liczb.','Przy nieparzystej liczbie danych bierzesz jedną środkową liczbę. Przy parzystej liczysz średnią dwóch środkowych.'],p:'Zarobki w zespole: 4000, 4500, 5000, 5200, 50000 zł. Mediana to 5000 zł.',
+        rys:f=>([
+          {k:[9,2,6,4,4].map(v=>({v})),m:'Liczby nieposortowane: 9, 2, 6, 4, 4.'},
+          {k:[2,4,4,6,9].map(v=>({v})),m:'Najpierw sortujesz rosnąco: 2, 4, 4, 6, 9.'},
+          {k:[2,4,{v:4,c:'ok'},6,9].map(x=>typeof x==='object'?x:{v:x}),m:'Środkowa liczba to 4. To jest mediana.'}
+        ][f])},
+      razem:{dane:[18,5,12,8,25],kroki:[
+        {p:'Dane są nieposortowane. Kliknij, aby je posortować.',akcja:'Posortuj',sort:1,ok:'Dobrze. Po posortowaniu: 5, 8, 12, 18, 25.'},
+        {p:'Kliknij środkową liczbę, czyli medianę.',klik:[2],ok:'Dobrze. Środkowa (3. z 5) liczba to 12.',zle:'Szukaj liczby dokładnie w środku posortowanego ciągu.'}
+      ]},
+      gen:()=>[Z.gen('medianaProsta'),Z.gen('medianaProsta'),Z.gen('medianaProsta')]},
+    {id:'moda',tyt:'Moda (dominanta)',opis:'Najczęstsza wartość.',temat:'mo',
+      lud:{t:['Moda to wartość, która pojawia się w danych najczęściej.','Może jej nie być, gdy wszystkie wartości występują po jednym razie.','To jedyna miara środka, którą można policzyć dla kategorii słownych, np. ulubionej aplikacji.'],p:'W ankiecie: kawa (12 osób), herbata (5 osób), woda (3 osoby). Modą jest „kawa”, a nie liczba 12.',
+        rys:f=>([
+          {k:[4,2,7,4,9,4].map(v=>({v})),m:'Zbiór danych: 4, 2, 7, 4, 9, 4.'},
+          {k:[{v:4,c:'aktywny'},2,7,{v:4,c:'aktywny'},9,{v:4,c:'aktywny'}],m:'Liczba 4 powtarza się 3 razy, pozostałe po razie.'},
+          {k:[{v:'Moda = 4',c:'ok'}],m:'Najczęstsza wartość to 4.'}
+        ][f])},
+      razem:{dane:[6,3,8,6,2,6],kroki:[
+        {p:'Kliknij liczbę, która jest modą w tym zestawie.',klik:[0,3,5],ok:'Dobrze. Liczba 6 pojawia się 3 razy.',zle:'Ta liczba występuje tylko raz. Szukaj najczęstszej.'}
+      ]},
+      gen:()=>[Z.gen('modaProsta'),Z.gen('modaProsta'),Z.gen('t15')]},
+    {id:'ksztalt-srodek',tyt:'Średnia czy mediana?',opis:'Jedna skrajna wartość i skośność.',temat:'ksz',
+      lud:{t:['Średnia reaguje na każdą liczbę, więc jedna bardzo wysoka pensja mocno ją podnosi.','Mediana zależy tylko od środka kolejki i prawie nie reaguje na skrajne wartości.','Nazwa skośności idzie od ogona: ogon w prawo daje rozkład prawoskośny (moda < mediana < średnia).'],p:'9 pracowników zarabia po 5000 zł, a prezes 60 000 zł. Średnia to 10 500 zł, a mediana 5000 zł.',
+        rys:f=>([
+          {k:[5,5,5,5,60].map(v=>({v})),m:'Jedna skrajna wartość 60 po prawej stronie (ogon w prawo).'},
+          {k:[{v:'Mediana = 5',c:'ok'},{v:'Średnia = 16',c:'aktywny'}],m:'Skrajna liczba ciągnie średnią w górę, a mediana zostaje na 5.'},
+          {k:[{v:'Prawoskośny: średnia > mediana',c:'ok'}],m:'Ogon w prawo: średnia jest większa od mediany.'}
+        ][f])},
+      razem:{dane:[10,11,12,13,94],kroki:[
+        {p:'W zestawie jest jedna skrajna liczba 94. Średnia wynosi 28, a mediana 12. Jaki to rozkład?',opcje:[{t:'Prawoskośny',ok:1},{t:'Lewoskośny',ok:0},{t:'Symetryczny',ok:0}],ok:'Dobrze. Ogon ucieka w prawo i średnia > mediana.',zle:'Skrajna duża liczba robi ogon po prawej stronie.'},
+        {p:'Która miara lepiej oddaje typową wartość w tym zestawie?',opcje:[{t:'Mediana (12)',ok:1},{t:'Średnia (28)',ok:0}],ok:'Dobrze. Mediana jest odporna na wartość 94.',zle:'Średnia 28 jest wyższa niż cztery z pięciu liczb.'}
+      ]},
+      gen:()=>[Z.gen('ksztalt'),Z.gen('ksztalt'),Z.gen('t11')]}
   ]},
   {n:'Rozrzut',pkt:7,kroki:[
-    {id:'po-co-rozrzut',tyt:'Po co rozrzut',opis:'Ta sama średnia, inne wyniki.',wkrotce:1},
-    {id:'wariancja',tyt:'Wariancja i odchylenie',opis:'Krok po kroku na pięciu liczbach.',wkrotce:1},
-    {id:'zscore',tyt:'z-score',opis:'Ile odchyleń od średniej.',wkrotce:1}
+    {id:'po-co-rozrzut',tyt:'Po co rozrzut',opis:'Ta sama średnia, inne wyniki.',temat:'war',
+      lud:{t:['Dwa zestawy mogą mieć identyczną średnią, ale zupełnie inny rozrzut wyników.','Rozstęp (max − min) pokazuje pełną rozpiętość od najmniejszej do największej liczby.','Jedna skrajna wartość psuje rozstęp, dlatego w praktyce używamy odchylenia standardowego lub IQR.'],p:'Zestaw A: 49, 50, 51 (średnia 50). Zestaw B: 10, 50, 90 (średnia 50). W B wyniki są rozrzucone.',
+        rys:f=>([
+          {k:[{v:'A: 49, 50, 51',c:'ok'}],m:'Zestaw A: średnia 50, rozstęp 2.'},
+          {k:[{v:'B: 10, 50, 90',c:'aktywny'}],m:'Zestaw B: też średnia 50, ale rozstęp 80.'},
+          {k:[{v:'R = max − min',c:'ok'}],m:'Sama średnia nie wystarcza. Potrzebna jest miara rozrzutu.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Zestaw A: 18, 20, 22. Zestaw B: 5, 20, 35. Oba mają średnią 20. Który ma większy rozrzut?',opcje:[{t:'Zestaw B',ok:1},{t:'Zestaw A',ok:0}],ok:'Dobrze. Rozstęp B to 30, a rozstęp A to tylko 4.',zle:'W zestawie B liczby są dalej od średniej 20.'}
+      ]},
+      gen:()=>[Z.gen('rozrzutPojecie'),Z.gen('rozrzutPojecie'),Z.gen('t19')]},
+    {id:'wariancja',tyt:'Wariancja i odchylenie',opis:'Krok po kroku na pięciu liczbach.',temat:'war',
+      lud:{t:['Wariancja mierzy średni kwadrat odległości od średniej.','Najpierw liczysz średnią, potem odejmujesz ją od każdej liczby i podnosisz różnice do kwadratu.','Domyślnie dzielisz sumę kwadratów przez n. Przez n − 1 dzielisz tylko wtedy, gdy zadanie mówi wprost o próbie.','Odchylenie standardowe to pierwiastek z wariancji. Wraca do zwykłych jednostek.'],p:'Liczby 2, 4, 4, 6, 9 mają średnią 5. Kwadraty odchyleń: 9+1+1+1+16 = 28. Wariancja = 28/5 = 5,6. Odchylenie = √5,6 = 2,37.',
+        rys:f=>([
+          {k:[2,4,4,6,9].map(v=>({v})),m:'Średnia tych 5 liczb to 5.'},
+          {k:[9,1,1,1,16].map(v=>({v,c:'aktywny'})),m:'Odchylenia do kwadratu: (−3)²=9, (−1)²=1, (−1)²=1, 1²=1, 4²=16. Suma = 28.'},
+          {k:[{v:'σ² = 28/5 = 5,6',c:'ok'},{v:'σ = √5,6 = 2,37',c:'ok'}],m:'Dzielisz przez n = 5 (brak słowa „próba”), potem wyciągasz pierwiastek.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Masz 5 liczb: 1, 3, 5, 7, 9 (średnia 5). Suma kwadratów odchyleń wynosi 40. Jeśli w zadaniu NIE ma słowa „próba”, przez ile dzielisz?',opcje:[{t:'Przez 5',ok:1},{t:'Przez 4',ok:0}],ok:'Dobrze. Bez słowa „próba” dzielisz przez n = 5. Wariancja = 40 / 5 = 8.',zle:'Przez n − 1 dzielisz tylko wtedy, gdy zadanie mówi o próbie.'},
+        {p:'Wariancja wynosi 16. Ile wynosi odchylenie standardowe?',opcje:[{t:'4',ok:1},{t:'256',ok:0},{t:'8',ok:0}],ok:'Dobrze. Odchylenie to pierwiastek z wariancji: √16 = 4.',zle:'Odchylenie standardowe to √wariancji.'}
+      ]},
+      gen:()=>[Z.gen('t18'),Z.gen('wariancja'),Z.gen('proba')]},
+    {id:'zscore',tyt:'z-score',opis:'Ile odchyleń od średniej.',temat:'z',
+      lud:{t:['z-score mówi, o ile odchyleń standardowych wynik leży od średniej.','Wzór: z = (wynik − średnia) / odchylenie standardowe.','Plus oznacza wynik powyżej średniej, a minus poniżej średniej.','Pozwala porównywać wyniki z dwóch różnych testów o innych średnich i skalach.'],p:'Średnia to 50, odchylenie to 10. Wynik 65 daje z = (65 − 50) / 10 = +1,5.',
+        rys:f=>([
+          {k:[{v:'x = 65'},{v:'x̄ = 50'},{v:'σ = 10'}],m:'Dane: wynik 65, średnia 50, odchylenie 10.'},
+          {k:[{v:'65 − 50 = +15',c:'aktywny'}],m:'Najpierw liczysz różnicę od średniej.'},
+          {k:[{v:'z = +15 / 10 = +1,5',c:'ok'}],m:'Wynik jest o 1,5 odchylenia powyżej średniej.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Średnia w grupie to 60, a odchylenie to 5. Osoba zdobyła 50 punktów. Ile wynosi z-score?',opcje:[{t:'−2',ok:1},{t:'+2',ok:0},{t:'−10',ok:0}],ok:'Dobrze. (50 − 60) / 5 = −10 / 5 = −2.',zle:'Policz (50 − 60) / 5. Pamiętaj o znaku minus.'}
+      ]},
+      gen:()=>[Z.gen('zscore'),Z.gen('zscore'),Z.gen('zscore')]}
   ]},
   {n:'Kwartyle od zera',pkt:12,kroki:[
     {id:'kwartyle-pojecie',tyt:'Czym są kwartyle',opis:'Podział kolejki na cztery równe części.',temat:'kw',
@@ -239,15 +313,66 @@ const ETAPY_SC=[
       gen:()=>[Z.gen('sklepyKrok'),Z.gen('sklepyKrok'),Z.gen('sklepyKrok')]}
   ]},
   {n:'Moda i kształt',pkt:5,kroki:[
-    {id:'blad-modalnej',tyt:'Błąd modalnej',opis:'Wzór i skala 0,15 / 0,3.',wkrotce:1},
-    {id:'kurtoza-skosnosc',tyt:'Kurtoza i skośność',opis:'Interpretacja wartości.',wkrotce:1}
+    {id:'blad-modalnej',tyt:'Błąd modalnej',opis:'Wzór i skala 0,15 / 0,3.',temat:'mo',
+      lud:{t:['Błąd modalnej SE mówi, czy moda jest pewna, czy w innej próbie łatwo wygrałaby sąsiednia odpowiedź.','Wzór: SE = √(f₁ · f₂ / n) / (f₁ + f₂), gdzie f₁ to liczba głosów na modę, f₂ na drugą odpowiedź, a n to suma wszystkich głosów.','Skala oceny: do 0,15 błąd mały, 0,2–0,3 średni, powyżej 0,3 duży.'],p:'Moda ma 10 głosów, druga opcja 4, wszystkich głosów 20. SE = √(10·4/20) / 14 = √2 / 14 = 0,101 (błąd mały).',
+        rys:f=>([
+          {k:[{v:'f₁ = 10'},{v:'f₂ = 4'},{v:'n = 20'}],m:'Dane: f₁ = 10, f₂ = 4, n = 20.'},
+          {k:[{v:'√(10·4/20) = 1,41',c:'aktywny'}],m:'Licznik: pierwiastek z f₁ · f₂ / n.'},
+          {k:[{v:'1,41 / 14 = 0,101 (mały)',c:'ok'}],m:'Dzielisz przez f₁ + f₂ = 14. Do 0,15 błąd jest mały.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Wyszło SE = 0,11. Jaki to błąd modalnej?',opcje:[{t:'Mały (do 0,15)',ok:1},{t:'Średni',ok:0},{t:'Duży',ok:0}],ok:'Dobrze. Do 0,15 błąd jest mały.',zle:'Sprawdź skalę: do 0,15 mały, 0,2–0,3 średni, powyżej 0,3 duży.'}
+      ]},
+      gen:()=>[Z.gen('bladMody'),Z.gen('moda'),Z.gen('t38')]},
+    {id:'kurtoza-skosnosc',tyt:'Kurtoza i skośność',opis:'Interpretacja wartości.',temat:'ku',
+      lud:{t:['Kurtoza opisuje spiczastość rozkładu i ciężar ogonów. Punktem odniesienia jest liczba 3.','Powyżej 3 rozkład jest leptokurtyczny (spiczasty, skupiony przy średniej). Poniżej 3 jest platykurtyczny (płaski, rozproszony).','Skośność porównujesz do 0: powyżej 0 rozkład jest prawoskośny, poniżej 0 lewoskośny.'],p:'Kurtoza = 4,5 oznacza rozkład leptokurtyczny. Skośność = −1,2 oznacza rozkład lewoskośny.',
+        rys:f=>([
+          {k:[{v:'Kurtoza = 3',c:'aktywny'}],m:'Rozkład normalny ma kurtozę równą 3.'},
+          {k:[{v:'K > 3: leptokurtyczny',c:'ok'}],m:'Powyżej 3: spiczasty i ciężkie ogony.'},
+          {k:[{v:'K < 3: platykurtyczny',c:'ok'}],m:'Poniżej 3: płaski i szerokie barki.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Kurtoza wynosi 2,1. Jaki to rozkład?',opcje:[{t:'Platykurtyczny',ok:1},{t:'Leptokurtyczny',ok:0},{t:'Normalny',ok:0}],ok:'Dobrze. 2,1 < 3, więc płaski (platykurtyczny).',zle:'Porównaj z liczbą 3: poniżej 3 to platykurtyczny.'},
+        {p:'Skośność wynosi +1,4. W którą stronę idzie ogon?',opcje:[{t:'W prawo (prawoskośny)',ok:1},{t:'W lewo (lewoskośny)',ok:0}],ok:'Dobrze. Plus przy skośności to ogon w prawo.',zle:'Powyżej 0 rozkład jest prawoskośny.'}
+      ]},
+      gen:()=>[Z.gen('kurtozaWzor'),Z.gen('skosnoscWzor'),Z.gen('kurtoza')]}
   ]},
   {n:'Teoria',pkt:10,kroki:[
-    {id:'pojecia',tyt:'Pojęcia podstawowe',opis:'Populacja, próba, jednostka, cecha.',wkrotce:1},
-    {id:'skale-proby',tyt:'Skale pomiarowe i próby',opis:'Nominalna do ilorazowej, rodzaje prób.',wkrotce:1}
+    {id:'pojecia',tyt:'Pojęcia podstawowe',opis:'Populacja, próba, jednostka, cecha.',
+      lud:{t:['Populacja to wszystkie badane jednostki, a próba to jej wycinek wybrany do badania.','Jednostka statystyczna to pojedynczy obiekt (np. student), a cecha to jego mierzona właściwość (np. wiek).','Konceptualizacja mówi, co dokładnie badamy. Operacjonalizacja ustala, jak to zmierzymy.'],p:'Badanie stresu 100 studentów z uczelni: cała uczelnia to populacja, 100 osób to próba, student to jednostka, stres to cecha.',
+        rys:f=>([
+          {k:[{v:'Populacja (wszyscy)'},{v:'Próba (wycinek)',c:'aktywny'}],m:'Z populacji wybierasz próbę.'},
+          {k:[{v:'Jednostka: student'},{v:'Cecha: wiek',c:'aktywny'}],m:'Każda jednostka ma cechy, które mierzysz.'},
+          {k:[{v:'Co? Konceptualizacja'},{v:'Jak? Operacjonalizacja',c:'ok'}],m:'Najpierw definiujesz pojęcie, potem wybierasz pytanie lub skalę.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Ustalasz, że lojalność zmierzysz liczbą zakupów w roku. Co robisz?',opcje:[{t:'Operacjonalizację',ok:1},{t:'Konceptualizację',ok:0}],ok:'Dobrze. Ustaliłeś sposób pomiaru (jak zmierzyć).',zle:'Konceptualizacja to definicja pojęcia, a tu wybierasz sposób pomiaru.'}
+      ]},
+      gen:()=>[Z.gen('t0'),Z.gen('t3'),Z.gen('t5')]},
+    {id:'skale-proby',tyt:'Skale pomiarowe i próby',opis:'Nominalna do ilorazowej, rodzaje prób.',temat:'sk',
+      lud:{t:['Skala nominalna to same nazwy (płeć, miasto). Porządkowa daje kolejność (oceny, wykształcenie).','Przedziałowa ma równe odstępy i umowne zero (°C, rok). Ilorazowa ma prawdziwe zero oznaczające brak cechy (wiek, dochód).','Próba losowa daje każdemu równą szansę. Wygodna to znajomi pod ręką. Ochotnicza to sonda, gdzie każdy zgłasza się sam.'],p:'Temperatura w °C to skala przedziałowa: 40°C nie jest „dwa razy cieplejsze” niż 20°C.',
+        rys:f=>([
+          {k:[{v:'Nominalna'},{v:'Porządkowa'}],m:'Nazwy i kolejność.'},
+          {k:[{v:'Przedziałowa'},{v:'Ilorazowa',c:'ok'}],m:'Liczby. Prawdziwe zero ma tylko ilorazowa.'},
+          {k:[{v:'Losowa (najlepsza)',c:'ok'},{v:'Wygodna'},{v:'Ochotnicza'}],m:'Wnioskowanie o populacji wymaga próby losowej.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Ankietę wypełnia ten, kto kliknie link na forum. Jaka to próba?',opcje:[{t:'Ochotnicza',ok:1},{t:'Losowa',ok:0},{t:'Wygodna',ok:0}],ok:'Dobrze. Ludzie zgłaszają się sami.',zle:'Wygodna to wybór pod ręką, a w sieci ludzie zgłaszają się sami.'}
+      ]},
+      gen:()=>[Z.gen('skala'),Z.gen('t7'),Z.gen('t41')]}
   ]},
   {n:'Zapas',pkt:0,kroki:[
-    {id:'zapas',tyt:'CV, przedziały i wzór h',opis:'Gdy zostanie czas.',wkrotce:1}
+    {id:'zapas',tyt:'CV, przedziały i wzór h',opis:'Gdy zostanie czas.',temat:'cv',
+      lud:{t:['Współczynnik zmienności CV = odchylenie / średnia · 100% pozwala porównać rozrzut przy różnych średnich lub jednostkach.','Z szeregów przedziałowych liczymy dominantę i medianę przez interpolację wewnątrz przedziału.','Wzór h = p · (n + 1) wyznacza pozycję kwartyla, gdy nie liczymy metodą połówek.'],p:'CV poniżej 15% to niska zmienność, 15–30% średnia, powyżej 30% wysoka.',
+        rys:f=>([
+          {k:[{v:'CV = σ / x̄ · 100%',c:'ok'}],m:'CV porównuje grupy w procentach.'},
+          {k:[{v:'D i Me z przedziałów',c:'aktywny'}],m:'Interpolacja wewnątrz przedziału.'},
+          {k:[{v:'h = p · (n + 1)',c:'ok'}],m:'Alternatywny wzór na pozycję kwartyla.'}
+        ][f])},
+      razem:{dane:[],kroki:[
+        {p:'Porównujesz rozrzut cen w zł i w euro. Której miary użyjesz?',opcje:[{t:'CV',ok:1},{t:'Wariancji',ok:0}],ok:'Dobrze. CV jest w procentach, więc jednostki nie przeszkadzają.',zle:'Wariancja zależy od jednostki (zł² vs euro²).'}
+      ]},
+      gen:()=>[Z.gen('cv'),Z.gen('dominantaP'),Z.gen('kwartylWzor')]}
   ]}
 ];
 const KROKI_SC=[];
@@ -256,7 +381,7 @@ const stanKroku=id=>(SC[id]&&SC[id].stan)||'';
 const zrobionyK=k=>stanKroku(k.id)==='ok'||stanKroku(k.id)==='pom';
 function vSciezka(){
   const gotoweK=KROKI_SC.filter(k=>!k.wkrotce);
-  const zal=gotoweK.filter(zrobionyK).length,n=16;
+  const zal=gotoweK.filter(zrobionyK).length,n=KROKI_SC.length;
   const nast=gotoweK.find(k=>!zrobionyK(k))||null;
   let h=`<div class="gora"><span>Ścieżka od zera</span><span><b>Zaliczone: ${zal} z ${n}</b></span></div>`;
   h+=`<div class="postep"><i style="width:${Math.round(zal/n*100)}%"></i></div>`;
@@ -297,10 +422,10 @@ function vKrok(){
   const rysObj=k.lud.rys(st.rys);
   const rk=st.razemI<k.razem.kroki.length?k.razem.kroki[st.razemI]:null;
   let rHtml='';
-  if(st.razemDane.length===8){
-    const d=st.razemDane;
+  if(st.razemDane.length){
+    const d=st.razemDane,pol=d.length>>1;
     if(st.razemPodziel){
-      rHtml=kaf(d.slice(0,4).map((v,i)=>({v,d:i,c:rk&&rk.klik?'przyc':''})))+'<span class="kaf-sep">|</span>'+kaf(d.slice(4).map((v,i)=>({v,d:i+4,c:rk&&rk.klik?'przyc':''})));
+      rHtml=kaf(d.slice(0,pol).map((v,i)=>({v,d:i,c:rk&&rk.klik?'przyc':''})))+'<span class="kaf-sep">|</span>'+kaf(d.slice(pol).map((v,i)=>({v,d:i+pol,c:rk&&rk.klik?'przyc':''})));
     }else{
       rHtml=kaf(d.map((v,i)=>({v,d:i,c:rk&&rk.klik?'przyc':''})));
     }
