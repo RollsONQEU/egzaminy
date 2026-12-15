@@ -58,9 +58,28 @@ details.kal{margin-top:14px}details.kal summary{color:var(--szary);font-weight:6
 .klaw button{height:46px;border:1px solid var(--linia);border-radius:9px;background:var(--karta);font-size:18px}
 .klaw button:last-child{grid-column:1/-1}
 .klaw button.d{background:var(--akcent-tlo)}
-nav{position:fixed;left:0;right:0;bottom:0;background:var(--karta);border-top:1px solid var(--linia);display:grid;grid-template-columns:repeat(4,1fr);padding:4px 4px calc(env(safe-area-inset-bottom) + 4px);z-index:6}
-nav button{border:0;background:none;min-height:50px;font-size:14px;font-weight:600;color:var(--slaby)}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--karta);border-top:1px solid var(--linia);display:grid;grid-template-columns:repeat(5,1fr);padding:4px 4px calc(env(safe-area-inset-bottom) + 4px);z-index:6}
+nav button{border:0;background:none;min-height:50px;font-size:13px;font-weight:600;color:var(--slaby);padding:0 2px}
 nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
+/* ścieżka */
+.sc-sek{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:14px;margin-bottom:12px}
+.sc-etyk{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--szary);margin-bottom:6px}
+.sc-sek p{margin-bottom:8px;font-size:16px}.sc-sek p:last-child{margin-bottom:0}
+.sc-przyklad{background:var(--akcent-tlo);border-radius:10px;padding:10px 12px;font-size:15px;margin-top:8px}
+.kafelki{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0}
+.kaf{min-width:40px;min-height:44px;padding:6px 10px;border:1.5px solid var(--linia);border-radius:10px;background:var(--karta);font-weight:700;font-size:17px;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;justify-content:center}
+.kaf.aktywny{border-color:var(--akcent);background:var(--akcent-tlo);color:var(--akcent)}
+.kaf.ok{border-color:var(--dobrze);background:var(--dobrze-tlo);color:var(--dobrze)}
+.kaf.przyc{border-color:var(--akcent);cursor:pointer}
+.kaf.przyc:active{background:var(--akcent-tlo)}
+.kaf-sep{font-size:20px;font-weight:700;color:var(--szary);padding:0 2px}
+.kaf-pom{opacity:.45;text-decoration:line-through}
+.sc-fb{margin-top:10px;border-radius:10px;padding:10px 12px;font-size:15px;background:var(--akcent-tlo)}
+.sc-fb.ok{background:var(--dobrze-tlo);color:var(--dobrze)}
+.sc-fb.zle{background:var(--zle-tlo);color:var(--zle)}
+.zestaw-box{background:var(--akcent-tlo);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:15px;line-height:1.55;font-variant-numeric:tabular-nums}
+.kafel.zam{opacity:.55}
+.kafel-teraz{border:2px solid var(--akcent)}
 /* ściąga */
 .sc h2{margin:26px 0 8px}.sc>p{font-size:14px;color:var(--szary)}
 .sc .karta{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:12px 14px;margin-bottom:8px}
@@ -75,7 +94,7 @@ nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
 <body>
 <header><a href="../index.html">‹ Egzaminy</a><b>Statystyka</b></header>
 <main id="m"></main>
-<nav id="nav"><button data-w="zadania">Zadania</button><button data-w="teoria">Teoria</button><button data-w="test">Test</button><button data-w="sciaga">Ściąga</button></nav>
+<nav id="nav"><button data-w="sciezka">Ścieżka</button><button data-w="zadania">Zadania</button><button data-w="teoria">Teoria</button><button data-w="test">Test</button><button data-w="sciaga">Ściąga</button></nav>
 <template id="sc"><p>Przykłady są na liczbach 2, 4, 4, 6, 9, chyba że podano inne.</p><h2>Środek danych</h2><div><div class="karta"><h3>Średnia arytmetyczna</h3><p class="wzor">x̄ = <span class="fr"><span>Σx</span><span>n</span></span></p><p>Suma liczb przez ich liczbę. Wrażliwa na wartości skrajne.</p><p class="prz">25 / 5 = <b>5</b></p></div><div class="karta"><h3>Średnia ważona</h3><p class="wzor">x̄<sub>w</sub> = <span class="fr"><span>Σ(w · x)</span><span>Σw</span></span></p><p>Każdą liczbę mnożysz przez wagę. Na dole suma wag.</p><p class="prz">1200 przez 30 min i 1500 przez 60 min: (36&nbsp;000 + 90&nbsp;000) / 90 = <b>1400</b></p></div><div class="karta"><h3>Mediana</h3><p>Posortuj i weź środkową. Przy parzystej liczbie danych średnia dwóch środkowych. Odporna na wartości skrajne.</p><p class="prz">2, 4, <b>4</b>, 6, 9</p></div><div class="karta"><h3>Dominanta (moda)</h3><p>Wartość, która występuje najczęściej. Może jej nie być. Jedyna działa dla danych nominalnych.</p><p class="prz">Czwórka jest dwa razy, więc <b>4</b></p></div></div>
 <h2>Rozrzut wokół średniej</h2><div><div class="karta"><h3>Wariancja populacji</h3><p class="wzor">σ² = <span class="fr"><span>Σ(x − x̄)²</span><span>N</span></span></p><p>Domyślna wersja, gdy w zadaniu nie ma słowa „próba”.</p><p class="prz">9 + 1 + 1 + 1 + 16 = 28, 28 / 5 = <b>5,6</b></p></div><div class="karta"><h3>Wariancja próby</h3><p class="wzor">s² = <span class="fr"><span>Σ(x − x̄)²</span><span>n − 1</span></span></p><p>Gdy zadanie mówi wprost, że to próba. Wychodzi większa.</p><p class="prz">28 / 4 = <b>7</b></p></div><div class="karta"><h3>Odchylenie standardowe</h3><p class="wzor">σ = √σ²</p><p>Pierwiastek z wariancji. Jest w jednostkach danych, a wariancja w ich kwadratach.</p><p class="prz">√5,6 = <b>2,37</b></p></div><div class="karta"><h3>Współczynnik zmienności</h3><p class="wzor">CV = <span class="fr"><span>σ</span><span>x̄</span></span> · 100%</p><p>Porównuje rozrzut, gdy średnie lub jednostki są różne. Poniżej 15% niska zmienność, 15–30% średnia, powyżej 30% wysoka.</p><p class="prz">2,37 / 5 = <b>47%</b>, wysoka</p></div><div class="karta"><h3>Rozstęp</h3><p class="wzor">R = max − min</p><p>Najprostszy. Psuje go jedna skrajna wartość.</p><p class="prz">9 − 2 = <b>7</b></p></div><div class="karta"><h3>z-score</h3><p class="wzor">z = <span class="fr"><span>x − x̄</span><span>σ</span></span></p><p>O ile odchyleń standardowych wynik leży od średniej. Plus powyżej, minus poniżej.</p><p class="prz">Dla 9: (9 − 5) / 2,37 = <b>+1,69</b></p></div></div>
 <h2>Kwartyle</h2><div><div class="karta"><h3>Kwartyle połówkami</h3><p>Posortuj i podziel na pół. Q1 to mediana dolnej połowy, Q3 górnej. Przy nieparzystej liczbie danych środkową pomijasz. Q2 to mediana.</p><p class="prz">2, 4 | 4 | 6, 9: Q1 = <b>3</b>, Q3 = <b>7,5</b></p></div><div class="karta"><h3>Kwartyle wzorem</h3><p class="wzor">h = p · (n + 1)</p><p>h to miejsce w szeregu. Jeśli nie jest całkowite: dolna liczba + ułamek · (górna − dolna). Dla Q1 p = 0,25, dla Q3 p = 0,75.</p><p class="prz">Q1: h = 1,5, czyli 2 + 0,5 · (4 − 2) = <b>3</b></p></div><div class="karta"><h3>Rozstęp międzykwartylowy</h3><p class="wzor">IQR = Q3 − Q1</p><p>Środkowe 50% danych mieści się w takim zakresie. Mniejszy IQR to stabilniejsze wyniki.</p><p class="prz">7,5 − 3 = <b>4,5</b></p></div><div class="karta"><h3>Odchylenie ćwiartkowe</h3><p class="wzor">Q = <span class="fr"><span>IQR</span><span>2</span></span></p><p>O ile typowo wartości odbiegają od mediany.</p><p class="prz">4,5 / 2 = <b>2,25</b></p></div></div>
@@ -120,29 +139,255 @@ Wynik jednej osoby na tle grupy: z-score.</div>
 <script src="zadania.js"></script>
 <script>
 (function(){
-const Z=window.ZAD,M=document.getElementById('m'),K='egz_stat_v1';
+const Z=window.ZAD,M=document.getElementById('m'),K='egz_stat_v1',KS='egz_stat_sciezka_v1';
 let D={wyn:{},pow:{},t:{},testy:[],ses:null};
 try{D=Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
 const zap=()=>{try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}};
-let widok=D.ses?'ses':'zadania';
+let SC={};
+try{SC=JSON.parse(localStorage.getItem(KS)||'{}')||{}}catch(e){SC={}}
+const zapSC=()=>{try{localStorage.setItem(KS,JSON.stringify(SC))}catch(e){}};
+let widok=D.ses?'ses':'sciezka',aktywnyKrok=null,krokStan=null;
 const PROG=.6;
 const gotowe=z=>({...z,k:Z.miesz([0,1,2,3]),w0:null});
 const stanT=t=>{const w=D.wyn[t.id];return w==null?'<span class="stan">nowe</span>':`<span class="stan ${w>=80?'ok':''}">${w}%</span>`};
 const ilePow=()=>Object.keys(D.pow).length;
 function rys(){
-  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('a',b.dataset.w===(widok==='ses'?D.ses.skad:widok)));
-  ({zadania:vZad,teoria:vTeo,test:vTest,sciaga:vSc,ses:vSes})[widok]();
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('a',b.dataset.w===(widok==='ses'?D.ses.skad:widok==='krok'?'sciezka':widok)));
+  ({sciezka:vSciezka,krok:vKrok,zadania:vZad,teoria:vTeo,test:vTest,sciaga:vSc,ses:vSes})[widok]();
 }
 const idz=w=>{widok=w;rys();scrollTo(0,0)};
 function start(skad,tyt,typy,opt){D.ses={skad,tyt,z:typy.map(t=>gotowe(Z.gen(t))),i:0,...opt};zap();idz('ses')}
+function startGotowe(skad,tyt,listaZ,opt){D.ses={skad,tyt,z:listaZ.map(gotowe),i:0,...opt};zap();idz('ses')}
 const kafle=a=>a.map(t=>`<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span>${stanT(t)}</button>`).join('');
 function typyTematu(t){const a=[];for(let i=0;i<t.ile;i++)a.push(t.g[i%t.g.length]);return a}
+const kaf=a=>a.map((x,i)=>`<span class="kaf ${x.c||''}" ${x.d!=null?`data-i="${x.d}"`:''}>${x.v}</span>`).join('');
+const ETAPY_SC=[
+  {n:'Środek danych',pkt:10,kroki:[
+    {id:'srednia-wazona',tyt:'Średnia i średnia ważona',opis:'Na dole stoi suma wag.',wkrotce:1},
+    {id:'mediana',tyt:'Mediana',opis:'Sortowanie i środek.',wkrotce:1},
+    {id:'moda',tyt:'Moda',opis:'Najczęstsza wartość.',wkrotce:1},
+    {id:'ksztalt-srodek',tyt:'Średnia czy mediana?',opis:'Jedna skrajna wartość i skośność.',wkrotce:1}
+  ]},
+  {n:'Rozrzut',pkt:7,kroki:[
+    {id:'po-co-rozrzut',tyt:'Po co rozrzut',opis:'Ta sama średnia, inne wyniki.',wkrotce:1},
+    {id:'wariancja',tyt:'Wariancja i odchylenie',opis:'Krok po kroku na pięciu liczbach.',wkrotce:1},
+    {id:'zscore',tyt:'z-score',opis:'Ile odchyleń od średniej.',wkrotce:1}
+  ]},
+  {n:'Kwartyle od zera',pkt:12,kroki:[
+    {id:'kwartyle-pojecie',tyt:'Czym są kwartyle',opis:'Podział kolejki na cztery równe części.',temat:'kw',
+      lud:{t:['Ustaw 8 osób w kolejce od najniższej do najwyższej.','Środek kolejki dzieli ją na dwie połowy. Ten środek to Q2, czyli mediana.','Każdą połowę dzielisz jeszcze raz na pół. Dostajesz trzy punkty cięcia: Q1, Q2 i Q3.','Dzielą one dane na cztery równe części po 25% obserwacji.'],p:'Wzrosty w kolejce: 160, 165, 170, 172, 176, 180, 184, 190 cm. Q2 stoi między 172 a 176.',
+        rys:f=>([
+          {k:[160,165,170,172,176,180,184,190].map(v=>({v})),m:'Kolejka ustawiona rosnąco: 8 osób.'},
+          {k:[160,165,170,172,'|',176,180,184,190].map((v,i)=>v==='|'?{v:'|',c:'kaf-sep'}:{v,c:i===3||i===5?'aktywny':''}),m:'Q2 (mediana) dzieli kolejkę na dwie równe połowy po 4 osoby.'},
+          {k:[160,165,'|',170,172,'|',176,180,'|',184,190].map((v,i)=>v==='|'?{v:'|',c:'kaf-sep'}:{v,c:i===1||i===3||i===7||i===9?'ok':''}),m:'Środki połówek to Q1 (między 165 a 170) i Q3 (między 180 a 184). Powstają 4 części po 25%.'}
+        ][f])},
+      razem:{dane:[12,15,18,20,24,28,30,34],kroki:[
+        {p:'Kliknij, aby podzielić posortowane 8 liczb na dwie równe połowy.',akcja:'Podziel na pół',ok:'Dobrze. Po lewej i po prawej są po 4 liczby.'},
+        {p:'Która część to dolna połowa? Kliknij dowolną liczbę z lewej połowy.',klik:[0,1,2,3],ok:'Dobrze. W dolnej połowie (12, 15, 18, 20) leży Q1.',zle:'To górna połowa. Dolna połowa leży po lewej stronie.'},
+        {p:'Teraz kliknij dowolną liczbę z górnej połowy.',klik:[4,5,6,7],ok:'Dobrze. W górnej połowie (24, 28, 30, 34) leży Q3.',zle:'To dolna połowa. Górna połowa leży po prawej stronie.'}
+      ]},
+      gen:()=>[Z.gen('kwartylPojecie'),Z.gen('kwartylPojecie'),Z.gen('kwartylPojecie')]},
+    {id:'kwartyle-polowki',tyt:'Q1 i Q3 metodą połówek',opis:'Parzyste i nieparzyste zbiory.',temat:'kw',
+      lud:{t:['Q1 to mediana dolnej połowy, a Q3 to mediana górnej połowy.','Gdy liczb jest parzyście wiele, dzielisz je równo na pół.','Gdy liczb jest nieparzyście wiele, środkową liczbę pomijasz i bierzesz połówki z reszty.','W kluczu tego testu zawsze liczymy właśnie metodą połówek.'],p:'Dla 7 liczb: 10, 12, 14, 20, 25, 30, 40. Pomijasz 20. Dolna trójka to 10, 12, 14, więc Q1 = 12.',
+        rys:f=>([
+          {k:[10,12,14,20,25,30,40].map(v=>({v})),m:'7 posortowanych liczb. Środkowa to 20.'},
+          {k:[10,12,14,{v:20,c:'kaf-pom'},25,30,40].map(x=>typeof x==='object'?x:{v:x}),m:'Przy nieparzystej liczbie danych pomijasz środkową wartość (20).'},
+          {k:[10,{v:12,c:'ok'},14,{v:20,c:'kaf-pom'},25,{v:30,c:'ok'},40].map(x=>typeof x==='object'?x:{v:x}),m:'Q1 = 12 (środek lewej trójki). Q3 = 30 (środek prawej trójki).'}
+        ][f])},
+      razem:{dane:[45,50,55,60,70,75,80,90],kroki:[
+        {p:'Masz 8 liczb. Podziel je na dwie równe połowy.',akcja:'Podziel na pół',ok:'Dobrze. Lewa połowa: 45, 50, 55, 60. Prawa: 70, 75, 80, 90.'},
+        {p:'Kliknij jedną z dwóch środkowych liczb w lewej połowie, żeby policzyć Q1.',klik:[1,2],ok:'Dobrze. Środkowe to 50 i 55. Q1 = (50 + 55) / 2 = 52,5.',zle:'To nie środek lewej połowy. Szukaj 2. lub 3. liczby.'},
+        {p:'Teraz kliknij jedną z dwóch środkowych liczb w prawej połowie, żeby policzyć Q3.',klik:[5,6],ok:'Dobrze. Środkowe to 75 i 80. Q3 = (75 + 80) / 2 = 77,5.',zle:'To nie środek prawej połowy. Szukaj 6. lub 7. liczby.'}
+      ]},
+      gen:()=>[Z.gen('kwartylPolowka'),Z.gen('kwartylPolowka'),Z.gen('kwartylPolowka')]},
+    {id:'iqr',tyt:'IQR — rozstęp międzykwartylowy',opis:'Szerokość środkowych 50% danych.',temat:'kw',
+      lud:{t:['Rozstęp międzykwartylowy to różnica między trzecim a pierwszym kwartylem: IQR = Q3 − Q1.','Mówi, jak szeroko rozrzucone jest środkowe 50% danych.','Odrzuca po 25% najmniejszych i największych wyników, więc jedna skrajna liczba go nie psuje.','IQR podaje się w jednostkach danych (np. punktach, złotych), nigdy w procentach.'],p:'Jeśli Q1 = 52,5 pkt, a Q3 = 77,5 pkt, to IQR = 25 pkt. Środkowe 50% wyników mieści się w przedziale 25 pkt.',
+        rys:f=>([
+          {k:[45,50,55,60,70,75,80,90].map((v,i)=>({v,c:i===1||i===2||i===5||i===6?'aktywny':''})),m:'Q1 = 52,5 i Q3 = 77,5.'},
+          {k:[45,{v:'Q1=52,5',c:'ok'},60,70,{v:'Q3=77,5',c:'ok'},90].map(x=>typeof x==='object'?x:{v:x,c:'kaf-pom'}),m:'Odrzucasz skrajne ćwiartki. Zostaje środek między Q1 a Q3.'},
+          {k:[{v:'IQR = 77,5 − 52,5 = 25',c:'ok'}],m:'Szerokość tego środka to 25 jednostek.'}
+        ][f])},
+      razem:{dane:[20,10,35,15,40,25,30,50],kroki:[
+        {p:'Dane są nieposortowane. Najpierw je posortuj.',akcja:'Posortuj',sort:1,ok:'Dobrze. Po posortowaniu: 10, 15, 20, 25, 30, 35, 40, 50.'},
+        {p:'Policz Q1 i Q3 połówkami i kliknij wynik IQR.',opcje:[{t:'20',ok:1},{t:'30',ok:0},{t:'40',ok:0}],ok:'Dobrze. Q1 = 17,5, Q3 = 37,5, więc IQR = 37,5 − 17,5 = 20.',zle:'Policz jeszcze raz: Q1 = (15+20)/2 = 17,5, Q3 = (35+40)/2 = 37,5.'}
+      ]},
+      gen:()=>[Z.gen('iqrProste'),Z.gen('iqrProste'),Z.gen('iqrZnaczenie')]},
+    {id:'odch-cwiartkowe',tyt:'Odchylenie ćwiartkowe Q',opis:'Połowa IQR.',temat:'kw',
+      lud:{t:['Odchylenie ćwiartkowe Q to po prostu połowa rozstępu międzykwartylowego: Q = IQR / 2.','Mówi, o ile typowo wartości odbiegają od mediany.','Zawsze najpierw liczysz Q1, Q3 i IQR, a na końcu dzielisz IQR przez 2.'],p:'Skoro IQR = 25 pkt, to Q = 25 / 2 = 12,5 pkt.',
+        rys:f=>([
+          {k:[{v:'Q1 = 52,5',c:'aktywny'},{v:'Q3 = 77,5',c:'aktywny'}],m:'Masz już kwartyle Q1 i Q3.'},
+          {k:[{v:'IQR = 25',c:'aktywny'}],m:'Różnica Q3 − Q1 = 25.'},
+          {k:[{v:'Q = 25 / 2 = 12,5',c:'ok'}],m:'Dzielisz przez 2 i masz odchylenie ćwiartkowe Q.'}
+        ][f])},
+      razem:{dane:[10,14,18,22,26,30,34,38],kroki:[
+        {p:'Dla tych liczb Q1 = 16, a Q3 = 32. Wybierz wartość IQR.',opcje:[{t:'16',ok:1},{t:'8',ok:0},{t:'24',ok:0}],ok:'Dobrze. IQR = 32 − 16 = 16.',zle:'IQR to Q3 − Q1 = 32 − 16.'},
+        {p:'Teraz podziel IQR przez 2, aby dostać Q.',opcje:[{t:'8',ok:1},{t:'32',ok:0},{t:'16',ok:0}],ok:'Dobrze. Q = 16 / 2 = 8.',zle:'Q = IQR / 2, więc 16 / 2 = 8.'}
+      ]},
+      gen:()=>[Z.gen('odchCwiartkowe'),Z.gen('odchCwiartkowe'),Z.gen('odchCwiartkowe')]},
+    {id:'porownanie-zestawow',tyt:'Porównanie dwóch zestawów',opis:'Zadanie za 8 pkt rozbite na mini-kroki.',temat:'skl',
+      lud:{t:['W zadaniu za 8 punktów porównujesz dwa zestawy A i B po 8 liczb każdy.','Uwaga na pułapkę: liczby w tabeli są podane w losowej kolejności. Pierwszy krok to zawsze sortowanie.','Dla każdego zestawu liczysz osobno Q1, Q3, IQR oraz Q = IQR / 2.','Mniejszy IQR oznacza, że wyniki są bardziej skupione i stabilniejsze.'],p:'Sklep A ma IQR = 6, a sklep B ma IQR = 20. Sprzedaż w sklepie A jest stabilniejsza.',
+        rys:f=>([
+          {k:[{v:'A: 34, 30, 32...',c:'aktywny'},{v:'B: 45, 12, 38...',c:'aktywny'}],m:'Krok 1: posortuj oba zestawy osobno.'},
+          {k:[{v:'A: IQR = 6',c:'ok'},{v:'B: IQR = 20',c:''}],m:'Krok 2: policz Q1, Q3 i IQR dla A oraz dla B.'},
+          {k:[{v:'A stabilniejszy (6 < 20)',c:'ok'}],m:'Krok 3: wybierz zestaw z mniejszym IQR.'}
+        ][f])},
+      razem:{dane:[38,31,35,33,36,32,34,37],kroki:[
+        {p:'Zestaw A jest nieposortowany. Kliknij, aby go posortować.',akcja:'Posortuj A',sort:1,ok:'Dobrze. Teraz możesz dzielić na pół.'},
+        {p:'Kliknij jedną ze środkowych liczb dolnej połowy A, aby wyznaczyć Q1.',klik:[1,2],ok:'Dobrze. Q1 = (32 + 33) / 2 = 32,5. Q3 = (36 + 37) / 2 = 36,5, więc IQR A = 4.',zle:'Szukaj 2. lub 3. liczby w posortowanym zestawie A.'},
+        {p:'Zestaw B ma IQR = 18. Który zestaw jest stabilniejszy?',opcje:[{t:'A (IQR = 4)',ok:1},{t:'B (IQR = 18)',ok:0}],ok:'Dobrze. Mniejszy IQR oznacza mniejszy rozrzut i większą stabilność.',zle:'Stabilniejszy jest zestaw z mniejszym IQR.'}
+      ]},
+      gen:()=>[Z.gen('sklepyKrok'),Z.gen('sklepyKrok'),Z.gen('sklepyKrok')]}
+  ]},
+  {n:'Moda i kształt',pkt:5,kroki:[
+    {id:'blad-modalnej',tyt:'Błąd modalnej',opis:'Wzór i skala 0,15 / 0,3.',wkrotce:1},
+    {id:'kurtoza-skosnosc',tyt:'Kurtoza i skośność',opis:'Interpretacja wartości.',wkrotce:1}
+  ]},
+  {n:'Teoria',pkt:10,kroki:[
+    {id:'pojecia',tyt:'Pojęcia podstawowe',opis:'Populacja, próba, jednostka, cecha.',wkrotce:1},
+    {id:'skale-proby',tyt:'Skale pomiarowe i próby',opis:'Nominalna do ilorazowej, rodzaje prób.',wkrotce:1}
+  ]},
+  {n:'Zapas',pkt:0,kroki:[
+    {id:'zapas',tyt:'CV, przedziały i wzór h',opis:'Gdy zostanie czas.',wkrotce:1}
+  ]}
+];
+const KROKI_SC=[];
+ETAPY_SC.forEach((e,ei)=>e.kroki.forEach(k=>{k.etap=ei;k.nr=KROKI_SC.length+1;KROKI_SC.push(k)}));
+const stanKroku=id=>(SC[id]&&SC[id].stan)||'';
+const zrobionyK=k=>stanKroku(k.id)==='ok'||stanKroku(k.id)==='pom';
+function vSciezka(){
+  const gotoweK=KROKI_SC.filter(k=>!k.wkrotce);
+  const zal=gotoweK.filter(zrobionyK).length,n=16;
+  const nast=gotoweK.find(k=>!zrobionyK(k))||null;
+  let h=`<div class="gora"><span>Ścieżka od zera</span><span><b>Zaliczone: ${zal} z ${n}</b></span></div>`;
+  h+=`<div class="postep"><i style="width:${Math.round(zal/n*100)}%"></i></div>`;
+  if(nast){
+    h+=`<div class="kafel kafel-teraz" id="sc-start" style="display:block;cursor:pointer">
+      <div class="sc-etyk">Teraz · krok ${nast.nr} · ${ETAPY_SC[nast.etap].n}</div>
+      <b>${nast.tyt}</b><small>${nast.opis}</small>
+      <div class="rzad"><button class="glowny" type="button">Otwórz krok →</button></div>
+    </div>`;
+  }else{
+    h+=`<div class="kafel kafel-teraz" style="display:block"><b>Dostępne kroki zrobione.</b><small>Sprawdź się w próbnym teście.</small></div>`;
+  }
+  ETAPY_SC.forEach((e,ei)=>{
+    const akt=e.kroki.filter(k=>!k.wkrotce),okE=akt.filter(zrobionyK).length;
+    h+=`<h3>${ei+1}. ${e.n}${e.pkt?` (${e.pkt} pkt)`:''} · ${okE}/${e.kroki.length}</h3>`;
+    e.kroki.forEach(k=>{
+      const sk=stanKroku(k.id),znak=sk==='ok'?'✓':sk==='pom'?'↷':k.nr;
+      const cls=k.wkrotce?'zam':'';
+      const st=k.wkrotce?'wkrótce':sk==='ok'?'zaliczone':sk==='pom'?'pominięte':k.opis;
+      h+=`<button class="kafel ${cls}" data-krok="${k.id}" ${k.wkrotce?'disabled':''}><span><b>${znak}. ${k.tyt}</b><small>${st}</small></span><span class="stan ${sk==='ok'?'ok':''}">${k.wkrotce?'—':sk==='ok'?'OK':sk==='pom'?'pomiń':'start'}</span></button>`;
+    });
+  });
+  h+=`<button class="kafel" id="sc-test"><span><b>Próbny test</b><small>19 pytań jak na kolokwium, próg 60%</small></span><span class="stan">Test →</span></button>`;
+  h+=`<div class="rzad" style="justify-content:center"><button class="drugi" id="sc-reset" style="flex:0 1 auto">Wyczyść postęp ścieżki</button></div>`;
+  M.innerHTML=h;
+  if(nast)document.getElementById('sc-start').onclick=()=>otworzKrok(nast);
+  M.querySelectorAll('[data-krok]').forEach(b=>b.onclick=()=>{const k=KROKI_SC.find(x=>x.id===b.dataset.krok);if(k&&!k.wkrotce)otworzKrok(k)});
+  document.getElementById('sc-test').onclick=()=>idz('test');
+  document.getElementById('sc-reset').onclick=()=>{if(confirm('Wyczyścić postęp ścieżki?')){SC={};zapSC();rys()}};
+}
+function otworzKrok(k){
+  aktywnyKrok=k;
+  krokStan={rys:0,razemI:0,razemDane:k.razem.dane.slice(),razemPodziel:0,razemFb:null,razemOk:0,pyt:k.gen().map(gotowe),qi:0,dobre:0,podp:0};
+  idz('krok');
+}
+function vKrok(){
+  const k=aktywnyKrok,st=krokStan;if(!k||!st)return idz('sciezka');
+  const rysObj=k.lud.rys(st.rys);
+  const rk=st.razemI<k.razem.kroki.length?k.razem.kroki[st.razemI]:null;
+  let rHtml='';
+  if(st.razemDane.length===8){
+    const d=st.razemDane;
+    if(st.razemPodziel){
+      rHtml=kaf(d.slice(0,4).map((v,i)=>({v,d:i,c:rk&&rk.klik?'przyc':''})))+'<span class="kaf-sep">|</span>'+kaf(d.slice(4).map((v,i)=>({v,d:i+4,c:rk&&rk.klik?'przyc':''})));
+    }else{
+      rHtml=kaf(d.map((v,i)=>({v,d:i,c:rk&&rk.klik?'przyc':''})));
+    }
+  }
+  const q=st.qi<3?st.pyt[st.qi]:null;
+  let h=`<div class="gora"><button id="k-plan">‹ Plan</button><span>Krok ${k.nr}</span><button id="k-pomin">Pomiń</button></div>
+  <h2>${k.tyt}</h2>
+  <div class="sc-sek"><div class="sc-etyk">1. Po ludzku</div>
+    ${k.lud.t.map(z=>`<p>${z}</p>`).join('')}
+    <div class="sc-przyklad">${k.lud.p}</div>
+    <div class="kafelki">${rysObj.k.map(x=>`<span class="kaf ${x.c||''}">${x.v}</span>`).join('')}</div>
+    <p style="font-size:14px;color:var(--szary)">${rysObj.m}</p>
+    <div class="rzad"><button class="drugi" id="k-rys">${st.rys<2?'Pokaż następny krok':'Pokaż od początku'}</button></div>
+  </div>
+  <div class="sc-sek"><div class="sc-etyk">2. Zróbmy razem</div>
+    <div class="kafelki" id="k-razem-kaf">${rHtml}</div>
+    ${rk?`<p>${rk.p}</p>
+      ${rk.akcja?`<div class="rzad"><button class="glowny" id="k-akcja">${rk.akcja}</button></div>`:''}
+      ${rk.opcje?`<div class="rzad">${rk.opcje.map((o,i)=>`<button class="drugi k-rop" data-o="${i}">${o.t}</button>`).join('')}</div>`:''}`
+      :`<div class="sc-fb ok">Gotowe. Teraz spróbuj samodzielnie poniżej.</div>`}
+    ${st.razemFb?`<div class="sc-fb ${st.razemOk?'ok':'zle'}">${st.razemFb}</div>`:''}
+  </div>`;
+  if(q){
+    const odp=q.w0!=null;
+    h+=`<div class="sc-sek"><div class="sc-etyk">3. Teraz Ty · pytanie ${st.qi+1} z 3</div>
+      <div class="pyt">${q.t}</div>
+      ${st.podp&&!odp?`<div class="sc-fb">${q.w[0]}</div>`:''}
+      <div class="opcje">${q.k.map(j=>`<button class="opcja ${odp?(j===0?'ok':j===q.w0?'zle':''):''}" data-j="${j}" ${odp?'disabled':''}>${q.o[j]}</button>`).join('')}</div>
+      ${odp?`<div class="sc-fb ${q.w0===0?'ok':'zle'}">${q.w0===0?`Dobrze. ${q.w[q.w.length-1]}`:`Źle, bo ${q.w.join(' ')}`}</div>`:''}
+      <div class="rzad">
+        ${!odp?`<button class="drugi" id="k-podp">Podpowiedź</button>`:`<button class="glowny" id="k-dalej">${st.qi<2?'Następne pytanie →':'Zobacz wynik'}</button>`}
+      </div>
+    </div>`;
+  }else{
+    const zdal=st.dobre>=2;
+    if(zdal&&stanKroku(k.id)!=='ok'){SC[k.id]={stan:'ok',t:Date.now()};zapSC()}
+    const nast=KROKI_SC.find(x=>x.nr>k.nr&&!x.wkrotce);
+    h+=`<div class="sc-sek"><div class="sc-etyk">4. Próg · wynik ${st.dobre} z 3</div>
+      <div class="wynik">${st.dobre} z 3</div>
+      <p style="margin-top:8px">${zdal?'Krok zaliczony.':'Do zaliczenia potrzeba 2 z 3.'}</p>
+      <div class="rzad">
+        ${zdal&&nast?`<button class="glowny" id="k-nast">Następny krok →</button>`:`<button class="glowny" id="k-jeszcze">Spróbuj jeszcze raz</button>`}
+        ${k.temat?`<button class="drugi" id="k-cwicz">Poćwicz więcej</button>`:''}
+      </div>
+    </div>`;
+  }
+  M.innerHTML=h;
+  const g=id=>document.getElementById(id);
+  g('k-plan').onclick=()=>idz('sciezka');
+  g('k-pomin').onclick=()=>{SC[k.id]={stan:'pom',t:Date.now()};zapSC();const nast=KROKI_SC.find(x=>x.nr>k.nr&&!x.wkrotce);if(nast)otworzKrok(nast);else idz('sciezka')};
+  g('k-rys').onclick=()=>{st.rys=(st.rys+1)%3;rys()};
+  if(g('k-akcja'))g('k-akcja').onclick=()=>{
+    if(rk.sort)st.razemDane.sort((a,b)=>a-b);else st.razemPodziel=1;
+    st.razemFb=rk.ok;st.razemOk=1;st.razemI++;rys();
+  };
+  M.querySelectorAll('#k-razem-kaf .kaf.przyc').forEach(el=>el.onclick=()=>{
+    if(!rk||!rk.klik)return;
+    const idx=+el.dataset.i;
+    if(rk.klik.includes(idx)){st.razemFb=rk.ok;st.razemOk=1;st.razemI++;}
+    else{st.razemFb=rk.zle;st.razemOk=0;}
+    rys();
+  });
+  M.querySelectorAll('.k-rop').forEach(el=>el.onclick=()=>{
+    const o=rk.opcje[+el.dataset.o];
+    if(o.ok){st.razemFb=rk.ok;st.razemOk=1;st.razemI++;}
+    else{st.razemFb=rk.zle;st.razemOk=0;}
+    rys();
+  });
+  if(g('k-podp'))g('k-podp').onclick=()=>{st.podp=1;rys()};
+  M.querySelectorAll('.opcja').forEach(b=>b.onclick=()=>{
+    q.w0=+b.dataset.j;if(q.w0===0)st.dobre++;rys();
+  });
+  if(g('k-dalej'))g('k-dalej').onclick=()=>{st.qi++;st.podp=0;rys()};
+  if(g('k-nast'))g('k-nast').onclick=()=>otworzKrok(KROKI_SC.find(x=>x.nr>k.nr&&!x.wkrotce));
+  if(g('k-jeszcze'))g('k-jeszcze').onclick=()=>otworzKrok(k);
+  if(g('k-cwicz'))g('k-cwicz').onclick=()=>{
+    const tm=Z.TEMATY.find(x=>x.id===k.temat);
+    if(tm&&tm.sesja&&Z[tm.sesja])startGotowe('zadania',tm.n,Z[tm.sesja](),{temat:tm.id});
+    else if(tm)start('zadania',tm.n,typyTematu(tm),{temat:tm.id});
+  };
+}
 function vZad(){
   const p=ilePow();
   M.innerHTML=`<h2>Zadania</h2><p class="opis">Liczby losują się za każdym razem. Temat masz opanowany od 80%.</p>
   ${p?`<button class="kafel" id="pow"><span><b>Do powtórki</b><small>To, co ostatnio poszło źle, z nowymi liczbami</small></span><span class="stan">${p}</span></button>`:''}
   <h3>Najważniejsze</h3>${kafle(Z.TEMATY.filter(t=>!t.dod))}<h3>Może dojść z wykładów</h3>${kafle(Z.TEMATY.filter(t=>t.dod))}`;
-  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=Z.TEMATY.find(x=>x.id===b.dataset.t);start('zadania',t.n,typyTematu(t),{temat:t.id})});
+  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=Z.TEMATY.find(x=>x.id===b.dataset.t);if(t.sesja&&Z[t.sesja])startGotowe('zadania',t.n,Z[t.sesja](),{temat:t.id});else start('zadania',t.n,typyTematu(t),{temat:t.id})});
   if(p)document.getElementById('pow').onclick=()=>start('zadania','Do powtórki',Z.miesz(Object.keys(D.pow)).slice(0,8),{});
 }
 const KAT={podstawy:'Podstawowe pojęcia',proby:'Rodzaje prób',srodek:'Średnia, mediana, moda',rozrzut:'Rozrzut',polozenie:'Kwantyle i z-score',ksztalt:'Kształt rozkładu',skale:'Skale pomiarowe'};
@@ -205,6 +450,8 @@ function vKon(){
   ${zl.length?`<h3>${s.test?'Błędy z rozwiązaniami':'Do poprawy'}</h3>`+zl.map(z=>`<div class="blad"><div class="pyt">${z.t}</div><p style="margin-top:10px">Twoja odpowiedź: ${z.o[z.w0]}</p><p><b style="color:var(--dobrze)">Poprawna: ${z.o[0]}</b></p>${roz(z)}</div>`).join(''):''}`;
   document.getElementById('k').onclick=()=>{const w=s.skad;D.ses=null;zap();idz(w)};
   document.getElementById('j').onclick=()=>{
+    const tm=s.temat&&Z.TEMATY.find(x=>x.id===s.temat);
+    if(tm&&tm.sesja&&Z[tm.sesja]){startGotowe(s.skad,s.tyt,Z[tm.sesja](),{temat:s.temat});return}
     let t=a.map(z=>z.typ);
     if(s.test)t=(s.tyt==='Szerszy zakres'?losTeoria(7,()=>1).concat(Z.TEST_PLUS):losTeoria(10,k=>k!=='skale').concat(Z.TEST));
     start(s.skad,s.tyt,t,{test:s.test,temat:s.temat})};

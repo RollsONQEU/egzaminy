@@ -112,6 +112,85 @@ const G = {
       [0, 1].flatMap(i => [`${'AB'[i]} po sortowaniu: ${lista(W[i].slice(0, 4))} | ${lista(W[i].slice(4))}`, `${'AB'[i]}: mediana ${f(med(W[i]))}, Q1 = ${f(q[i][0])}, Q3 = ${f(q[i][1])}, IQR = ${f(I[i])}, Q = ${f(I[i] / 2)}`]).concat(`Mniejszy IQR ma ${A}, więc tam wyniki są stabilniejsze.`),
       { p: 'Max minus min to rozstęp, a nie IQR.', d: { W, I } });
   },
+  kwartylPojecie() {
+    const t = r(1, 3);
+    if (t === 1) {
+      const s = rosnaco(7, r(10, 40), 2, 9);
+      return mk(1, `Uporządkowane wyniki 7 osób: ${dane(s)} Ile wynosi Q2 (mediana)?`, f(s[3]), [f(s[2]), f(s[4]), f(s[1])],
+        ['Q2 to mediana, czyli środkowa wartość w posortowanym ciągu.', `Przy 7 liczbach środek to 4. liczba: ${f(s[3])}.`], { d: { s, v: s[3] } });
+    }
+    if (t === 2) {
+      const w = los([
+        ['Ile procent danych leży poniżej kwartyla Q1?', '25%', ['50%', '75%', '10%'], 'Q1 odcina dolną ćwiartkę, czyli 25% najmniejszych wyników.'],
+        ['Ile procent danych leży między Q1 a Q3?', '50%', ['25%', '75%', '100%'], 'Od Q1 do Q3 mieszczą się dwie środkowe ćwiartki, czyli połowa danych.'],
+        ['Ile procent danych leży powyżej kwartyla Q3?', '25%', ['50%', '75%', '30%'], 'Q3 odcina górną ćwiartkę, czyli 25% największych wyników.']
+      ]);
+      return mk(1, w[0], w[1], w[2], [w[3]]);
+    }
+    const s = rosnaco(8, r(10, 40), 2, 8);
+    return mk(1, `Dane posortowane: ${dane(s)} Które liczby tworzą dolną połowę do wyznaczenia Q1?`,
+      lista(s.slice(0, 4)), [lista(s.slice(4)), lista(s.slice(0, 3)), lista(s.slice(2, 6))],
+      ['Przy 8 liczbach dzielisz ciąg na dwie równe połowy po 4 liczby.', `Dolna połowa to pierwsze 4 liczby: ${lista(s.slice(0, 4))}.`], { d: { s } });
+  },
+  kwartylPolowka() {
+    const n = los([7, 8]), s = rosnaco(n, r(10, 50), 2, 10), q = polowki(s), ktory = Math.random() < .5 ? 0 : 1;
+    const nazwa = ktory ? 'Q3' : 'Q1', ok = q[ktory];
+    const pol = ktory ? s.slice((n + 1) >> 1) : s.slice(0, n >> 1);
+    const zle = n === 8
+      ? (ktory ? [s[5], s[6], q[0]] : [s[1], s[2], q[1]])
+      : (ktory ? [s[4], (s[4] + s[5]) / 2, q[0]] : [s[2], (s[1] + s[2]) / 2, q[1]]);
+    const w = n === 8
+      ? [`Połowy mają po 4 liczby: ${lista(s.slice(0, 4))} | ${lista(s.slice(4))}.`, `${nazwa} to średnia dwóch środkowych w ${ktory ? 'górnej' : 'dolnej'} połowie: (${f(pol[1])} + ${f(pol[2])}) / 2 = ${f(ok)}.`]
+      : [`Przy 7 liczbach pomijasz środkową (${f(s[3])}): ${lista(s.slice(0, 3))} | ${f(s[3])} | ${lista(s.slice(4))}.`, `${nazwa} to środek ${ktory ? 'górnej' : 'dolnej'} trójki: ${f(ok)}.`];
+    return mk(1, `Dane są posortowane (${n} liczb). Oblicz ${nazwa}.${dane(s)}`, f(ok), zle.map(x => f(x)), w,
+      { p: n === 7 ? 'Przy nieparzystej liczbie danych środkową wartość pomijasz.' : undefined, d: { n, s, ktory, ok } });
+  },
+  iqrProste() {
+    const s = rosnaco(8, r(10, 40), 2, 10), q = polowki(s), iqr = q[1] - q[0];
+    if (Math.random() < .5) {
+      return mk(1, `Dla zestawu danych Q1 = ${f(q[0])}, a Q3 = ${f(q[1])}. Ile wynosi IQR?`, f(iqr),
+        [f(iqr / 2), f(q[0] + q[1]), f(s[7] - s[0])],
+        [`IQR = Q3 − Q1 = ${f(q[1])} − ${f(q[0])} = ${f(iqr)}.`], { d: { q, iqr } });
+    }
+    const a = miesz(s);
+    return mk(2, `Oblicz IQR dla tych 8 liczb.${dane(a)}`, f(iqr),
+      [f(iqr / 2), f(s[7] - s[0]), f(s[5] - s[2])],
+      [...krokiKw(s, q), `IQR = ${f(q[1])} − ${f(q[0])} = ${f(iqr)}.`], { p: 'Najpierw posortuj liczby.', d: { s, q, iqr } });
+  },
+  odchCwiartkowe() {
+    const q1 = r(15, 40), iqr = r(4, 20) * 2, q3 = q1 + iqr, Q = iqr / 2;
+    if (Math.random() < .5) {
+      return mk(1, `Rozstęp międzykwartylowy IQR wynosi ${iqr}. Ile wynosi odchylenie ćwiartkowe Q?`, f(Q),
+        [f(iqr * 2), f(iqr), f(Q + 2)],
+        [`Q = IQR / 2 = ${iqr} / 2 = ${f(Q)}.`], { d: { iqr, Q } });
+    }
+    return mk(1, `W zestawie danych Q1 = ${q1}, a Q3 = ${q3}. Oblicz odchylenie ćwiartkowe Q.`, f(Q),
+      [f(iqr), f(iqr * 2), f((q1 + q3) / 2)],
+      [`IQR = Q3 − Q1 = ${q3} − ${q1} = ${iqr}.`, `Q = IQR / 2 = ${iqr} / 2 = ${f(Q)}.`], { d: { iqr, Q } });
+  },
+  sklepyKrok() {
+    const a = rosnaco(8, r(30, 50), 1, 4), b = rosnaco(8, r(10, 30), 5, 16);
+    const zam = Math.random() < .5, W = zam ? [b, a] : [a, b], q = W.map(polowki), I = q.map(y => y[1] - y[0]);
+    const t = r(1, 3);
+    if (t === 1) {
+      const i = r(0, 1), Z = 'AB'[i], niep = miesz(W[i]);
+      return mk(2, `Zestaw ${Z}: ${dane(niep)} Ile wynosi Q1 po posortowaniu?`, f(q[i][0]),
+        [f(q[i][1]), f(niep[1] + (niep[2] - niep[1]) / 2), f(W[i][2])],
+        [`Po posortowaniu: ${lista(W[i].slice(0, 4))} | ${lista(W[i].slice(4))}.`, `Q1 = (${f(W[i][1])} + ${f(W[i][2])}) / 2 = ${f(q[i][0])}.`],
+        { p: 'Nie licz Q1 z nieposortowanych liczb.', d: { s: W[i], ok: q[i][0] } });
+    }
+    if (t === 2) {
+      const i = r(0, 1), Z = 'AB'[i];
+      return mk(2, `Zestaw ${Z} po posortowaniu: ${dane(W[i])} Ile wynosi IQR?`, f(I[i]),
+        [f(I[i] / 2), f(W[i][7] - W[i][0]), f(q[i][1])],
+        [...krokiKw(W[i], q[i]), `IQR = ${f(q[i][1])} − ${f(q[i][0])} = ${f(I[i])}.`], { d: { s: W[i], ok: I[i] } });
+    }
+    const l = I[0] < I[1] ? 0 : 1, A = 'AB'[l], B = 'AB'[1 - l];
+    return mk(2, `Zestaw A ma IQR = ${f(I[0])}, a zestaw B ma IQR = ${f(I[1])}. Który zestaw jest stabilniejszy?`,
+      `Zestaw ${A}, bo ma mniejszy IQR`, [`Zestaw ${B}, bo ma większy IQR`, `Oba tak samo`, `Nie da się ocenić z IQR`],
+      [`Mniejszy IQR oznacza mniejszy rozrzut środkowych 50% danych. ${f(I[l])} < ${f(I[1 - l])}, więc stabilniejszy jest ${A}.`],
+      { d: { I, l } });
+  },
   moda() {
     const K = miesz(los([['TikTok', 'Instagram', 'Facebook', 'Snapchat', 'X'], ['Netflix', 'YouTube', 'Disney+', 'HBO Max', 'Prime Video'], ['Kawa', 'Herbata', 'Woda', 'Sok', 'Cola']])), a = r(8, 15), b = Math.floor(a / 2) + r(-1, 1), c = b - r(1, 2), d = Math.max(1, c - 1), w = [a, b, c, d, 1], n = suma(w), se = Math.sqrt(a * b / n) / (a + b);
     return mk(3, `Ankieta o ulubioną opcję. Jaka jest moda i jaki jest błąd modalnej?${tab(['Odpowiedź', 'Liczba osób'], K.map((x, i) => [x, w[i]]))}`, `Moda: ${K[0]}, błąd mały`, [`Moda: ${K[0]}, błąd duży`, `Moda: ${K[1]}, błąd mały`, `Moda: ${K[4]}, błąd duży`],
@@ -226,12 +305,44 @@ const T = [
 const teoria = i => { const q = T[i]; return { typ: 't' + i, kat: q[0], pkt: 1, t: q[1], o: [q[2], ...q[3]], w: [q[4]] }; };
 function gen(typ) {
   if (/^t\d+$/.test(typ)) return teoria(+typ.slice(1));
+  if (/^sklepyKrok\d+$/.test(typ)) typ = 'sklepyKrok';
   for (let i = 0; i < 500; i++) { const z = G[typ](); if (z && z.o.length === 4) { z.typ = typ; return z; } }
   throw new Error('Nie udało się wylosować: ' + typ);
 }
+function sklepySesja() {
+  const [co, N] = los([['Sprzedaż w dwóch sklepach przez 8 tygodni (szt.)', 'Sklep'], ['Czas oczekiwania w dwóch infoliniach przez 8 dni (min)', 'Infolinia'], ['Liczba zamówień w dwóch magazynach przez 8 dni', 'Magazyn']]);
+  const a = rosnaco(8, r(30, 50), 1, 4), b = rosnaco(8, r(10, 30), 5, 16);
+  const zam = Math.random() < .5, W = zam ? [b, a] : [a, b], M = W.map(miesz);
+  const q = W.map(polowki), I = q.map(y => y[1] - y[0]), mA = med(W[0]);
+  const l = I[0] < I[1] ? 0 : 1, A = 'AB'[l], B = 'AB'[1 - l];
+  const opis = `<p class="opis" style="margin-top:8px">${co}</p><div class="zestaw-box"><div><b>${N} A:</b> ${lista(M[0])}</div><div><b>${N} B:</b> ${lista(M[1])}</div></div>`;
+  const z1 = mk(1, `Krok 1 z 7: Posortuj dane dla ${N} A.${opis}`,
+    lista(W[0]), [lista(M[0]), lista(W[0].slice().reverse()), lista([W[0][0], W[0][2], W[0][1], ...W[0].slice(3)])],
+    [`Ustaw liczby od najmniejszej do największej: ${lista(W[0])}.`]);
+  const z2 = mk(1, `Krok 2 z 7: Oblicz medianę dla ${N} A.<div class="zestaw-box"><div><b>Posortowane A:</b> ${lista(W[0])}</div></div>`,
+    f(mA), [f(W[0][3]), f(W[0][4]), f(q[0][0])],
+    [`Środkowe dwie liczby to ${f(W[0][3])} i ${f(W[0][4])}.`, `(${f(W[0][3])} + ${f(W[0][4])}) / 2 = ${f(mA)}.`]);
+  const z3 = mk(1, `Krok 3 z 7: Oblicz Q1 dla ${N} A.<div class="zestaw-box"><div><b>Dolna połowa A:</b> ${lista(W[0].slice(0, 4))}</div></div>`,
+    f(q[0][0]), [f(W[0][1]), f(W[0][2]), f(q[0][1])],
+    [`Środek dolnej połowy: (${f(W[0][1])} + ${f(W[0][2])}) / 2 = ${f(q[0][0])}.`]);
+  const z4 = mk(1, `Krok 4 z 7: Oblicz Q3 dla ${N} A.<div class="zestaw-box"><div><b>Górna połowa A:</b> ${lista(W[0].slice(4))}</div></div>`,
+    f(q[0][1]), [f(W[0][5]), f(W[0][6]), f(q[0][0])],
+    [`Środek górnej połowy: (${f(W[0][5])} + ${f(W[0][6])}) / 2 = ${f(q[0][1])}.`]);
+  const z5 = mk(1, `Krok 5 z 7: Oblicz IQR dla ${N} A.<div class="zestaw-box"><div>Q1 = ${f(q[0][0])}, Q3 = ${f(q[0][1])}</div></div>`,
+    f(I[0]), [f(I[0] / 2), f(W[0][7] - W[0][0]), f(q[0][0] + q[0][1])],
+    [`IQR = Q3 − Q1 = ${f(q[0][1])} − ${f(q[0][0])} = ${f(I[0])}.`]);
+  const z6 = mk(2, `Krok 6 z 7: Teraz ${N} B. Posortuj i policz IQR.<div class="zestaw-box"><div><b>${N} B:</b> ${lista(M[1])}</div></div>`,
+    f(I[1]), [f(I[1] / 2), f(W[1][7] - W[1][0]), f(I[0])],
+    [...krokiKw(W[1], q[1]), `IQR B = ${f(q[1][1])} − ${f(q[1][0])} = ${f(I[1])}.`], { p: 'Najpierw posortuj dane B.' });
+  const z7 = mk(1, `Krok 7 z 7: Który zestaw ma stabilniejsze wyniki?<div class="zestaw-box"><div><b>${N} A:</b> IQR = ${f(I[0])}, Q = ${f(I[0] / 2)}</div><div><b>${N} B:</b> IQR = ${f(I[1])}, Q = ${f(I[1] / 2)}</div></div>`,
+    `${N} ${A}, bo ma mniejszy IQR`, [`${N} ${B}, bo ma większy IQR`, `Oba tak samo`, `Nie da się porównać`],
+    [`Mniejszy IQR oznacza mniejszy rozrzut środkowych 50% wyników. ${f(I[l])} < ${f(I[1 - l])}, więc stabilniejszy jest ${N} ${A}.`]);
+  return [z1, z2, z3, z4, z5, z6, z7].map((z, i) => ({ ...z, typ: 'sklepyKrok' + i }));
+}
+
 const TEMATY = [
   { id: 'kw', n: 'Kwartyle, IQR i Q', o: 'Mediana połówek, rozstęp, co znaczy wynik', g: ['kwartyle', 'iqr', 'iqrZnaczenie'], ile: 6 },
-  { id: 'skl', n: 'Porównanie dwóch zestawów', o: 'Najdłuższe zadanie, 8 punktów w teście', g: ['sklepy'], ile: 3 },
+  { id: 'skl', n: 'Porównanie dwóch zestawów', o: '8 punktów w teście, rozbite na 7 małych kroków', g: ['sklepyKrok'], ile: 7, sesja: 'sklepySesja' },
   { id: 'war', n: 'Wariancja i odchylenie', o: 'Pięć liczb, krok po kroku', g: ['wariancja'], ile: 4 },
   { id: 'sr', n: 'Średnia ważona', o: 'Widownia i czas, oceny i ECTS', g: ['wazona'], ile: 4 },
   { id: 'ksz', n: 'Średnia, mediana, kształt', o: 'Prawoskośny czy lewoskośny', g: ['ksztalt', 'miary', 'tabela', 'ksztalt'], ile: 6 },
@@ -246,6 +357,6 @@ const TEMATY = [
 ];
 const TEST = ['wariancja', 'wazona', 'ksztalt', 'kwartyle', 'iqrZnaczenie', 'moda', 'kurtoza', 'zscore', 'sklepy'];
 const TEST_PLUS = ['skala', 'skala', 'proba', 'wazona', 'ksztalt', 'iqr', 'bladMody', 'skosnoscWzor', 'zscore', 'cv', 'dominantaP', 'medianaP', 'sklepy'];
-const API = { G, T, gen, teoria, miesz, r, f, TEMATY, TEST, TEST_PLUS };
+const API = { G, T, gen, teoria, miesz, r, f, TEMATY, TEST, TEST_PLUS, sklepySesja };
 if (typeof module !== 'undefined') module.exports = API; else root.ZAD = API;
 })(this);
