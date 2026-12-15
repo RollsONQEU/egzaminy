@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pl" data-motyw="grafit">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Statystyka — zadania</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<meta name="theme-color" content="#fbfbf9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Egzaminy">
+<style>
+:root{color-scheme:light;--tlo:#fbfbf9;--karta:#fff;--tusz:#1a222b;--szary:#5b6470;--slaby:#8a94a0;--akcent:#37424d;--akcent-tlo:#eceff2;--linia:#e0e4e8;--dobrze:#166534;--dobrze-tlo:#f0fdf4;--zle:#991b1b;--zle-tlo:#fef2f2}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--tlo);color:var(--tusz);padding-bottom:calc(env(safe-area-inset-bottom) + 84px)}
+header{position:sticky;top:0;z-index:5;background:var(--tlo);border-bottom:1px solid var(--linia);padding:calc(env(safe-area-inset-top) + 11px) 16px 11px;display:flex;justify-content:space-between;align-items:center}
+header a{color:var(--szary);text-decoration:none;font-size:14px;font-weight:600;padding:6px 0}
+header b{font-size:16px;color:var(--akcent)}
+main{max-width:640px;margin:0 auto;padding:16px 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+h2{font-size:20px;margin:2px 0 4px;letter-spacing:-.01em}
+h3{font-size:15px;color:var(--szary);margin:22px 0 8px}
+.opis{color:var(--szary);font-size:14px;margin-bottom:14px}
+.kafel{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:13px 14px;margin-bottom:8px}
+.kafel:active{background:var(--akcent-tlo)}
+.kafel b{display:block;font-size:16px}.kafel small{display:block;color:var(--szary);font-size:13.5px}
+.stan{flex:none;font-size:13px;font-weight:700;color:var(--slaby);font-variant-numeric:tabular-nums}
+.stan.ok{color:var(--dobrze)}
+.glowny{width:100%;background:var(--akcent);color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700;font-size:16px}
+.glowny:disabled{opacity:.35}
+.drugi{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:12px 14px;font-weight:600;font-size:15px}
+.rzad{display:flex;gap:8px;margin-top:12px}.rzad>*{flex:1}
+.gora{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--szary);margin-bottom:8px}
+.gora button{border:0;background:none;color:var(--szary);font-weight:600;padding:8px 0}
+.postep{height:5px;background:var(--linia);border-radius:3px;overflow:hidden;margin-bottom:14px}.postep i{display:block;height:100%;background:var(--akcent)}
+.pyt{font-size:18px;font-weight:600;line-height:1.42}
+.pkt{font-size:13px;color:var(--szary);margin-bottom:6px}
+.liczby{font-size:20px;margin-top:10px;font-variant-numeric:tabular-nums;line-height:1.5}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:15px;font-weight:400;font-variant-numeric:tabular-nums}
+th{text-align:left;font-size:13px;color:var(--szary);font-weight:600}th,td{padding:7px 8px;border-bottom:1px solid var(--linia);vertical-align:top}
+.ramka{overflow-x:auto}
+.opcje{display:grid;gap:8px;margin-top:16px}
+.opcja{text-align:left;background:var(--karta);border:1.5px solid var(--linia);border-radius:12px;padding:13px 14px;min-height:50px;font-size:16px}
+.opcja.wyb{border-color:var(--akcent);background:var(--akcent-tlo)}
+.opcja.ok{border-color:var(--dobrze);background:var(--dobrze-tlo)}.opcja.zle{border-color:var(--zle);background:var(--zle-tlo)}
+.roz{margin-top:14px;background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:13px 15px;font-size:15px}
+.roz b.ok{color:var(--dobrze)}.roz b.zle{color:var(--zle)}
+.roz ol{margin:8px 0 0 20px}.roz li{margin:5px 0}.roz p{margin-top:8px}
+.pul{background:var(--zle-tlo);border-radius:8px;padding:9px 11px}
+.wynik{font-size:46px;font-weight:800;line-height:1.1;color:var(--akcent)}
+.blad{border-top:1px solid var(--linia);padding:16px 0}
+details.kal{margin-top:14px}details.kal summary{color:var(--szary);font-weight:600;font-size:14px;padding:8px 0;cursor:pointer}
+.ekran{background:var(--karta);border:1px solid var(--linia);border-radius:10px;padding:9px 12px;min-height:62px;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ekran b{display:block;font-size:21px}.ekran span{color:var(--szary);font-size:15px}
+.klaw{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:6px}
+.klaw button{height:46px;border:1px solid var(--linia);border-radius:9px;background:var(--karta);font-size:18px}
+.klaw button:last-child{grid-column:1/-1}
+.klaw button.d{background:var(--akcent-tlo)}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--karta);border-top:1px solid var(--linia);display:grid;grid-template-columns:repeat(4,1fr);padding:4px 4px calc(env(safe-area-inset-bottom) + 4px);z-index:6}
+nav button{border:0;background:none;min-height:50px;font-size:14px;font-weight:600;color:var(--slaby)}
+nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
+/* ściąga */
+.sc h2{margin:26px 0 8px}.sc>p{font-size:14px;color:var(--szary)}
+.sc .karta{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.sc .karta h3{margin:0 0 3px;color:var(--akcent);font-size:16px}.sc .karta p{font-size:15px;margin-top:5px}
+.sc .wzor{font-family:Georgia,serif;font-variant-numeric:lining-nums;font-size:18px!important;overflow-x:auto;padding:3px 0}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 4px;line-height:1.3;white-space:nowrap}
+.fr>span:first-child{border-bottom:1.4px solid var(--tusz);padding:0 5px 2px}.fr>span:last-child{padding:2px 5px 0}
+.sc .prz{color:var(--szary)}.sc table{font-size:14px}.sc .ramka table{min-width:520px}.sc .para td:first-child{color:var(--szary);width:34%}
+.sc .blok{background:var(--akcent-tlo);border-radius:12px;padding:13px 15px;margin-top:16px;font-size:15px}.sc .etykieta{display:block;font-weight:700;margin-bottom:4px}
+</style>
+</head>
+<body>
+<header><a href="../index.html">‹ Egzaminy</a><b>Statystyka</b></header>
+<main id="m"></main>
+<nav id="nav"><button data-w="zadania">Zadania</button><button data-w="teoria">Teoria</button><button data-w="test">Test</button><button data-w="sciaga">Ściąga</button></nav>
+<template id="sc"><p>Przykłady są na liczbach 2, 4, 4, 6, 9, chyba że podano inne.</p><h2>Środek danych</h2><div><div class="karta"><h3>Średnia arytmetyczna</h3><p class="wzor">x̄ = <span class="fr"><span>Σx</span><span>n</span></span></p><p>Suma liczb przez ich liczbę. Wrażliwa na wartości skrajne.</p><p class="prz">25 / 5 = <b>5</b></p></div><div class="karta"><h3>Średnia ważona</h3><p class="wzor">x̄<sub>w</sub> = <span class="fr"><span>Σ(w · x)</span><span>Σw</span></span></p><p>Każdą liczbę mnożysz przez wagę. Na dole suma wag.</p><p class="prz">1200 przez 30 min i 1500 przez 60 min: (36&nbsp;000 + 90&nbsp;000) / 90 = <b>1400</b></p></div><div class="karta"><h3>Mediana</h3><p>Posortuj i weź środkową. Przy parzystej liczbie danych średnia dwóch środkowych. Odporna na wartości skrajne.</p><p class="prz">2, 4, <b>4</b>, 6, 9</p></div><div class="karta"><h3>Dominanta (moda)</h3><p>Wartość, która występuje najczęściej. Może jej nie być. Jedyna działa dla danych nominalnych.</p><p class="prz">Czwórka jest dwa razy, więc <b>4</b></p></div></div>
+<h2>Rozrzut wokół średniej</h2><div><div class="karta"><h3>Wariancja populacji</h3><p class="wzor">σ² = <span class="fr"><span>Σ(x − x̄)²</span><span>N</span></span></p><p>Domyślna wersja, gdy w zadaniu nie ma słowa „próba”.</p><p class="prz">9 + 1 + 1 + 1 + 16 = 28, 28 / 5 = <b>5,6</b></p></div><div class="karta"><h3>Wariancja próby</h3><p class="wzor">s² = <span class="fr"><span>Σ(x − x̄)²</span><span>n − 1</span></span></p><p>Gdy zadanie mówi wprost, że to próba. Wychodzi większa.</p><p class="prz">28 / 4 = <b>7</b></p></div><div class="karta"><h3>Odchylenie standardowe</h3><p class="wzor">σ = √σ²</p><p>Pierwiastek z wariancji. Jest w jednostkach danych, a wariancja w ich kwadratach.</p><p class="prz">√5,6 = <b>2,37</b></p></div><div class="karta"><h3>Współczynnik zmienności</h3><p class="wzor">CV = <span class="fr"><span>σ</span><span>x̄</span></span> · 100%</p><p>Porównuje rozrzut, gdy średnie lub jednostki są różne. Poniżej 15% niska zmienność, 15–30% średnia, powyżej 30% wysoka.</p><p class="prz">2,37 / 5 = <b>47%</b>, wysoka</p></div><div class="karta"><h3>Rozstęp</h3><p class="wzor">R = max − min</p><p>Najprostszy. Psuje go jedna skrajna wartość.</p><p class="prz">9 − 2 = <b>7</b></p></div><div class="karta"><h3>z-score</h3><p class="wzor">z = <span class="fr"><span>x − x̄</span><span>σ</span></span></p><p>O ile odchyleń standardowych wynik leży od średniej. Plus powyżej, minus poniżej.</p><p class="prz">Dla 9: (9 − 5) / 2,37 = <b>+1,69</b></p></div></div>
+<h2>Kwartyle</h2><div><div class="karta"><h3>Kwartyle połówkami</h3><p>Posortuj i podziel na pół. Q1 to mediana dolnej połowy, Q3 górnej. Przy nieparzystej liczbie danych środkową pomijasz. Q2 to mediana.</p><p class="prz">2, 4 | 4 | 6, 9: Q1 = <b>3</b>, Q3 = <b>7,5</b></p></div><div class="karta"><h3>Kwartyle wzorem</h3><p class="wzor">h = p · (n + 1)</p><p>h to miejsce w szeregu. Jeśli nie jest całkowite: dolna liczba + ułamek · (górna − dolna). Dla Q1 p = 0,25, dla Q3 p = 0,75.</p><p class="prz">Q1: h = 1,5, czyli 2 + 0,5 · (4 − 2) = <b>3</b></p></div><div class="karta"><h3>Rozstęp międzykwartylowy</h3><p class="wzor">IQR = Q3 − Q1</p><p>Środkowe 50% danych mieści się w takim zakresie. Mniejszy IQR to stabilniejsze wyniki.</p><p class="prz">7,5 − 3 = <b>4,5</b></p></div><div class="karta"><h3>Odchylenie ćwiartkowe</h3><p class="wzor">Q = <span class="fr"><span>IQR</span><span>2</span></span></p><p>O ile typowo wartości odbiegają od mediany.</p><p class="prz">4,5 / 2 = <b>2,25</b></p></div></div>
+<h2>Kształt rozkładu</h2><div><div class="karta"><h3>Skośność</h3><p class="wzor"><span class="fr"><span>Σ(x − x̄)³ / n</span><span>σ³</span></span></p><p>0 symetryczny. Powyżej 0 prawoskośny. Poniżej 0 lewoskośny.</p><p class="prz">(−27 − 1 − 1 + 1 + 64) / 5 = 7,2, 7,2 / 13,25 = <b>0,54</b></p></div><div class="karta"><h3>Kurtoza</h3><p class="wzor"><span class="fr"><span>Σ(x − x̄)⁴ / n</span><span>σ⁴</span></span></p><p>Około 3 normalny. Powyżej 3 leptokurtyczny (spiczasty, ciężkie ogony). Poniżej 3 platykurtyczny (płaski).</p><p class="prz">340 / 5 = 68, 68 / 31,36 = <b>2,17</b></p></div></div>
+<table><thead><tr><th>Kształt</th><th>Kolejność miar</th><th>Ogon</th><th>Przykład</th></tr></thead><tbody>
+<tr><td>Prawoskośny</td><td>moda &lt; mediana &lt; średnia</td><td>w prawo</td><td>zarobki z jednym prezesem</td></tr>
+<tr><td>Symetryczny</td><td>moda = mediana = średnia</td><td>równe</td><td>rozkład normalny</td></tr>
+<tr><td>Lewoskośny</td><td>średnia &lt; mediana &lt; moda</td><td>w lewo</td><td>łatwy test, jeden bardzo słaby wynik</td></tr>
+</tbody></table>
+<h2>Przedziały i błąd modalnej</h2>
+<p>Przykład dla przedziałów. 0–10: 4 osoby, 10–20: 12, 20–30: 18, 30–40: 6. Razem 40.</p><div><div class="karta"><h3>Dominanta z przedziałów</h3><p class="wzor">D = L + <span class="fr"><span>f<sub>m</sub> − f<sub>m−1</sub></span><span>(f<sub>m</sub> − f<sub>m−1</sub>) + (f<sub>m</sub> − f<sub>m+1</sub>)</span></span> · h</p><p>L: dolna granica najliczniejszego przedziału. f<sub>m</sub>: jego liczebność. f<sub>m−1</sub> i f<sub>m+1</sub>: sąsiednie. h: szerokość.</p><p class="prz">20 + 6 / (6 + 12) · 10 = <b>23,33</b></p></div><div class="karta"><h3>Mediana z przedziałów</h3><p class="wzor">Me = L + <span class="fr"><span>n/2 − F</span><span>f</span></span> · h</p><p>L: dolna granica przedziału, w którym jest osoba nr n/2. F: suma liczebności wcześniejszych przedziałów. f: liczebność tego przedziału.</p><p class="prz">n/2 = 20, F = 16: 20 + 4 / 18 · 10 = <b>22,22</b></p></div><div class="karta"><h3>Błąd modalnej</h3><p class="wzor">SE = <span class="fr"><span>√(f₁ · f₂ / n)</span><span>f₁ + f₂</span></span></p><p>f₁: liczba odpowiedzi w modzie. f₂: w sąsiedniej kategorii. n: wszystkie. Do 0,15 mały, 0,2–0,3 średni, powyżej 0,3 duży.</p><p class="prz">5 i 3 z 20 odpowiedzi: √0,75 / 8 = <b>0,108</b>, mały</p></div></div>
+<h2>Skale pomiarowe</h2>
+<p>Każda kolejna skala umie wszystko to, co poprzednia.</p>
+<table><thead><tr><th>Skala</th><th>Co wolno</th><th>Przykłady</th><th>Typowy błąd</th></tr></thead><tbody>
+<tr><td><strong>Nominalna</strong></td><td>tylko „takie samo” lub „inne”, moda</td><td>płeć, miasto, marka auta</td><td>średnia z kodów 1 i 2</td></tr>
+<tr><td><strong>Porządkowa</strong></td><td>kolejność, mediana</td><td>wykształcenie, oceny, satysfakcja 1–5</td><td>średnia, bo odstępy nie są równe</td></tr>
+<tr><td><strong>Przedziałowa</strong></td><td>różnice, średnia. Zero jest umowne</td><td>temperatura w °C, IQ, rok urodzenia</td><td>„40°C to dwa razy cieplej niż 20°C”</td></tr>
+<tr><td><strong>Ilorazowa</strong></td><td>wszystko, też „ile razy więcej”. Zero oznacza brak</td><td>wiek, dochód, liczba klientów</td><td>mieszanie jednostek</td></tr>
+</tbody></table>
+<h2>Pojęcia</h2>
+<table class="para"><tbody>
+<tr><td>Populacja i próba</td><td>Wszystkie badane jednostki i część z nich wybrana do badania.</td></tr>
+<tr><td>Jednostka i cecha</td><td>Pojedynczy element populacji, np. student, i jego właściwość, np. wiek.</td></tr>
+<tr><td>Statystyka opisowa</td><td>Opisuje dane, które mamy. Nie wyciąga wniosków o populacji.</td></tr>
+<tr><td>Wnioskowanie (indukcyjna)</td><td>Z próby o całej populacji. Zawsze z ryzykiem błędu. Wymaga losowej i odpowiednio dużej próby.</td></tr>
+<tr><td>Próba losowa</td><td>Każdy ma równe szanse. Najbardziej reprezentatywna.</td></tr>
+<tr><td>Próba wygodna</td><td>Kto jest pod ręką, np. znajomi ze studiów.</td></tr>
+<tr><td>Próba ochotnicza</td><td>Ludzie zgłaszają się sami, np. sonda w internecie. Najbardziej zniekształcona przez aktywnych.</td></tr>
+<tr><td>Konceptualizacja</td><td>Co dokładnie znaczy to, co chcę zmierzyć.</td></tr>
+<tr><td>Operacjonalizacja</td><td>Jak to zmierzę, np. pytaniem w skali 1–10.</td></tr>
+<tr><td>Kwantyle</td><td>Mediana dzieli dane na 2 części, kwartyle na 4, decyle na 10, percentyle na 100. P90: 90% danych jest mniejszych lub równych.</td></tr>
+<tr><td>Boxplot</td><td>Pudełko od Q1 do Q3, kreska w środku to mediana, wąsy do najmniejszej i największej wartości, osobne punkty to wartości odstające.</td></tr>
+<tr><td>Funkcje w R</td><td>mean średnia, median mediana, var wariancja, sd odchylenie, min i max, sum suma. var i sd dzielą przez n − 1.</td></tr>
+</tbody></table>
+<div class="blok klucz"><span class="etykieta">Co wybrać</span>
+Są wartości skrajne: mediana i IQR.<br>
+Dane symetryczne: średnia i odchylenie standardowe.<br>
+Kategorie, np. ulubiona aplikacja: moda.<br>
+Porównanie dwóch grup o różnych średnich: CV.<br>
+Wynik jednej osoby na tle grupy: z-score.</div>
+</template>
+<script src="zadania.js"></script>
+<script>
+(function(){
+const Z=window.ZAD,M=document.getElementById('m'),K='egz_stat_v1';
+let D={wyn:{},pow:{},t:{},testy:[],ses:null};
+try{D=Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const zap=()=>{try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}};
+let widok=D.ses?'ses':'zadania';
+const PROG=.6;
+const gotowe=z=>({...z,k:Z.miesz([0,1,2,3]),w0:null});
+const stanT=t=>{const w=D.wyn[t.id];return w==null?'<span class="stan">nowe</span>':`<span class="stan ${w>=80?'ok':''}">${w}%</span>`};
+const ilePow=()=>Object.keys(D.pow).length;
+function rys(){
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('a',b.dataset.w===(widok==='ses'?D.ses.skad:widok)));
+  ({zadania:vZad,teoria:vTeo,test:vTest,sciaga:vSc,ses:vSes})[widok]();
+}
+const idz=w=>{widok=w;rys();scrollTo(0,0)};
+function start(skad,tyt,typy,opt){D.ses={skad,tyt,z:typy.map(t=>gotowe(Z.gen(t))),i:0,...opt};zap();idz('ses')}
+const kafle=a=>a.map(t=>`<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span>${stanT(t)}</button>`).join('');
+function typyTematu(t){const a=[];for(let i=0;i<t.ile;i++)a.push(t.g[i%t.g.length]);return a}
+function vZad(){
+  const p=ilePow();
+  M.innerHTML=`<h2>Zadania</h2><p class="opis">Liczby losują się za każdym razem. Temat masz opanowany od 80%.</p>
+  ${p?`<button class="kafel" id="pow"><span><b>Do powtórki</b><small>To, co ostatnio poszło źle, z nowymi liczbami</small></span><span class="stan">${p}</span></button>`:''}
+  <h3>Najważniejsze</h3>${kafle(Z.TEMATY.filter(t=>!t.dod))}<h3>Może dojść z wykładów</h3>${kafle(Z.TEMATY.filter(t=>t.dod))}`;
+  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=Z.TEMATY.find(x=>x.id===b.dataset.t);start('zadania',t.n,typyTematu(t),{temat:t.id})});
+  if(p)document.getElementById('pow').onclick=()=>start('zadania','Do powtórki',Z.miesz(Object.keys(D.pow)).slice(0,8),{});
+}
+const KAT={podstawy:'Podstawowe pojęcia',proby:'Rodzaje prób',srodek:'Średnia, mediana, moda',rozrzut:'Rozrzut',polozenie:'Kwantyle i z-score',ksztalt:'Kształt rozkładu',skale:'Skale pomiarowe'};
+function vTeo(){
+  const n=Z.T.length,u=Z.T.filter((_,i)=>D.t['t'+i]===1).length;
+  M.innerHTML=`<h2>Teoria</h2><p class="opis">Umiesz ${u} z ${n} pytań. Runda bierze najpierw te, których jeszcze nie umiesz.</p>
+  <button class="glowny" id="r">Runda 10 pytań</button><h3>Albo wybierz dział</h3>${Object.keys(KAT).map(k=>{const a=Z.T.map((q,i)=>[q,i]).filter(x=>x[0][0]===k);const ok=a.filter(x=>D.t['t'+x[1]]===1).length;return `<button class="kafel" data-k="${k}"><span><b>${KAT[k]}</b></span><span class="stan ${ok===a.length?'ok':''}">${ok}/${a.length}</span></button>`}).join('')}`;
+  const ids=f=>Z.miesz(Z.T.map((q,i)=>[q,i]).filter(f).map(x=>'t'+x[1]));
+  document.getElementById('r').onclick=()=>start('teoria','Teoria',ids(()=>1).sort((a,b)=>(D.t[a]||0)-(D.t[b]||0)).slice(0,10),{});
+  M.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>start('teoria',KAT[b.dataset.k],ids(x=>x[0][0]===b.dataset.k),{}));
+}
+function losTeoria(n,kat){const a=Z.miesz(Z.T.map((q,i)=>[q,i]).filter(x=>kat(x[0][0])));return a.slice(0,n).map(x=>'t'+x[1])}
+function vTest(){
+  M.innerHTML=`<h2>Próbny test</h2><p class="opis">Odpowiedzi i rozwiązania zobaczysz dopiero na końcu. Zdajesz od 60%.</p>
+  <button class="kafel" id="a"><span><b>Jak na kolokwium</b><small>19 pytań, 40 punktów, 10 teorii i 9 zadań</small></span></button>
+  <button class="kafel" id="b"><span><b>Szerszy zakres</b><small>20 pytań, też skale, próba, CV i przedziały</small></span></button>
+  ${D.testy.length?`<h3>Twoje wyniki</h3><table><tr><th>Kiedy</th><th>Test</th><th>Punkty</th></tr>${D.testy.slice(-10).reverse().map(t=>`<tr><td>${t.d}</td><td>${t.n}</td><td>${t.p} z ${t.m} (${Math.round(t.p/t.m*100)}%)</td></tr>`).join('')}</table>`:''}`;
+  document.getElementById('a').onclick=()=>start('test','Jak na kolokwium',losTeoria(10,k=>k!=='skale').concat(Z.TEST),{test:1});
+  document.getElementById('b').onclick=()=>start('test','Szerszy zakres',losTeoria(7,()=>1).concat(Z.TEST_PLUS),{test:1});
+}
+function vSc(){M.innerHTML='<div class="sc"></div>';const c=M.firstChild;c.appendChild(document.getElementById('sc').content.cloneNode(true));c.querySelectorAll('table:not(.para)').forEach(t=>{const r=document.createElement('div');r.className='ramka';t.replaceWith(r);r.appendChild(t)})}
+const roz=(z,dob)=>`<div class="roz">${dob==null?'':`<b class="${dob?'ok':'zle'}">${dob?'Dobrze':'Źle'}</b>`}${z.w.length>1?`<ol>${z.w.map(x=>`<li>${x}</li>`).join('')}</ol>`:`<p>${z.w[0]}</p>`}${z.p?`<p class="pul">${z.p}</p>`:''}</div>`;
+function vSes(){
+  const s=D.ses;if(s.i>=s.z.length)return vKon();
+  const z=s.z[s.i],odp=z.w0!=null,pok=odp&&!s.test,h=z.h||0;
+  M.innerHTML=`<div class="gora"><button id="x">Zakończ</button><span>${s.tyt}: ${s.i+1} z ${s.z.length}</span></div><div class="postep"><i style="width:${(s.i+(odp?1:0))/s.z.length*100}%"></i></div>
+  <div class="pkt">${z.pkt} pkt${z.rep?', powtórka po błędzie':''}</div><div class="pyt">${z.t}</div>
+  ${h&&!pok?`<div class="roz"><ol>${z.w.slice(0,h).map(x=>`<li>${x}</li>`).join('')}</ol></div>`:''}
+  <div class="opcje">${z.k.map(j=>`<button class="opcja ${pok?(j===0?'ok':j===z.w0?'zle':''):(j===z.w0?'wyb':'')}" data-j="${j}" ${pok?'disabled':''}>${z.o[j]}</button>`).join('')}</div>
+  ${pok?roz(z,z.w0===0):''}
+  ${!s.test&&!odp&&z.w.length>1&&h<z.w.length-1?`<div class="rzad"><button class="drugi" id="h">${h?'Pokaż następny krok':'Pokaż pierwszy krok'}</button></div>`:''}
+  ${s.test||pok?`<div class="rzad">${s.test&&s.i?'<button class="drugi" id="w">Wstecz</button>':''}<button class="glowny" id="d" ${odp?'':'disabled'}>${s.i+1<s.z.length?'Dalej':'Pokaż wynik'}</button></div>`:''}
+  ${/^t\d/.test(z.typ)||z.typ==='skala'?'':kalHTML}`;
+  const g=id=>document.getElementById(id);
+  g('x').onclick=()=>{if(!s.test||!s.z.some(q=>q.w0!=null)||confirm('Zakończyć test bez wyniku?')){const w=s.skad;D.ses=null;zap();idz(w)}};
+  M.querySelectorAll('.opcja').forEach(b=>b.onclick=()=>{const bylo=z.w0;z.w0=+b.dataset.j;if(!s.test&&bylo==null)ocen(s,z);zap();const y=scrollY;rys();scrollTo(0,y);if(!s.test){const e=M.querySelector('.roz');if(e)e.scrollIntoView({block:'nearest',behavior:'smooth'})}});
+  if(g('h'))g('h').onclick=()=>{z.h=h+1;zap();rys()};
+  if(g('w'))g('w').onclick=()=>{s.i--;zap();idz('ses')};
+  if(g('d'))g('d').onclick=()=>{s.i++;if(s.i>=s.z.length)koniec(s);zap();idz('ses')};
+  if(g('kal'))kal(g('kal'));
+}
+function ocen(s,z){
+  const ok=z.w0===0&&!z.h;
+  if(/^t\d/.test(z.typ))D.t[z.typ]=z.w0===0?1:-1;
+  s.bl=s.bl||{};
+  // z powtórki znika dopiero w rundzie, w której nie było w nim błędu
+  if(z.w0!==0){D.pow[z.typ]=1;s.bl[z.typ]=1}else if(ok&&!s.bl[z.typ])delete D.pow[z.typ];
+  if(!s.test&&z.w0!==0&&!z.rep)s.z.push({...gotowe(Z.gen(z.typ)),rep:1});
+}
+function koniec(s){
+  const a=s.z.filter(z=>!z.rep);
+  if(s.test){a.forEach(z=>ocen(s,z));const d=new Date();D.testy.push({d:`${d.getDate()}.${d.getMonth()+1}, ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}`,n:s.tyt,p:a.reduce((x,z)=>x+(z.w0===0?z.pkt:0),0),m:a.reduce((x,z)=>x+z.pkt,0)})}
+  else if(s.temat)D.wyn[s.temat]=Math.round(a.filter(z=>z.w0===0&&!z.h).length/a.length*100);
+}
+function vKon(){
+  const s=D.ses,a=s.z.filter(z=>!z.rep),zl=a.filter(z=>z.w0!==0),sum=(b,f)=>b.reduce((x,z)=>x+f(z),0);
+  const p=s.test?sum(a,z=>z.w0===0?z.pkt:0):a.length-zl.length,m=s.test?sum(a,z=>z.pkt):a.length,sam=a.filter(z=>z.h).length;
+  M.innerHTML=`<h2>${s.tyt}</h2><div class="wynik">${p} z ${m}</div><p class="opis">${s.test?`${Math.round(p/m*100)}%. ${p/m>=PROG?'Zdane.':`Do zaliczenia brakuje ${Math.ceil(m*PROG)-p} pkt.`}`:`${zl.length?'Błędy trafiły do powtórki.':'Bez błędów.'}${s.temat&&sam?` Zadania z podpowiedzią (${sam}) nie liczą się do wyniku tematu.`:''}`}</p>
+  <div class="rzad"><button class="drugi" id="j">Jeszcze raz</button><button class="glowny" id="k">Gotowe</button></div>
+  ${zl.length?`<h3>${s.test?'Błędy z rozwiązaniami':'Do poprawy'}</h3>`+zl.map(z=>`<div class="blad"><div class="pyt">${z.t}</div><p style="margin-top:10px">Twoja odpowiedź: ${z.o[z.w0]}</p><p><b style="color:var(--dobrze)">Poprawna: ${z.o[0]}</b></p>${roz(z)}</div>`).join(''):''}`;
+  document.getElementById('k').onclick=()=>{const w=s.skad;D.ses=null;zap();idz(w)};
+  document.getElementById('j').onclick=()=>{
+    let t=a.map(z=>z.typ);
+    if(s.test)t=(s.tyt==='Szerszy zakres'?losTeoria(7,()=>1).concat(Z.TEST_PLUS):losTeoria(10,k=>k!=='skale').concat(Z.TEST));
+    start(s.skad,s.tyt,t,{test:s.test,temat:s.temat})};
+}
+/* kalkulator */
+let wyr='',otw=false;
+const KL=['7','8','9','÷','C','4','5','6','×','⌫','1','2','3','−','(','0',',','√','+',')','x²'];
+const kalHTML=`<details class="kal" id="kal"><summary>Kalkulator</summary><div class="ekran"><span></span><b></b></div><div class="klaw">${KL.map(k=>`<button type="button" class="${/[\d,]/.test(k)?'':'d'}">${k}</button>`).join('')}</div></details>`;
+function licz(w){
+  let e=w.replace(/,/g,'.').replace(/÷/g,'/').replace(/×/g,'*').replace(/−/g,'-').replace(/²/g,'**2');
+  e=e.replace(/√(\d+\.?\d*)/g,'Math.sqrt($1)').replace(/√\(/g,'Math.sqrt(').replace(/(\d|\))(?=Math|\()/g,'$1*');
+  const b=(e.match(/\(/g)||[]).length-(e.match(/\)/g)||[]).length;if(b>0)e+=')'.repeat(b);
+  if(!/^[\d.+\-*/() ]*$/.test(e.replace(/Math\.sqrt/g,'')))return null;
+  try{const v=Function('"use strict";return ('+e+')')();return Number.isFinite(v)?v:null}catch(x){return null}
+}
+window.__licz=licz;
+function kal(el){
+  const [a,b]=el.querySelectorAll('.ekran>*'),p=()=>{a.textContent=wyr||'0';const v=wyr?licz(wyr):null;b.textContent=v==null?'':'= '+Z.f(v,4)};
+  el.open=otw;el.ontoggle=()=>otw=el.open;p();
+  el.querySelectorAll('.klaw button').forEach(k=>k.onclick=()=>{const t=k.textContent;wyr=t==='C'?'':t==='⌫'?wyr.slice(0,-1):wyr+(t==='x²'?'²':t);p()});
+}
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{
+  if(D.ses&&D.ses.i>=D.ses.z.length){D.ses=null;zap()}
+  idz(D.ses&&b.dataset.w===D.ses.skad&&widok!=='ses'?'ses':b.dataset.w)});
+rys();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('../sw.js',{scope:'../'});
+})();
+</script>
+</body>
+</html>
