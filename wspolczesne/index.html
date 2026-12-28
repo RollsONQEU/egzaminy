@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl" data-motyw="bordo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Współczesne koncepcje</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<meta name="theme-color" content="#fbfbf9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Egzaminy">
+<style>
+:root{color-scheme:light;--papier:#fbfbf9;--karta:#fff;--tusz:#1a222b;--szary:#5b6470;--akcent:#6b2438;--akcent-tlo:#f7eef0;--linia:#e2dfe0;--dobrze:#166534;--dobrze-tlo:#f0fdf4;--zle:#991b1b;--zle-tlo:#fef2f2}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--papier);color:var(--tusz);padding-bottom:calc(env(safe-area-inset-bottom) + 84px)}
+header{position:sticky;top:0;z-index:5;background:var(--papier);border-bottom:1px solid var(--linia);padding:calc(env(safe-area-inset-top) + 11px) 16px 11px;display:flex;justify-content:space-between;align-items:center}
+header a{color:var(--szary);text-decoration:none;font-size:14px;font-weight:600;padding:6px 0}
+header b{color:var(--akcent)}
+main{max-width:640px;margin:0 auto;padding:16px 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--akcent);outline-offset:2px}
+h2{font-size:22px;line-height:1.3;margin:2px 0 4px;letter-spacing:-.01em}
+h3{font-size:15px;color:var(--szary);margin:22px 0 8px}
+.opis{color:var(--szary);font-size:14.5px;margin-bottom:14px}
+.kafel{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:13px 14px;margin-bottom:8px}
+.kafel:active{background:var(--akcent-tlo)}
+.kafel b{display:block}.kafel small{display:block;color:var(--szary);font-size:13.5px}
+.stan{flex:none;font-size:13.5px;font-weight:700;color:var(--szary);font-variant-numeric:tabular-nums}.stan.ok{color:var(--dobrze)}
+.glowny{width:100%;background:var(--akcent);color:#fff;border:0;border-radius:12px;padding:14px;font-weight:700}
+.glowny:disabled{opacity:.35}
+.drugi{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:12px 14px;font-weight:600}
+.rzad{display:flex;gap:8px;margin-top:14px}.rzad>*{flex:1;min-width:0}
+.gora{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:var(--szary);margin-bottom:8px}
+.gora button{border:0;background:none;color:var(--szary);font-weight:600;padding:10px 0;flex:none}
+.postep{height:5px;background:var(--linia);border-radius:3px;overflow:hidden;margin-bottom:16px}.postep i{display:block;height:100%;background:var(--akcent)}
+.pyt{font-size:18px;font-weight:600;line-height:1.42}
+.opcje{display:grid;gap:8px;margin-top:16px}
+.opcja{text-align:left;background:var(--karta);border:1.5px solid var(--linia);border-radius:12px;padding:13px 14px;min-height:50px;display:flex;gap:10px;color:var(--tusz)}
+.opcja i{font-style:normal;font-weight:700;color:var(--szary);flex:none}
+.opcja.wyb{border-color:var(--akcent);background:var(--akcent-tlo)}
+.opcja.ok{border-color:var(--dobrze);background:var(--dobrze-tlo)}.opcja.zle{border-color:var(--zle);background:var(--zle-tlo)}
+.roz{margin-top:14px;background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:13px 15px;scroll-margin-bottom:170px}
+.dob{color:var(--dobrze)}.zl{color:var(--zle)}
+.wynik{font-size:46px;font-weight:800;line-height:1.1;color:var(--akcent);margin:6px 0}
+.blad{border-top:1px solid var(--linia);padding:16px 0}.blad p{margin-top:8px}
+.mat p{margin:8px 0}.mat ul{margin:8px 0 8px 20px}.mat li{margin:6px 0}
+.mat h3{font-size:17px;color:var(--akcent);margin:24px 0 6px}
+.mat .pul{background:var(--akcent-tlo);border-radius:10px;padding:11px 13px;margin-top:18px}
+.ramka{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.4}
+th{text-align:left;font-size:13px;color:var(--szary)}th,td{padding:8px 8px 8px 0;border-bottom:1px solid var(--linia);vertical-align:top}
+.dol{position:sticky;bottom:calc(env(safe-area-inset-bottom) + 66px);background:var(--papier);padding:8px 0;margin-top:16px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--karta);border-top:1px solid var(--linia);display:grid;grid-template-columns:repeat(3,1fr);padding:4px 4px calc(env(safe-area-inset-bottom) + 4px);z-index:6}
+nav button{border:0;background:none;min-height:50px;font-size:14px;font-weight:600;color:var(--szary)}
+nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
+</style>
+</head>
+<body>
+<header><a href="../index.html">‹ Egzaminy</a><b>Współczesne koncepcje</b></header>
+<main id="m"></main>
+<nav id="nav"><button data-w="tematy">Tematy</button><button data-w="pow">Powtórka</button><button data-w="test">Test</button></nav>
+<script src="pytania.js"></script>
+<script>
+(function(){
+const T=WSP.TEMATY,M=document.getElementById('m'),K='egz_wsp_v1',g=id=>document.getElementById(id);
+// u: pytanie -> 1 (umiem) albo -1 (błąd); klucz to temat + treść, więc dopisanie pytań nie psuje postępu
+let D={u:{},testy:[],ses:null};
+try{D=Object.assign(D,JSON.parse(localStorage.getItem(K)||'{}'))}catch(e){}
+const zap=()=>{try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}};
+const miesz=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const P={};T.forEach(t=>t.q.forEach(q=>P[t.id+'|'+q[0]]={t,q}));
+if(D.ses&&D.ses.z.some(z=>!P[z.p]))D.ses=null;
+const klucze=t=>t.q.map(q=>t.id+'|'+q[0]),wsz=Object.keys(P);
+let widok=D.ses?'ses':'tematy',temat=null;
+function rys(){
+  const a=widok==='ses'?D.ses.skad:widok==='mat'?'tematy':widok;
+  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('a',b.dataset.w===a));
+  ({tematy:vTematy,mat:vMat,pow:vPow,test:vTest,ses:vSes})[widok]();
+}
+const idz=w=>{widok=w;rys();scrollTo(0,0)};
+const start=(skad,tyt,ks,o)=>{D.ses={skad,tyt,z:ks.map(p=>({p,k:miesz([0,1,2,3]),w:null})),i:0,...o};zap();idz('ses')};
+function vTematy(){
+  const ok=wsz.filter(k=>D.u[k]===1).length;
+  M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${wsz.length} pytań. Najpierw przeczytaj materiał, potem zrób pytania.</p>
+  ${T.map(t=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}
+  <h3>Czeka na slajdy</h3><p class="opis">${WSP.BRAKI.map(b=>b[1]).join(', ')}.</p>`;
+  M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{temat=b.dataset.t;idz('mat')});
+}
+function vMat(){
+  const t=T.find(x=>x.id===temat);
+  M.innerHTML=`<div class="gora"><button id="x">‹ Tematy</button><span>${t.nr?'Zagadnienie '+t.nr:'Dodatek'}</span></div><h2>${t.n}</h2><div class="mat">${t.m}</div><div class="dol"><button class="glowny" id="s">Zrób ${t.q.length} pytań</button></div>`;
+  M.querySelectorAll('.mat table').forEach(x=>{const r=document.createElement('div');r.className='ramka';x.replaceWith(r);r.appendChild(x)});
+  g('x').onclick=()=>idz('tematy');
+  g('s').onclick=()=>start('tematy',t.n,miesz(klucze(t)),{temat:t.id});
+}
+function vPow(){
+  const zl=wsz.filter(k=>D.u[k]===-1),nowe=wsz.filter(k=>!D.u[k]);
+  M.innerHTML=`<h2>Powtórka</h2><p class="opis">Pytania z różnych tematów, z wyjaśnieniem po każdym.</p>
+  <button class="kafel" id="a" ${zl.length?'':'disabled'}><span><b>Moje błędy</b><small>${zl.length?'Pytanie znika stąd, gdy odpowiesz dobrze':'Na razie pusto'}</small></span><span class="stan">${zl.length}</span></button>
+  <button class="kafel" id="b"><span><b>Runda 15 pytań</b><small>Najpierw błędy i nowe pytania</small></span><span class="stan">${nowe.length} nowych</span></button>`;
+  g('a').onclick=()=>start('pow','Moje błędy',miesz(zl).slice(0,20),{});
+  g('b').onclick=()=>start('pow','Runda',miesz(wsz).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
+}
+// Po jednym pytaniu z każdego zagadnienia z listy, reszta losowo, razem 25
+function losTest(){
+  const a=T.filter(t=>t.nr).map(t=>miesz(klucze(t))[0]);
+  return miesz(a.concat(miesz(wsz.filter(k=>!a.includes(k))).slice(0,25-a.length)));
+}
+function vTest(){
+  M.innerHTML=`<h2>Próbny test</h2><p class="opis">25 pytań, jedna dobra odpowiedź, tak jak na egzaminie. Wynik i wyjaśnienia zobaczysz na końcu. Test obejmuje tylko tematy, które już tu są.</p>
+  <button class="glowny" id="s">Zacznij test</button>
+  ${D.testy.length?`<h3>Twoje wyniki</h3><table><tr><th>Kiedy</th><th>Wynik</th></tr>${D.testy.slice(-10).reverse().map(t=>`<tr><td>${t.d}</td><td>${t.p} z ${t.m} (${Math.round(t.p/t.m*100)}%)</td></tr>`).join('')}</table>`:''}`;
+  g('s').onclick=()=>start('test','Test',losTest(),{test:1});
+}
+function vSes(){
+  const s=D.ses;if(s.i>=s.z.length)return vKon();
+  const z=s.z[s.i],{t,q}=P[z.p],odp=z.w!=null,pok=odp&&!s.test;
+  M.innerHTML=`<div class="gora"><button id="x">Zakończ</button><span>${s.tyt}: ${s.i+1} z ${s.z.length}</span></div><div class="postep"><i style="width:${(s.i+(odp?1:0))/s.z.length*100}%"></i></div>
+  <div class="pyt">${q[0]}</div>
+  <div class="opcje">${z.k.map((j,n)=>`<button class="opcja ${pok?(j===0?'ok':j===z.w?'zle':''):(j===z.w?'wyb':'')}" data-j="${j}" ${pok?'disabled':''}><i>${'ABCD'[n]}</i><span>${q[1][j]}</span></button>`).join('')}</div>
+  ${pok?`<div class="roz"><b class="${z.w===0?'dob':'zl'}">${z.w===0?'Dobrze':'Źle'}</b><p>${q[2]}</p></div>`:''}
+  ${s.test||pok?`<div class="rzad">${s.test&&s.i?'<button class="drugi" id="w">Wstecz</button>':''}<button class="glowny" id="d" ${odp?'':'disabled'}>${s.i+1<s.z.length?'Dalej':'Pokaż wynik'}</button></div>`:''}`;
+  g('x').onclick=()=>{if(!s.test||!s.z.some(y=>y.w!=null)||confirm('Zakończyć test bez wyniku?')){D.ses=null;zap();idz(s.skad)}};
+  M.querySelectorAll('.opcja').forEach(b=>b.onclick=()=>{
+    z.w=+b.dataset.j;
+    if(!s.test){D.u[z.p]=z.w===0?1:-1}
+    zap();const y=scrollY;rys();scrollTo(0,y);
+    const e=g('d');if(e)e.scrollIntoView({block:'nearest'})});
+  if(g('w'))g('w').onclick=()=>{s.i--;zap();idz('ses')};
+  if(g('d'))g('d').onclick=()=>{s.i++;if(s.i>=s.z.length&&s.test){
+      s.z.forEach(y=>D.u[y.p]=y.w===0?1:-1);const d=new Date();
+      D.testy.push({d:`${d.getDate()}.${d.getMonth()+1}, ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}`,p:s.z.filter(y=>y.w===0).length,m:s.z.length})}
+    zap();idz('ses')};
+}
+function vKon(){
+  const s=D.ses,zl=s.z.filter(z=>z.w!==0),p=s.z.length-zl.length;
+  M.innerHTML=`<h2>${s.tyt}</h2><div class="wynik">${p} z ${s.z.length}</div><p class="opis">${Math.round(p/s.z.length*100)}%. ${zl.length?'Błędy czekają w Powtórce.':'Bez błędów.'}</p>
+  <div class="rzad">${s.temat&&zl.length?'<button class="drugi" id="mt">Wróć do materiału</button>':'<button class="drugi" id="j">Jeszcze raz</button>'}<button class="glowny" id="k">Gotowe</button></div>
+  ${zl.length?'<h3>Do poprawy</h3>'+zl.map(z=>{const {t,q}=P[z.p];return `<div class="blad"><div class="pyt">${q[0]}</div><p class="zl">Twoja odpowiedź: ${q[1][z.w]}</p><p class="dob"><b>Poprawna: ${q[1][0]}</b></p><p>${q[2]}</p><p class="opis">Temat: ${t.n}</p></div>`}).join(''):''}`;
+  const kon=w=>{D.ses=null;zap();idz(w)};
+  g('k').onclick=()=>kon(s.skad);
+  if(g('mt'))g('mt').onclick=()=>{temat=s.temat;kon('mat')};
+  if(g('j'))g('j').onclick=()=>start(s.skad,s.tyt,s.test?losTest():miesz(s.z.map(z=>z.p)),{test:s.test,temat:s.temat});
+}
+document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>{
+  if(D.ses&&D.ses.i>=D.ses.z.length){D.ses=null;zap()}
+  idz(D.ses&&b.dataset.w===D.ses.skad&&widok!=='ses'?'ses':b.dataset.w)});
+rys();
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('../sw.js',{scope:'../'});
+})();
+</script>
+</body>
+</html>
