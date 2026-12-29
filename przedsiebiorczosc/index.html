@@ -84,7 +84,7 @@ const start=(skad,tyt,ks,o)=>{D.ses={skad,tyt,z:ks.map(p=>({p,k:miesz([0,1,2,3])
 function vTematy(){
   const ok=wsz.filter(k=>D.u[k]===1).length;
   M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${wsz.length} pytań. Najpierw przeczytaj materiał, potem zrób pytania.</p>
-  ${T.map(t=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}
+  ${T.map((t,i)=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `${t.d&&!T[i-1].d?'<h3>Z poprzednich lat</h3><p class="opis">Tego nie ma w tegorocznych slajdach. Zostaw na koniec, zacznij od osobowości i biznesplanu.</p>':''}<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}
   ${APKA.BRAKI.length?`<h3>Czeka na slajdy</h3><p class="opis">${APKA.BRAKI.join(', ')}.</p>`:''}`;
   M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{temat=b.dataset.t;idz('mat')});
 }
@@ -103,13 +103,13 @@ function vPow(){
   g('a').onclick=()=>start('pow','Moje błędy',miesz(zl).slice(0,20),{});
   g('b').onclick=()=>start('pow','Runda',miesz(wsz).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
 }
-// Każde pytanie z innego tematu. Gdy tematów jest mniej niż pytań, reszta losowo
+// Każde pytanie z innego tematu: 34 z tegorocznych wykładów, 6 z poprzednich lat (APKA.dod)
 function losTest(){
-  const a=miesz(T.filter(t=>t.nr)).slice(0,APKA.test).map(t=>miesz(klucze(t))[0]);
+  const a=miesz(T.filter(t=>!t.d)).slice(0,APKA.test-APKA.dod).concat(miesz(T.filter(t=>t.d)).slice(0,APKA.dod)).map(t=>miesz(klucze(t))[0]);
   return miesz(a.concat(miesz(wsz.filter(k=>!a.includes(k))).slice(0,APKA.test-a.length)));
 }
 function vTest(){
-  M.innerHTML=`<h2>Próbny test</h2><p class="opis">${APKA.test} pytań, jedna dobra odpowiedź. Zaliczenie od ${APKA.prog} punktów (60%). Wynik i wyjaśnienia zobaczysz na końcu.</p>
+  M.innerHTML=`<h2>Próbny test</h2><p class="opis">${APKA.test} pytań, jedna dobra odpowiedź. ${APKA.dod} z nich dotyczy materiału z poprzednich lat. Zaliczenie od ${APKA.prog} punktów (60%). Wynik i wyjaśnienia zobaczysz na końcu.</p>
   <button class="glowny" id="s">Zacznij test</button>
   ${D.testy.length?`<h3>Twoje wyniki</h3><table><tr><th>Kiedy</th><th>Wynik</th></tr>${D.testy.slice(-10).reverse().map(t=>`<tr><td>${t.d}</td><td>${t.p} z ${t.m} (${Math.round(t.p/t.m*100)}%)</td></tr>`).join('')}</table>`:''}`;
   g('s').onclick=()=>start('test','Test',losTest(),{test:1});

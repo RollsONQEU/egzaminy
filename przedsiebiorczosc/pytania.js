@@ -1,5 +1,5 @@
 // q: [treść, [poprawna, zła, zła, zła], wyjaśnienie]. Apka miesza odpowiedzi sama. z: źródło tematu.
-window.APKA={klucz:'egz_prz_v1',test:40,prog:24,
+window.APKA={klucz:'egz_prz_v1',test:40,dod:6,prog:24,
 BRAKI:[],
 TEMATY:[
 {id:'prawo',nr:1,n:'Przedsiębiorca w prawie',o:'Prawo przedsiębiorców i Kodeks cywilny',z:'wykład 1; przykłady pytań własne',
@@ -677,5 +677,179 @@ q:[
 ['Która polska firma jest podana jako born global?',['Brand24','Fakro','Maspex','Wiśniowski'],'Pozostałe trzy to przykłady firm tradycyjnych.'],
 ['Co to jest global mindset?',['Globalne myślenie założycieli','Globalna baza klientów','Światowy rejestr firm','Jednakowa cena w każdym kraju'],'Założyciele od początku nie bali się ekspansji.'],
 ['Jaką motywację do ekspansji ma zwykle firma tradycyjna?',['Reaktywną','Strategiczną od pierwszego dnia','Wyłącznie podatkową','Portfelową'],'Popycha ją konkurencja albo nasycony rynek lokalny.'],
-['Co według badania klastra Cambridge dawało lepsze efekty niż samo zwiększanie B+R?',['Uczenie się z rynków zagranicznych','Zamknięcie się w jednym kraju','Obniżanie cen eksportowych','Unikanie zagranicznych partnerów'],'Pomagały też sieci kontaktów i zaufanie.']]}
+['Co według badania klastra Cambridge dawało lepsze efekty niż samo zwiększanie B+R?',['Uczenie się z rynków zagranicznych','Zamknięcie się w jednym kraju','Obniżanie cen eksportowych','Unikanie zagranicznych partnerów'],'Pomagały też sieci kontaktów i zaufanie.']]},
+// Z poprzednich lat (d:1): notatki studentów i zagadnienia z wcześniejszych roczników, pytania własne. W tegorocznych slajdach tych bloków nie ma.
+{id:'osobowosc',nr:47,d:1,n:'Osobowość przedsiębiorcy',o:'Wielka Piątka, potrzeba osiągnięć, poczucie skuteczności',z:'notatki studentów z poprzednich lat; opis cech Wielkiej Piątki z ogólnej wiedzy, przykłady własne',m:`
+<p>Tegoroczny sylabus ma temat „Osobowość przedsiębiorcy”, więc warto to znać.</p>
+<h3>Wielka Piątka</h3><p>Pięć ogólnych cech: otwartość na doświadczenie, sumienność, ekstrawersja, ugodowość, neurotyczność.</p>
+<p>W porównaniu z menedżerami przedsiębiorcy są przeciętnie <b>bardziej otwarci na doświadczenie</b>, a trochę mniej sumienni i ugodowi.</p>
+<h3>Cechy specyficzne</h3><ul><li><b>potrzeba osiągnięć</b> (McClelland): chcę robić rzeczy trudne i widzieć wynik</li><li><b>poczucie własnej skuteczności</b> (Bandura): wierzę, że umiem wykonać to zadanie</li><li><b>wewnętrzne umiejscowienie kontroli</b>: wynik zależy ode mnie, a nie od losu</li><li>potrzeba autonomii i innowacyjność</li></ul>
+<h3>Co przeszkadza</h3><p>Perfekcjonizm, impulsywność, niewrażliwość i przekonanie, że wszystko się już wie.</p>
+<h3>Czy to się dziedziczy</h3><p>Cechy pomagają, ale nie decydują o sukcesie. Przedsiębiorca w rodzinie pomaga, bo daje <b>wzór</b> i zmniejsza lęk przed ryzykiem. Umiejętności można rozwijać przez naukę i praktykę.</p>
+<p class="pul">Pułapka: poczucie skuteczności to przekonanie, a nie gwarancja sukcesu. Potrzeba osiągnięć to McClelland, a poczucie skuteczności to Bandura.</p>`,
+q:[
+['Którą ogólną cechą przedsiębiorcy najbardziej wyróżniają się na tle menedżerów?',['Otwartością na doświadczenie','Większą sumiennością w pracy','Większą ugodowością w zespole','Wyższą neurotycznością'],'Menedżerowie są przeciętnie trochę bardziej sumienni i ugodowi.'],
+['Kasia mówi: „dam radę zdobyć pierwszych klientów”. Co to pokazuje?',['Poczucie skuteczności','Zewnętrzne umiejscowienie kontroli','Gwarancję sukcesu firmy','Wysoką ugodowość'],'To wiara we własną zdolność wykonania konkretnego zadania.'],
+['Z kim łączy się potrzebę osiągnięć?',['McClelland','Bandura','Schumpeter','Rogers'],'Bandura opisał poczucie własnej skuteczności.'],
+['„Straciłem klienta, bo źle przygotowałem ofertę”. Jakie to umiejscowienie kontroli?',['Wewnętrzne','Zewnętrzne','Losowe','Społeczne'],'Osoba szuka przyczyny w swoim działaniu.'],
+['Dlaczego przedsiębiorca w rodzinie ułatwia start?',['Daje wzór do naśladowania','Przekazuje gen przedsiębiorczości','Zwalnia z ryzyka finansowego','Zastępuje badanie rynku'],'Chodzi o przykład i mniejszy lęk, a nie o geny.'],
+['Która cecha częściej przeszkadza przedsiębiorcy?',['Perfekcjonizm','Wytrwałość','Elastyczność','Proaktywność'],'Perfekcjonista odkłada start, bo produkt nigdy nie jest gotowy.'],
+['Co cechy osobowości mówią o przyszłym sukcesie firmy?',['Niewiele, sukcesu nie przesądzają','Przesądzają o nim już na starcie','Nie mają z nim żadnego związku','Liczą się tylko w dużych firmach'],'Ważne są też kapitał, rynek, wsparcie i uczenie się.']]},
+{id:'decyzje',nr:48,d:1,n:'Czujność, ryzyko i emocje',o:'Jak przedsiębiorca podejmuje decyzje',z:'notatki studentów z poprzednich lat; uwaga o strachu i gniewie z ogólnej wiedzy (badania Lerner i Keltnera), przykłady własne',m:`
+<h3>Czujność przedsiębiorcza</h3><p>To dostrzeganie okazji, które inni pomijają, często <b>bez celowego szukania</b>. Składa się z trzech kroków: przeglądasz informacje, łączysz je i oceniasz, czy to szansa.</p>
+<p>Przykład. Trenerka słyszy od trzech klientek, że nie mają z kim zostawić dziecka. Otwiera zajęcia z opieką dla dzieci.</p>
+<h3>Ryzyko</h3><p>Dla większości przedsiębiorców ryzyko jest <b>koniecznością, a nie przyjemnością</b>. Starają się je ograniczać. Obiektywnie ryzykują, a subiektywnie często tak tego nie widzą.</p>
+<h3>Skróty i błędy myślenia</h3><ul><li><b>heurystyka</b>: szybki skrót myślowy bez pełnej analizy. Przyspiesza decyzję, ale zwiększa ryzyko błędu</li><li><b>iluzja kontroli</b>: przeceniam swój wpływ na wynik</li><li><b>pułapka zaangażowania</b>: dokładam pieniądze, bo już dużo wydałem</li><li><b>prokrastynacja</b>: odkładam działanie, często z lęku. Pomaga metoda małych kroków</li></ul>
+<h3>Emocje</h3><p>Optymizm pomaga działać i wytrwać. Szczęście i gniew podnoszą ocenę szans, a lęk ją obniża. Pozytywne emocje nie zawsze pomagają, bo mogą wzmocnić iluzję kontroli. Negatywne czasem mobilizują.</p>
+<p class="pul">Pułapka: w materiałach krąży zdanie, że „strach i gniew zwiększają poczucie kontroli”. Badania potwierdzają to dla gniewu, a dla strachu odwrotnie. Jeśli takie zdanie trafi się w teście, porównaj je z resztą. Odpowiedzi ze słowem „zawsze” są zwykle fałszywe.</p>`,
+q:[
+['Czym jest czujność przedsiębiorcza?',['Dostrzeganiem okazji, które inni pomijają','Kontrolą kosztów w każdym miesiącu','Unikaniem wszystkich ryzykownych decyzji','Śledzeniem zmian w przepisach'],'Często działa bez celowego szukania.'],
+['Właściciel dokłada do nieudanej aplikacji, „bo szkoda już wydanych 80 tysięcy”. Jaki to błąd?',['Pułapka zaangażowania','Iluzja kontroli','Prokrastynacja','Efekt snoba'],'Wydanych pieniędzy już nie odzyska. Liczą się przyszłe koszty i korzyści.'],
+['Właścicielka uważa, że własną energią wpłynie na kurs euro. Jaki to błąd?',['Iluzja kontroli','Pułapka zaangażowania','Czujność przedsiębiorcza','Prokrastynacja'],'Przecenia swój wpływ na zdarzenie.'],
+['Jaki jest skutek uboczny heurystyk?',['Większe ryzyko systematycznych błędów','Znacznie dłuższy czas podejmowania decyzji','Konieczność zebrania pełnych danych','Utrata czujności na okazje rynkowe'],'Heurystyka przyspiesza decyzję kosztem dokładności.'],
+['Jak większość przedsiębiorców traktuje ryzyko?',['Jako konieczność w biznesie','Jako źródło przyjemnych emocji','Jako dowód braku kompetencji','Jako sprawę samych inwestorów'],'Ponoszą je, bo w biznesie nie ma pewności.'],
+['Która emocja obniża ocenę szans przedsięwzięcia?',['Lęk','Gniew','Szczęście','Entuzjazm'],'Osoby w lęku oceniają powodzenie ostrożniej.'],
+['Od czego zacząć, gdy odkładasz założenie strony firmy?',['Od małego, łatwego kroku','Od czekania na lepszy nastrój','Od przygotowania idealnego planu','Od zmiany pomysłu na biznes'],'W pokonaniu prokrastynacji najważniejsze jest rozpoczęcie.']]},
+{id:'zamiar',nr:49,d:1,n:'Od zamiaru do działania',o:'Teoria planowanego zachowania i efektuacja',z:'notatki studentów z poprzednich lat; nazwiska Ajzen i Sarasvathy z ogólnej wiedzy, przykłady własne',m:`
+<h3>Teoria planowanego zachowania (Ajzen)</h3><p>Zamiar założenia firmy zależy od trzech rzeczy.</p>
+<table><tr><th>Składnik</th><th>Pytanie</th></tr><tr><td><b>Postawa</b></td><td>Czy to jest dla mnie atrakcyjne?</td></tr><tr><td><b>Norma społeczna</b></td><td>Czy bliscy to popierają?</td></tr><tr><td><b>Postrzegana kontrola</b></td><td>Czy potrafię to zrobić?</td></tr></table>
+<p>Przykład. Ola chce być niezależna (postawa), rodzina ją wspiera (norma), ale nie wie, jak zdobyć klientów (kontrola). Najbardziej pomogą jej praktyczne warsztaty.</p>
+<h3>Dwie logiki działania</h3><table><tr><th>Przyczynowa</th><th>Efektuacja (Sarasvathy)</th></tr><tr><td>najpierw cel, potem środki</td><td>najpierw środki, cel wyłania się po drodze</td></tr><tr><td>plan i prognoza</td><td>próby i dopuszczalna strata</td></tr><tr><td>konkurowanie</td><td>partnerstwa i sojusze</td></tr></table>
+<p>Pytania w efektuacji: <b>kim jestem, co umiem, kogo znam</b>. Przykład: masz w lodówce jajka i pomidory, więc robisz szakszukę. W logice przyczynowej najpierw wybierasz przepis, a potem idziesz do sklepu.</p>
+<p class="pul">Pułapka: efektuacja nie oznacza braku myślenia. Przedsiębiorca częściej ponosi drobne porażki, ale łatwiej z nich wychodzi.</p>`,
+q:[
+['„Rodzice uważają, że własna firma to dobry wybór”. Który to składnik teorii planowanego zachowania?',['Norma społeczna','Postawa','Postrzegana kontrola','Dopuszczalna strata'],'Norma mówi o opinii ważnych dla nas osób.'],
+['Student wierzy, że zdobędzie potrzebne umiejętności i pieniądze. Który to składnik?',['Postrzegana kontrola','Norma społeczna','Postawa','Efektuacja'],'Chodzi o ocenę, czy działanie jest wykonalne.'],
+['Co przede wszystkim wzmocnią warsztaty z pozyskiwania klientów?',['Postrzeganą kontrolę','Normę społeczną','Poparcie rodziny','Wysokość podatków'],'Uczestnik zaczyna wierzyć, że sobie poradzi.'],
+['Od czego zaczyna się efektuacja?',['Od posiadanych środków','Od dokładnej prognozy rynku','Od ustalonego celu sprzedaży','Od kredytu inwestycyjnego'],'Kim jestem, co umiem, kogo znam.'],
+['Stolarz ma warsztat i znajomych architektów. Razem z nimi szuka pomysłu na produkt. Jaka to logika?',['Efektuacja','Przyczynowa','Agencji','Dominacji korporacji'],'Cel powstaje z dostępnych środków i relacji.'],
+['Zespół ustala cel 1000 klientów i dobiera do niego budżet. Jaka to logika?',['Przyczynowa','Efektuacyjna','Heurystyczna','Sieciowa'],'Najpierw jest cel, potem środki.'],
+['Na czym mocniej opiera się efektuacja?',['Na partnerstwach','Na walce z konkurencją','Na patentach','Na długiej prognozie'],'Partnerzy wnoszą nowe środki i kształtują cel.']]},
+{id:'strategie',nr:50,d:1,n:'Mysz, gazela, słoń',o:'Trzy strategie i ich finansowanie',z:'notatki studentów z poprzednich lat; pochodzenie podziału (David Birch) z ogólnej wiedzy, przykłady własne',m:`
+<table><tr><th>Strategia</th><th>Skala i ryzyko</th><th>Pieniądze</th></tr><tr><td><b>Mysz</b></td><td>nisza, małe ryzyko, mały wzrost</td><td>3F: rodzina, przyjaciele, naiwni</td></tr><tr><td><b>Gazela</b></td><td>wiele rynków, szybki wzrost, wysokie marże</td><td>wspólnicy branżowi</td></tr><tr><td><b>Słoń</b></td><td>chce szybko urosnąć, duże ryzyko</td><td>profesjonalni inwestorzy, VC</td></tr></table>
+<p>Mysz odpowiada small businessowi, gazela firmie dynamicznej, a słoń startupowi z tegorocznego wykładu.</p>
+<p>Przykłady. Zakład introligatorski to mysz. Producent okien z eksportem do dziesięciu krajów to gazela. Aplikacja, która spala miliony, żeby wyprzedzić rywali, idzie strategią słonia.</p>
+<h3>Startup a small business</h3><ul><li>startup szuka <b>powtarzalnego i skalowalnego</b> modelu biznesowego (Steve Blank)</li><li>small business używa znanego modelu i ma utrzymać właściciela</li><li>startup godzi się na brak zysku na początku, small business liczy na zysk od razu</li></ul>
+<p class="pul">Pułapka: słoń kojarzy się z dużą, stabilną korporacją i tak nazywał ją twórca podziału. W materiałach z tego kursu słoń to firma, która potrzebuje dużo kapitału, bo chce szybko urosnąć.</p>`,
+q:[
+['Dlaczego „słoń” potrzebuje dużo kapitału?',['Chce szybko urosnąć','Ma bardzo stare maszyny','Działa w wąskiej niszy','Wypłaca wysokie dywidendy'],'Tak opisują go materiały z tego kursu.'],
+['Kto zwykle finansuje „słonia”?',['Profesjonalni inwestorzy','Rodzina i przyjaciele','Wspólnicy branżowi','Urząd pracy'],'Dużą skalę i ryzyko finansują głównie fundusze VC.'],
+['Pracownia naprawia zabytkowe zegary i nie planuje wzrostu. Jaka to strategia?',['Mysz','Gazela','Słoń','Jednorożec'],'Nisza, małe ryzyko i mała skala.'],
+['Która cecha pasuje do gazeli?',['Wysokie marże i silna przewaga','Finansowanie wyłącznie z 3F','Ukrycie w jednej małej niszy','Brak ambicji rozwoju'],'Gazela działa na wielu rynkach i szybko rośnie.'],
+['Czego według Steve’a Blanka szuka startup?',['Skalowalnego modelu biznesowego','Stałego lokalnego odbiorcy','Możliwie najniższego podatku','Gotowej licencji franczyzowej'],'Model ma być też powtarzalny.'],
+['Która firma oczekuje zysku od pierwszych miesięcy?',['Small business','Startup','Słoń','Jednorożec'],'Startup często długo inwestuje, zanim zarobi.']]},
+{id:'biznesplan',nr:51,d:1,n:'Biznesplan',o:'Z czego się składa i czym różni się od modelu',z:'notatki studentów z zajęć z 2024/2025; przykłady własne. Sylabus na ten rok też wymaga znajomości elementów biznesplanu',m:`
+<p><b>Biznesplan</b> to sformalizowany, pisemny dokument. Mówi, dokąd zmierza przedsięwzięcie, jak tam dojdzie i jak będzie wtedy wyglądał biznes.</p>
+<h3>Elementy</h3><ol><li>streszczenie</li><li>opis firmy i pomysłu</li><li>analiza otoczenia i branży (PESTEL, 5 sił Portera)</li><li>ogólne studium wykonalności</li><li>analiza konkurencji bezpośredniej i pośredniej</li><li>model biznesowy</li><li>rentowność finansowa</li><li>zespół</li><li>planowana forma prawna</li></ol>
+<h3>Po co na piśmie</h3><p>Pisanie ujawnia słabe punkty projektu i zmusza do dopracowania szczegółów. Dokument jest ważny zwłaszcza przy dużych nakładach i zewnętrznym finansowaniu.</p>
+<h3>Biznesplan a model biznesowy</h3><table><tr><th>Model biznesowy</th><th>Biznesplan</th></tr><tr><td>widok „z lotu ptaka”</td><td>szczegóły i liczby</td></tr><tr><td>jedna kartka, łatwo zmienić</td><td>długi, formalny dokument</td></tr><tr><td>podsumowuje etap pomysłów</td><td>powstaje później, na przykład dla banku</td></tr></table>
+<p>Jak elementy się łączą: analiza konkurencji wpływa na cenę, cena na przychody, a przychody na rentowność.</p>
+<p class="pul">Pułapka: etap szukania pomysłów kończy się wstępną koncepcją, czyli modelem biznesowym, a nie biznesplanem. Dobry biznesplan jest pracochłonny.</p>`,
+q:[
+['Co podsumowuje etap szukania pomysłów na biznes?',['Model biznesowy','Pełny biznesplan','Bilans roczny','Umowa spółki'],'Biznesplan powstaje później i jest bardziej szczegółowy.'],
+['Co daje spisanie biznesplanu zamiast trzymania go w głowie?',['Ujawnia słabe punkty projektu','Zwalnia z rejestracji firmy','Gwarantuje przyznanie kredytu','Zastępuje rozmowy z klientami'],'Na papierze widać luki i sprzeczności.'],
+['Którą część biznesplanu tworzy się z użyciem PESTEL i 5 sił Portera?',['Analizę otoczenia i branży','Opis zespołu założycieli','Planowaną formę prawną','Streszczenie dla inwestora'],'PESTEL bada otoczenie, a model Portera branżę.'],
+['Firma prosi bank o 2 mln zł na halę. Co powinna przygotować?',['Biznesplan','Mapę myśli','Samo logo i nazwę','Lejek sprzedażowy'],'Duże nakłady i zewnętrzne pieniądze wymagają szczegółów i liczb.'],
+['Co jest cechą modelu biznesowego w porównaniu z biznesplanem?',['Łatwo go zmienić','Ma pełny bilans','Jest zawsze dłuższy','Wymaga notariusza'],'Mieści się na jednej kartce i służy do prób.'],
+['Kino domowe i restauracja walczą o ten sam piątkowy wieczór klienta. Jaka to konkurencja?',['Pośrednia','Bezpośrednia','Monopolistyczna','Wewnętrzna'],'Różne oferty zaspokajają podobną potrzebę.'],
+['Którego elementu brakuje: streszczenie, opis firmy, konkurencja, model, finanse, forma prawna?',['Zespołu','Statutu uczelni','Listy skarg klientów','Regulaminu urlopów'],'W biznesplanie opisuje się też ludzi oraz otoczenie i wykonalność.']]},
+{id:'lean',nr:52,d:1,n:'Lean startup i MVP',o:'Pętla uczenia się i rozwój klienta',z:'notatki studentów z poprzednich lat (Ries 2011, Blank); przykłady własne',m:`
+<h3>Pętla Lean Startup (Eric Ries)</h3><p><b>Zbuduj, zmierz, wyciągnij wnioski</b> i zacznij od nowa. Logika jest kołowa, a w tradycyjnej firmie liniowa.</p>
+<h3>MVP</h3><p>Minimum Viable Product to najprostsza wersja, na której można się czegoś dowiedzieć od klientów. Ma <b>zacząć</b> proces uczenia się. Najważniejsza jest hipoteza wartości: czy klient tego chce i czy zapłaci.</p>
+<p>Przykład. Zanim napiszesz aplikację do zamawiania obiadów, przyjmujesz zamówienia przez formularz i sam je rozwozisz.</p>
+<h3>Rozwój klienta (customer development)</h3><ol><li>odkrywanie popytu</li><li>ocena popytu</li><li>rozwój rynku</li><li>budowanie firmy</li></ol>
+<p>Etap powtarzasz, aż wynik jest zadowalający. Gdy nikt nie chce zapłacić odpowiedniej ceny, <b>wracasz do odkrywania potrzeb</b>. Zmiana kierunku to pivot.</p>
+<h3>DFV, trzy pytania o produkt</h3><ul><li><b>Desirability</b>: czy klient tego chce?</li><li><b>Feasibility</b>: czy da się to zrobić?</li><li><b>Viability</b>: czy to się opłaca?</li></ul>
+<p class="pul">Pułapka: cztery etapy rozwoju klienta to nie jest marsz w jedną stronę. Można i trzeba się cofać.</p>`,
+q:[
+['Po co startup tworzy MVP?',['Żeby szybko zacząć się uczyć','Żeby zakończyć rozwój produktu','Żeby uniknąć kontaktu z klientem','Żeby od razu dostać patent'],'Prosta wersja daje pierwsze informacje od klientów.'],
+['Nikt nie chce zapłacić ceny, która pokrywa koszty. Co zrobić według rozwoju klienta?',['Wrócić do odkrywania potrzeb','Przejść do budowania firmy','Zatrudnić większy zespół','Zwiększyć produkcję'],'Model przewiduje powrót do wcześniejszego etapu.'],
+['Jaka jest pierwsza faza rozwoju klienta?',['Odkrywanie popytu','Ocena popytu','Rozwój rynku','Budowanie firmy'],'Dalej są ocena popytu, rozwój rynku i budowanie firmy.'],
+['Pomysł jest potrzebny klientom i opłacalny, ale technologia jeszcze nie istnieje. Czego brakuje w DFV?',['Feasibility','Desirability','Viability','Scalability'],'Feasibility to wykonalność.'],
+['Które pytanie dotyczy Viability?',['Czy to się opłaca?','Czy klient tego chce?','Czy umiemy to zbudować?','Czy to jest modne?'],'Viability to perspektywa biznesu.'],
+['Jaka jest logika rozwoju produktu w startupie?',['Kołowa','Liniowa','Hierarchiczna','Losowa'],'Zespół testuje, uczy się i poprawia.'],
+['Aplikacja dla biegaczy nie działa rynkowo, ale trenerzy chętnie za nią płacą. Zespół zmienia klienta. To:',['Pivot','Exit','Bootstrapping','Spin-off'],'Pivot to zmiana kierunku na podstawie wniosków z testów.']]},
+{id:'inwestorzy',nr:53,d:1,n:'Aniołowie biznesu i venture capital',o:'Kto inwestuje, jak wychodzi i co mierzy',z:'notatki studentów z poprzednich lat (dane z raportu Polskie Startupy 2023, Wasserman); przykłady własne',m:`
+<table><tr><th>Anioł biznesu</th><th>Fundusz VC</th></tr><tr><td>osoba prywatna, własne pieniądze</td><td>spółka zarządzających, pieniądze funduszu</td></tr><tr><td>wczesny etap</td><td>zwykle później</td></tr><tr><td>wsparcie i kontakty</td><td>miejsce w zarządzie lub radzie nadzorczej</td></tr></table>
+<h3>Jak działa VC</h3><p>Daje kapitał za <b>udziały</b>, bez zabezpieczeń i gwarancji. Ryzykuje razem ze wspólnikami. Po <b>3-7 latach</b> wychodzi, czyli robi exit:</p><ul><li>giełda (IPO)</li><li>sprzedaż inwestorowi strategicznemu</li><li>wykup przez menedżerów (management buy-out)</li><li>umorzenie udziałów</li></ul>
+<h3>Wskaźniki</h3><ul><li><b>ARR</b>: roczny powtarzalny przychód</li><li><b>NRR</b>: przychód utrzymany z obecnych klientów</li><li><b>NPS</b>: skłonność klientów do polecania</li><li><b>LTV</b>: przychód z klienta przez cały czas współpracy</li><li><b>CAC</b>: koszt pozyskania klienta</li></ul>
+<p>Klient daje 600 zł (LTV), a jego zdobycie kosztuje 200 zł (CAC). Stosunek to 3 do 1. Gdy CAC jest większy od LTV, firma traci na każdym kliencie.</p>
+<h3>Etapy</h3><p>Pre-seed (pomysł), seed (MVP), wczesny etap, wzrost, ekspansja, exit. <b>Jednorożec</b> to startup wyceniany na co najmniej 1 mld dolarów.</p>
+<h3>Polska</h3><p>76% startupów finansowało się ze środków własnych, 25% z krajowego VC, a 24% od krajowych aniołów (raport 2023).</p>
+<p class="pul">Pułapka: VC nie jest pożyczką i zwykle nie odsuwa założycieli. Wchodzi, gdy istnieje już koncepcja lub pierwsza wersja produktu. Według Wassermana 65% obiecujących startupów upada przez konflikt założycieli.</p>`,
+q:[
+['Po ilu latach fundusz VC zwykle wychodzi ze spółki?',['Po 3-7','Po 1-2','Po 10-15','Po 20-25'],'Fundusz zarabia dopiero na wyjściu.'],
+['Emerytowana menedżerka wkłada własne pieniądze w młody startup i pomaga kontaktami. Kim jest?',['Aniołem biznesu','Funduszem VC','Franczyzodawcą','Akceleratorem'],'Inwestuje prywatny kapitał na wczesnym etapie.'],
+['Co fundusz VC dostaje za swoje pieniądze?',['Udziały w spółce','Stałe odsetki','Zastaw na majątku','Zwrot VAT'],'Bierze na siebie ryzyko jak inni właściciele.'],
+['Pozyskanie klienta kosztuje 300 zł, a przynosi on łącznie 200 zł. Co to oznacza?',['CAC jest wyższy od LTV','LTV jest wyższe od CAC','NPS wynosi 100','ARR równa się NRR'],'Firma traci 100 zł na każdym kliencie.'],
+['Fundusz sprzedaje udziały dużej firmie z branży. Jak nazywa się to wyjście?',['Sprzedaż inwestorowi branżowemu','Wejście spółki na giełdę (IPO)','Wykup spółki przez menedżerów','Umorzenie udziałów funduszu'],'W materiałach nazywa się to sprzedażą inwestorowi strategicznemu.'],
+['Czym jest jednorożec?',['Startupem wartym minimum 1 mld dolarów','Startupem z jednym założycielem','Firmą z jednym produktem w ofercie','Funduszem z jednym inwestorem'],'Liczy się wycena, a nie zysk.'],
+['Skąd polskie startupy najczęściej miały pieniądze według raportu z 2023 roku?',['Ze środków własnych','Z zagranicznego VC','Z kredytu bankowego','Z giełdy'],'Wskazało je 76% startupów.'],
+['Co mierzy NPS?',['Skłonność do polecania firmy','Koszt pozyskania klienta','Roczny powtarzalny przychód','Liczbę nowych pracowników'],'Net promoter score dotyczy obecnych klientów.']]},
+{id:'korpo',nr:54,d:1,n:'Przedsiębiorczość korporacyjna',o:'Pinchot, bariery i modele wsparcia',z:'notatki studentów z poprzednich lat (Pinchot 1985, Sathe 2003); przykłady własne. Tegoroczne wykłady tylko wspominają ten temat',m:`
+<p>Inaczej <b>intraprzedsiębiorczość</b>: pracownik działa jak przedsiębiorca, ale wewnątrz firmy. Pojęcie spopularyzował <b>Gifford Pinchot</b> (1985): nie musisz odchodzić z korporacji, żeby być przedsiębiorcą.</p>
+<h3>Indywidualny a korporacyjny</h3><table><tr><th>Indywidualny</th><th>Korporacyjny</th></tr><tr><td>ryzykuje bezpośrednio</td><td>ryzykuje w ramach firmy</td></tr><tr><td>własne zasoby</td><td>zasoby organizacji</td></tr><tr><td>szybkie decyzje, duża swoboda</td><td>dłuższe decyzje, mniejsza swoboda</td></tr></table>
+<p>Wspólne: dostrzeganie szans, potrzeba osiągnięć, wytrwałość.</p>
+<p>Intraprzedsiębiorca musi rozumieć układ sił w firmie, budować sojusze i znaleźć <b>sponsora</b> projektu.</p>
+<h3>Co przeszkadza</h3><ul><li>nadmierna standaryzacja i szczegółowa kontrola</li><li>jednolite wynagrodzenia</li><li>nacisk na szybki wynik</li><li>brak zaufania: ludzie boją się kradzieży pomysłu i porażki</li></ul>
+<h3>Modele wsparcia</h3><ul><li><b>inwestorski</b> (Google): czas na własne projekty, najlepsze dostają pieniądze</li><li><b>adwokacko-mentorski</b> (DuPont): doświadczeni menedżerowie doradzają</li><li><b>producencki</b> (IBM, Cargill): osobna jednostka rozwija nowe biznesy</li></ul>
+<h3>Korporacja i startupy</h3><p>Korporacje kupują startupy, współpracują z nimi i tworzą własne fundusze (CVC). Zyskują szybki dostęp do technologii.</p>
+<p class="pul">Pułapka: przedsiębiorca korporacyjny ma lepszy dostęp do zasobów, ale mniejszą swobodę. Własnych pieniędzy zwykle nie ryzykuje.</p>`,
+q:[
+['Kto spopularyzował pojęcie intraprzedsiębiorczości?',['Gifford Pinchot','Eric Ries','Everett Rogers','Richard Cantillon'],'Pisał o tym w 1985 roku.'],
+['Czego przedsiębiorca korporacyjny ma mniej niż indywidualny?',['Swobody decyzji','Dostępu do zasobów','Wsparcia marki','Bezpieczeństwa finansowego'],'Musi uwzględniać struktury i procedury firmy.'],
+['Pracownik boi się, że szef podpisze się pod jego pomysłem. Jaka to bariera?',['Brak zaufania','Brak kapitału','Bariera taryfowa','Dystans kulturowy'],'Brak zaufania hamuje dzielenie się wiedzą.'],
+['Firma daje pracownikom dzień w tygodniu na własne projekty i finansuje najlepsze. Jaki to model?',['Inwestorski','Adwokacko-mentorski','Producencki','Franczyzowy'],'W materiałach przykładem jest Google.'],
+['Kim jest sponsor projektu w korporacji?',['Wpływową osobą, która go wspiera','Firmą kupującą reklamę na stadionie','Klientem płacącym z góry','Bankiem finansującym spółkę'],'Pomaga przejść przez wewnętrzne decyzje.'],
+['Jak nazywa się fundusz inwestycyjny korporacji?',['CVC','CAC','CPL','EBO'],'Skrót od corporate venture capital.'],
+['Pracownicy są rozliczani tylko z liczby telefonów dziennie. Jak to wpływa na innowacje?',['Zniechęca do prób','Zwiększa liczbę projektów','Buduje zaufanie','Nie ma żadnego wpływu'],'Udział w ryzykownym projekcie pogarsza wtedy ich wynik.']]},
+{id:'start2',nr:55,d:1,n:'Słabość nowicjusza, więzi i etyka',o:'Co utrudnia pierwsze miesiące',z:'zagadnienia z notatek studentów z poprzednich lat; przykłady własne',m:`
+<h3>Fundamentalna słabość nowicjusza</h3><p>Nowa firma nie ma zasobów, doświadczenia ani kontaktów. Nikt jej jeszcze <b>nie ufa</b>, a problemy kumulują się na starcie. Dlatego sama rejestracja nie kończy uruchamiania biznesu.</p>
+<h3>Więzi</h3><table><tr><th>Mocne</th><th>Słabe</th></tr><tr><td>rodzina, przyjaciele</td><td>znajomi, dalsze kontakty</td></tr><tr><td>częsty kontakt, silne emocje</td><td>dostęp do <b>różnych środowisk</b></td></tr></table>
+<p>Lewarowanie więzi to zdobywanie nowych kontaktów przez obecne. Przykład: kolega z siłowni poznaje cię ze swoim dostawcą.</p>
+<h3>Etyka na starcie</h3><p>Pośpiech i strach o przetrwanie sprzyjają złym decyzjom. Początkujący myśli, że to tylko na chwilę. Taka <b>skaza etyczna</b> może zostać w kulturze firmy. Pomagają szkolenia i doradztwo.</p>
+<h3>Ciemniejsza strona</h3><ul><li><b>szara strefa</b>: legalna działalność w nielegalnej formie, na przykład praca na czarno albo sprzedaż bez faktury</li><li><b>przedsiębiorczość kryminalna</b>: sama działalność jest nielegalna, nawet gdy działa przez zwykłą spółkę</li></ul>
+<h3>Inne pojęcia</h3><ul><li><b>druga szansa</b>: ponowny start po porażce</li><li><b>sukcesja</b>: przekazanie firmy młodszemu pokoleniu, największe wyzwanie firm rodzinnych</li></ul>
+<p class="pul">Pułapka: słabe więzi brzmią gorzej, ale to one poszerzają dostęp do nowych informacji i klientów.</p>`,
+q:[
+['Hydraulik robi legalne naprawy, ale nie wystawia faktur. Co to jest?',['Szara strefa','Przedsiębiorczość kryminalna','Przedsiębiorczość społeczna','Druga szansa'],'Usługa jest legalna, a forma nie.'],
+['Spółka z o.o. służy tylko do handlu podróbkami. Co to jest?',['Przedsiębiorczość kryminalna','Szara strefa','Przedsiębiorczość hybrydowa','Przedsiębiorczość zależna'],'Sama działalność jest nielegalna, mimo legalnej formy.'],
+['Które kontakty najbardziej poszerzają dostęp do nowych środowisk?',['Słabe więzi','Mocne więzi','Najbliższa rodzina','Najstarsi przyjaciele'],'Znajomi obracają się w innych kręgach niż ty.'],
+['Dlaczego klienci ostrożnie podchodzą do nowej firmy?',['Nie ma jeszcze zaufania','Ma za dużo doświadczenia','Płaci wyższe podatki','Zatrudnia za dużo osób'],'To część fundamentalnej słabości nowicjusza.'],
+['Co może stać się z „chwilowym” omijaniem przepisów na starcie?',['Utrwali się w kulturze firmy','Zniknie samo po rejestracji','Zwiększy zaufanie klientów','Stanie się legalne po roku'],'Tak powstaje skaza etyczna.'],
+['Pan Jerzy zbankrutował i po dwóch latach otwiera nową firmę. Jaki to rodzaj?',['Drugiej szansy','Trzeciego wieku','Zależna','Korporacyjna'],'To ponowna próba po porażce.'],
+['Co jest największym wyzwaniem firm rodzinnych?',['Sukcesja','Dyfuzja','Crowdfunding','Pivot'],'Chodzi o przekazanie sterów następnemu pokoleniu.']]},
+{id:'wlasnosc',nr:56,d:1,n:'Ochrona pomysłu i spółki odpryskowe',o:'Patent, wzór, znak, licencja, spin-off',z:'opracowanie studenckie z poprzednich lat; przykłady własne',m:`
+<table><tr><th>Co chronisz</th><th>Na czym polega</th><th>Jak długo</th></tr><tr><td><b>Wynalazek</b> (patent)</td><td>nowe rozwiązanie techniczne</td><td>do 20 lat</td></tr><tr><td><b>Wzór użytkowy</b></td><td>kształt lub budowa przedmiotu, użyteczne</td><td>do 10 lat</td></tr><tr><td><b>Wzór przemysłowy</b></td><td>wygląd produktu</td><td>do 25 lat</td></tr><tr><td><b>Znak towarowy</b></td><td>nazwa, logo</td><td>10 lat, można przedłużać</td></tr></table>
+<h3>Czego nie opatentujesz</h3><p>Odkryć, teorii naukowych, metod matematycznych, samych programów komputerowych, odmian roślin i sposobów leczenia.</p>
+<h3>Licencje</h3><ul><li><b>wyłączna</b>: korzysta jeden licencjobiorca</li><li><b>niewyłączna</b>: może korzystać wielu</li><li><b>otwarta</b>: właściciel zgłasza w Urzędzie Patentowym, że udzieli jej każdemu. Płaci wtedy połowę opłat</li><li><b>przymusowa</b>: udziela jej urząd w szczególnych sytuacjach</li></ul>
+<h3>Spółki odpryskowe</h3><p>Powstają z uczelni lub firmy macierzystej i rozwijają jej wiedzę.</p><ul><li><b>spin-off</b>: zależna kapitałowo, macierzysta ma udziały</li><li><b>spin-out</b>: niezależna kapitałowo, wkład to na przykład licencja</li></ul>
+<p class="pul">Pułapka: wzór użytkowy dotyczy działania przedmiotu, a przemysłowy jego wyglądu. Podział na spin-off i spin-out bywa w książkach różny. Tu jest wersja z materiałów studenckich.</p>`,
+q:[
+['Jak długo może trwać ochrona patentowa?',['20 lat','10 lat','25 lat','50 lat'],'Wzór użytkowy ma 10 lat, a przemysłowy 25.'],
+['Projektantka chce chronić wygląd lampy. Co wybierze?',['Wzór przemysłowy','Patent','Wzór użytkowy','Licencję otwartą'],'Wzór przemysłowy chroni postać produktu.'],
+['Którą ochronę można przedłużać bez końca?',['Znaku towarowego','Patentu','Wzoru użytkowego','Wzoru przemysłowego'],'Przedłuża się ją co 10 lat.'],
+['Czego nie da się opatentować?',['Metody matematycznej','Nowego silnika','Konstrukcji zaworu','Urządzenia pomiarowego'],'Patent dotyczy rozwiązań technicznych.'],
+['Jaką korzyść ma właściciel patentu z licencji otwartej?',['Niższe opłaty za ochronę','Dłuższą ochronę patentu','Wyłączność dla jednej firmy','Zwolnienie z podatków'],'Opłaty spadają o połowę.'],
+['Uczelnia ma 30% udziałów w spółce, która rozwija jej technologię. To:',['Spin-off','Spin-out','Franczyza','Joint venture'],'W tym podziale spin-off jest zależny kapitałowo.'],
+['Tylko jedna firma może korzystać z technologii uczelni. Jaka to licencja?',['Wyłączna','Niewyłączna','Otwarta','Przymusowa'],'Licencja niewyłączna dopuszcza wielu korzystających.']]},
+{id:'dawne',nr:57,d:1,n:'Co jeszcze wracało na testach',o:'Miejsca pracy, handel, początki teorii, sektor kreatywny',z:'zagadnienia z poprzednich lat; dane o pracujących z raportu PARP o MŚP 2025 (rok 2023); handel z Niemcami z ogólnej wiedzy; przykłady własne',m:`
+<h3>Kto daje najwięcej miejsc pracy (2023)</h3><table><tr><th>Firmy</th><th>Polska</th><th>UE</th></tr><tr><td>mikro</td><td><b>37,1%</b></td><td>30,6%</td></tr><tr><td>małe</td><td>15,8%</td><td>18,6%</td></tr><tr><td>średnie</td><td>13,9%</td><td>15,0%</td></tr><tr><td>duże</td><td>33,2%</td><td><b>35,8%</b></td></tr></table>
+<p>W UE największą pojedynczą grupą są duże firmy. MŚP razem dają około 64% miejsc pracy.</p>
+<h3>Początki teorii</h3><p>Teoria przedsiębiorczości narodziła się w <b>XVIII wieku</b>. Cantillon pisał o ludziach, którzy wydają pieniądze z góry i ponoszą ryzyko.</p>
+<h3>Gdzie powstaje najwięcej nowych firm</h3><p>W GEM wysokie TEA mają często kraje o niskich dochodach, między innymi w Ameryce Południowej i Afryce. Brakuje tam etatów, więc ludzie mają mniej do stracenia.</p>
+<h3>Handel</h3><p>Największym partnerem handlowym Polski są Niemcy.</p>
+<h3>Gospodarka kreatywna</h3><p>Jej podstawą są <b>kapitał intelektualny i umiejętności twórców</b>. Trzy części: przemysły kreatywne (architektura, projektowanie, marketing), sektor cyfrowy i sektor kultury.</p>
+<h3>Ekonomia społeczna</h3><p>Zysku nie dzieli się między właścicieli. Idzie na cele społeczne lub na wspólnotę. Przykład: spółdzielnia socjalna.</p>
+<h3>Polityka publiczna</h3><p>Polityka small businessu wspiera wszystkie mniejsze firmy przez cały cykl życia. Polityka przedsiębiorczości skupia się na starcie i firmach z ambicjami.</p>
+<p class="pul">Pułapka: czytaj, czy pytanie dotyczy Polski, czy UE, oraz jednej grupy firm, czy MŚP razem. Każda wersja ma inną odpowiedź.</p>`,
+q:[
+['Która pojedyncza grupa firm daje najwięcej miejsc pracy w UE?',['Duże','Średnie','Małe','Mikro'],'W 2023 roku było to 35,8%. MŚP razem dają więcej, około 64%.'],
+['Która pojedyncza grupa firm daje najwięcej miejsc pracy w Polsce?',['Mikro','Małe','Średnie','Duże'],'37,1% wobec 33,2% w dużych firmach (2023).'],
+['W którym wieku narodziła się teoria przedsiębiorczości?',['XVIII','XVI','XIX','XX'],'Pisał o niej między innymi Cantillon.'],
+['Dlaczego w biedniejszych krajach TEA bywa wysokie?',['Brakuje etatów','Podatki są najniższe na świecie','Działa tam więcej funduszy VC','Ludzie mają więcej oszczędności'],'Własna firma jest często jedynym źródłem dochodu.'],
+['Co jest najważniejszym zasobem studia projektowego?',['Kapitał intelektualny','Duży park maszynowy','Tania siła robocza','Dostęp do surowców'],'Liczą się też umiejętności twórców.'],
+['Biuro architektoniczne należy do której części gospodarki kreatywnej?',['Przemysłów kreatywnych','Sektora cyfrowego','Sektora kultury','Sektora publicznego'],'Są tam też biura projektowe i firmy marketingowe.'],
+['Spółdzielnia socjalna ma 50 tys. zł zysku. Co z nim zrobi?',['Przeznaczy na cele społeczne','Podzieli między inwestorów','Wypłaci jako dywidendę','Odda w całości konkurencji'],'W ekonomii społecznej zysk nie podlega podziałowi.'],
+['Z którym krajem Polska ma największą wymianę handlową?',['Z Niemcami','Z Czechami','Z Włochami','Ze Stanami'],'Dotyczy to łącznie eksportu i importu.']]}
 ]};
