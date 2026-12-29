@@ -1,4 +1,4 @@
-// Temat: {id, nr (numer zagadnienia z listy), n (nazwa), o (opis), m (materiał, HTML), q (pytania)}
+// Temat: {id, nr (numer zagadnienia z listy), n (nazwa), o (opis), z (źródło, gdy temat nie jest ze slajdów), m (materiał, HTML), q (pytania)}
 // Pytanie: [treść, [poprawna, zła, zła, zła], wyjaśnienie]. Aplikacja sama miesza odpowiedzi.
 window.WSP={TEMATY:[
 {id:'paradygmat',nr:1,n:'Paradygmaty',o:'Burrell i Morgan, cztery sposoby badania organizacji',
@@ -8,7 +8,7 @@ m:`<p>Paradygmat to zestaw podstawowych założeń o tym, jaka jest rzeczywisto�
 <table><tr><th></th><th>Obiektywizm</th><th>Subiektywizm</th></tr><tr><td>Regulacja</td><td><b>Funkcjonalizm</b></td><td><b>Interpretatywizm</b></td></tr><tr><td>Radykalna zmiana</td><td><b>Radykalny strukturalizm</b></td><td><b>Radykalny humanizm</b></td></tr></table>
 <h3>Co robi badacz</h3>
 <ul><li><b>Funkcjonalizm:</b> szuka prawidłowości, mierzy, daje zalecenia. Przykład: ankieta na 500 osobach o wpływie premii na wydajność.</li><li><b>Interpretatywizm:</b> opisuje, jak ludzie nadają sens organizacji. Przykład: wywiady i obserwacja kultury w startupie.</li><li><b>Radykalny strukturalizm:</b> pokazuje niesprawiedliwe struktury i nierówności. Przykład: systemowo gorsza pozycja kobiet na rynku pracy.</li><li><b>Radykalny humanizm:</b> bada, co ogranicza świadomość i wolność jednostki. Przykład: pracownicy, którzy uznali ciągłe nadgodziny za swój własny wybór.</li></ul>
-<p class="pul">Pułapka: oba radykalne nurty chcą zmiany. Strukturalizm patrzy na obiektywne struktury, humanizm na świadomość jednostki. W teorii organizacji dominuje funkcjonalizm.</p>`,
+<p class="pul">Pułapka: oba radykalne nurty chcą zmiany. Strukturalizm patrzy na obiektywne struktury, humanizm na świadomość jednostki. W teorii organizacji dominuje funkcjonalizm.</p><p class="pul">Druga pułapka: u Kuhna nowy paradygmat zastępuje stary. U Burrella i Morgana cztery paradygmaty istnieją obok siebie.</p>`,
 q:[
 ['Czym jest paradygmat?',['Zestawem założeń o rzeczywistości i jej badaniu','Techniką zbierania danych w badaniach ilościowych','Zbiorem procedur, według których działa organizacja','Hipotezą, która została potwierdzona w wielu badaniach'],'Paradygmat stoi wyżej niż metoda czy hipoteza. Określa, co w ogóle uznajemy za rzeczywistość i jak można ją poznać.'],
 ['Badacz rozsyła ankietę do 800 pracowników i statystycznie sprawdza, czy praca zdalna zwiększa wydajność. W którym paradygmacie działa?',['Funkcjonalistycznym','Interpretatywnym','Radykalnego humanizmu','Radykalnego strukturalizmu'],'Pomiar, duża próba i szukanie prawidłowości wskazują na funkcjonalizm (obiektywizm i regulacja).'],
@@ -18,14 +18,15 @@ q:[
 ['Co łączy funkcjonalizm z radykalnym strukturalizmem?',['Przekonanie, że rzeczywistość organizacji istnieje obiektywnie','Przekonanie, że relacje społeczne opierają się na zgodzie','Skupienie na uczuciach i świadomości jednostki','Przekonanie, że ogólnych prawidłowości nie da się odkryć'],'Oba leżą po stronie obiektywizmu. Funkcjonalizm zakłada współpracę, radykalny strukturalizm konflikt.'],
 ['Subiektywizm połączony z regulacją daje paradygmat:',['interpretatywny','radykalnego humanizmu','funkcjonalistyczny','radykalnego strukturalizmu'],'Subiektywizm i radykalna zmiana dałyby radykalny humanizm.'],
 ['Badacz pokazuje, że pracownicy sami uwierzyli w ideologię ciągłej dostępności i przestali widzieć, że ich ogranicza. Do którego paradygmatu to pasuje?',['Radykalnego humanizmu','Radykalnego strukturalizmu','Interpretatywnego','Funkcjonalistycznego'],'W centrum jest świadomość jednostki i jej uwolnienie od ograniczeń, których sama nie dostrzega.'],
+['Czym ujęcie Burrella i Morgana różni się od ujęcia Kuhna?',['Cztery paradygmaty istnieją obok siebie','Nowy paradygmat zawsze usuwa poprzedni','Paradygmat dotyczy tylko nauk ścisłych','Paradygmat oznacza jedną metodę badań'],'Kuhn opisywał kolejne rewolucje w naukach ścisłych i biologicznych. Burrell i Morgan pisali o naukach społecznych.'],
 ['Który paradygmat dominuje w teorii organizacji?',['Funkcjonalizm','Interpretatywizm','Radykalny humanizm','Radykalny strukturalizm'],'Teoria organizacji jest blisko praktyki zarządzania, więc przeważa podejście nastawione na pomiar i usprawnianie.']
 ]},
 {id:'gantt',nr:2,n:'Wykres Gantta',o:'Elementy, zastosowanie, kamienie milowe',
-m:`<p>Wykres Gantta pokazuje zadania na osi czasu. Zestawia prace wykonane z czasem, który na nie zaplanowano. Stworzył go Henry Gantt około 1910 roku. Był asystentem Taylora, więc narzędzie należy do klasycznego nurtu naukowego zarządzania. Używa się go do dziś w zarządzaniu projektami.</p>
+m:`<p>Wykres Gantta pokazuje zadania na osi czasu. Zestawia prace wykonane z czasem, który na nie zaplanowano. Stworzył go Henry Gantt. Wykład podaje rok 1910, a podręcznik Klincewicza rok 1903 jako pierwszą prezentację techniki. Był asystentem Taylora, więc narzędzie należy do klasycznego nurtu naukowego zarządzania. Używa się go do dziś w zarządzaniu projektami.</p>
 <h3>Elementy</h3>
 <ul><li>lista zadań w wierszach i oś czasu w poziomie</li><li>paski, których długość oznacza czas trwania zadania</li><li>daty rozpoczęcia i zakończenia</li><li>zależności między zadaniami</li><li><b>kamienie milowe</b>, czyli ważne punkty kontrolne, na przykład „projekt zatwierdzony”</li><li>osoby przypisane do zadań</li></ul>
 <h3>Zastosowanie</h3><p>Organizacja szkolenia, budowa domu, kampania reklamowa, wdrożenie systemu. Sprawdza się tam, gdzie zadania można z góry rozpisać. W metodyce Waterfall powstaje w fazie planowania jako harmonogram.</p>
-<h3>Zalety i ograniczenia</h3><p>Jest czytelny, pokazuje opóźnienia i zadania równoległe. Przy bardzo wielu zadaniach traci czytelność, a przy częstych zmianach trzeba go stale poprawiać. Nie pokazuje sam z siebie jakości ani kosztów.</p>
+<h3>Zalety i ograniczenia</h3><p>Jest czytelny, pokazuje opóźnienia i zadania równoległe. Przy bardzo wielu zadaniach traci czytelność, a przy częstych zmianach trzeba go stale poprawiać. Nie pokazuje sam z siebie jakości ani kosztów.</p><p>Według podręcznika istotą wykresu jest porównanie pracy wykonanej z zaplanowaną. Służy więc do planowania i do kontroli. Gantt stworzył też czasowo-premiowy system płac. Podobne harmonogramy opracował Polak Karol Adamiecki.</p>
 <p class="pul">Pułapka: kamień milowy to moment. Zadanie ma czas trwania, kamień milowy go nie ma.</p>`,
 q:[
 ['Do czego służy wykres Gantta?',['Do planowania i śledzenia zadań na osi czasu','Do szukania przyczyn wad produktu','Do oceny strategii w czterech perspektywach','Do porównania produktów i rynków firmy'],'Przyczyny wad pokazuje diagram Ishikawy, cztery perspektywy ma BSC, a produkty i rynki macierz Ansoffa.'],
@@ -74,7 +75,7 @@ m:`<p>Zarządzanie przez cele (ZPC, MBO) polega na uzgodnieniu mierzalnych celó
 <h3>Kaskadowanie celów</h3><p>Cele organizacji rozpisuje się na działy, a potem na pojedynczych pracowników.</p>
 <h3>Osiem obszarów Druckera</h3><p>Pozycja rynkowa, innowacyjność, produktywność, zasoby fizyczne i finansowe, rentowność, wydajność i rozwój menedżerów, wydajność i postawa pracowników, odpowiedzialność publiczna.</p>
 <h3>Powiązania</h3><p>MBO wsparło szkołę planistyczną w zarządzaniu strategicznym (m.in. macierz Ansoffa, 1957). Dziś łączy się z zarządzaniem wydajnością (Performance Management) i z BSC.</p>
-<p class="pul">Pułapka: Drucker opisał, Sloan wdrożył, Smiddy nazwał.</p>`,
+<h3>Macierz Ansoffa (1957)</h3><table><tr><th></th><th>Obecny produkt</th><th>Nowy produkt</th></tr><tr><td><b>Obecny rynek</b></td><td>penetracja rynku (najmniejsze ryzyko)</td><td>rozwój produktu</td></tr><tr><td><b>Nowy rynek</b></td><td>rozwój rynku</td><td>dywersyfikacja (największe ryzyko)</td></tr></table><p>SMART opisał G.T. Doran w 1981 roku. W jego wersji A znaczyło Assignable, czyli przypisany do osoby. Na wykładzie A to Achievable, więc na teście trzymaj się tej wersji.</p><p class="pul">Pułapka: Drucker opisał, Sloan wdrożył, Smiddy nazwał.</p>`,
 q:[
 ['Na czym polega zarządzanie przez cele?',['Na uzgodnieniu mierzalnych celów i ocenie wyników','Na dokładnym opisaniu każdego ruchu pracownika','Na podziale projektu na krótkie sprinty','Na porównywaniu firmy z liderem branży'],'Opis ruchów to naukowe zarządzanie, sprinty to Scrum, a porównanie z liderem to benchmarking.'],
 ['Kto jako pierwszy wdrożył zarządzanie przez cele w firmie?',['Alfred P. Sloan w General Motors','Harold Smiddy w General Electric','Peter Drucker w IBM','Robert Kaplan w Fordzie'],'Smiddy pierwszy użył nazwy, a Drucker opisał koncepcję.'],
@@ -84,6 +85,7 @@ q:[
 ['Na czym polega kaskadowanie celów?',['Na przełożeniu celów firmy na cele działów i pracowników','Na realizowaniu etapów projektu jeden po drugim','Na podnoszeniu celów co kwartał','Na wyborze celów przez głosowanie załogi'],'Etapy jeden po drugim to model kaskadowy (Waterfall). Nazwa podobna, sens inny.'],
 ['Czym Drucker chciał zastąpić zarządzanie przez przymus?',['Zarządzaniem przez samokontrolę','Zarządzaniem przez jakość','Zarządzaniem przez rywalizację','Zarządzaniem przez procedury'],'Pracownik zna cele i sam pilnuje, na ile je realizuje.'],
 ['Dlaczego MBO daje pracownikom swobodę?',['Znają oczekiwany wynik, a sposób wybierają sami','Nie są rozliczani z efektów swojej pracy','Dostają cele ogólne, bez miar i terminów','Ustalają cele niezależnie od celów całej firmy'],'Rozliczenie z wyników zostaje, cele są mierzalne i wynikają z celów firmy.'],
+['Sieć odzieżowa otwiera sklepy w nowym kraju z tą samą kolekcją. Która to strategia Ansoffa?',['Rozwój rynku','Rozwój produktu','Penetracja rynku','Dywersyfikacja'],'Produkt jest ten sam, a rynek nowy. Dywersyfikacja wymaga nowego produktu i nowego rynku.'],
 ['Z którą koncepcją MBO jest współcześnie najmocniej powiązane?',['Z zarządzaniem wydajnością','Z teorią zależności od zasobów','Z badaniami w Hawthorne','Z biurokracją Webera'],'Systemy ocen i zarządzania wydajnością opierają się na mierzalnych celach.']
 ]},
 {id:'bsc',nr:5,n:'Zrównoważona karta wyników',o:'BSC, cztery perspektywy, wskaźniki',
@@ -133,7 +135,7 @@ q:[
 m:`<p>Szkoła zasobowa (resource-based view, RBV) szuka źródła przewagi wewnątrz firmy, w jej zasobach i kompetencjach. Pojęcie wprowadził Birger Wernerfelt (1984). Ważną prekursorką była Edith Penrose, a Jay Barney (1991) rozwinął koncepcję.</p>
 <h3>VRIN, czyli zasób strategiczny</h3>
 <ul><li><b>V</b>aluable: cenny</li><li><b>R</b>are: rzadki</li><li><b>I</b>nimitable: trudny do skopiowania</li><li><b>N</b>on-substitutable: bez substytutów</li></ul>
-<p>Zasób musi spełnić wszystkie cztery warunki. Przykłady: silna marka, unikalna technologia, know-how zespołu, kultura organizacyjna.</p>
+<p>W wersji <b>VRIO</b> ostatnia litera znaczy organized, czyli firma jest zorganizowana tak, żeby zasób wykorzystać. Zasób musi spełnić wszystkie cztery warunki. Przykłady: silna marka, unikalna technologia, know-how zespołu, kultura organizacyjna.</p>
 <p><b>Zasoby krytyczne</b> są niezbędne do działania, ale nie muszą dawać przewagi. Przykłady: surowce, licencje, zwykłe systemy IT.</p>
 <h3>Kluczowe kompetencje (Hamel i Prahalad, 1990)</h3>
 <p>Firma jest jak drzewo. Korzenie to kluczowe kompetencje, pień to produkty kluczowe, gałązki to jednostki biznesowe, a liście i owoce to produkty końcowe. Trzy testy kompetencji: otwiera wiele rynków, daje wartość klientowi, jest trudna do skopiowania.</p>
@@ -238,7 +240,7 @@ m:`<p>Organizacja ucząca się stale rozwija wiedzę ludzi, dzieli się nią i z
 <h3>Pedler, Burgoyne i Boydell</h3><p>Organizacja ma szybko rozwiązywać problemy i uczyć się na nich. Model wyrósł z doradztwa i ma własne narzędzie diagnostyczne.</p>
 <h3>Pętle uczenia się (Argyris i Schön)</h3><p><b>Pojedyncza:</b> poprawiasz błąd, zasady zostają. <b>Podwójna:</b> szukasz przyczyny i zmieniasz sam sposób działania.</p>
 <p class="pul">Pułapka: same szkolenia nie wystarczą. Organizacja uczy się dopiero wtedy, gdy wiedza zmienia sposób pracy.</p>
-<p class="opis">Luka: w slajdach, które mam, nie ma listy wymiarów modelu Pedlera. Uzupełnij ją z Blackboarda.</p>`,
+<h3>Wymiary modelu Pedlera, Burgoyne’a i Boydella</h3><p>Autorzy opisali 11 cech w pięciu grupach. Listy nie ma w slajdach ani w podręczniku, pochodzi z ogólnej wiedzy, więc nazwy na zajęciach mogły brzmieć inaczej.</p><ul><li><b>Strategia:</b> strategia jako proces uczenia się, udział pracowników w jej tworzeniu</li><li><b>Spojrzenie do wewnątrz:</b> otwarty dostęp do informacji, rachunkowość wspierająca uczenie się, wymiana między działami, elastyczne nagradzanie</li><li><b>Struktury:</b> takie, które ułatwiają zmiany i rozwój</li><li><b>Spojrzenie na zewnątrz:</b> pracownicy zbierają sygnały z otoczenia, uczenie się od innych firm</li><li><b>Możliwości uczenia się:</b> klimat uczenia się, samorozwój dla każdego</li></ul>`,
 q:[
 ['Która dyscyplina Sengego jest nazywana „piątą” i spina pozostałe?',['Myślenie systemowe','Mistrzostwo osobiste','Wspólna wizja','Modele myślowe'],'Pozwala widzieć całość i powiązania między elementami.'],
 ['Menedżer zakłada, że pracownicy są z natury leniwi, i nigdy tego nie sprawdza. Której dyscypliny Sengego to dotyczy?',['Modeli myślowych','Wspólnej wizji','Mistrzostwa osobistego','Zespołowego uczenia się'],'Modele myślowe to głęboko zakorzenione założenia, które wpływają na działanie.'],
@@ -248,14 +250,330 @@ q:[
 ['Które zachowanie szefa najbardziej blokuje uczenie się?',['Karanie za przyznanie się do błędu','Omawianie projektu po zakończeniu','Dzielenie się wnioskami między działami','Zachęcanie do małych eksperymentów'],'Gdy ludzie ukrywają błędy, organizacja nie ma się na czym uczyć.'],
 ['Który zestaw zawiera wyłącznie dyscypliny Sengego?',['Wspólna wizja, modele myślowe, uczenie się zespołu','Reputacja, architektura relacji, innowacyjność firmy','Planowanie, wykonanie, sprawdzenie, poprawa','Finanse, klienci, procesy wewnętrzne, rozwój'],'Reputacja i architektura to model Kaya, planowanie i sprawdzenie to PDCA, a finanse i klienci to BSC.'],
 ['Jaka jest typowa cecha organizacji uczącej się?',['Zdecentralizowane podejmowanie decyzji','Ścisła kontrola przepływu informacji','Unikanie eksperymentów','Wiedza dostępna tylko dla kierowników'],'Do tego dochodzą kultura wspierająca uczenie się i swobodny przepływ wiedzy.'],
+['Kurierzy regularnie przekazują firmie uwagi klientów, a zarząd zmienia na ich podstawie usługę. Którą grupę cech z modelu Pedlera to pokazuje?',['Spojrzenie na zewnątrz','Spojrzenie do wewnątrz','Struktury','Strategia'],'Pracownicy, którzy mają kontakt z klientem, zbierają dla firmy sygnały z otoczenia.'],
 ['Na co kładą nacisk Pedler, Burgoyne i Boydell?',['Na uczenie się na napotkanych problemach','Na obniżanie kosztów dzięki dużej skali','Na podział pracy i ścisłą hierarchię','Na ochronę patentową wiedzy firmy'],'Ich model wyrósł z doświadczeń doradczych.']
+]},
+{id:'empatia',nr:11,n:'Mapa empatii',o:'Co klient słyszy, widzi, myśli i robi',
+z:'formularz mapy z zajęć i ogólna wiedza',
+m:`<p>Mapa empatii to narzędzie do zebrania na jednej kartce tego, co wiemy o użytkowniku. Pomaga spojrzeć na produkt jego oczami. Spopularyzował ją Dave Gray z firmy XPLANE. Używa się jej w Design thinking, w etapie empatyzacji, i przy projektowaniu usług.</p>
+<h3>Perspektywy</h3>
+<table><tr><th>Pole</th><th>Pytanie</th><th>Przykład: student szuka korepetycji</th></tr>
+<tr><td><b>Słyszy</b></td><td>Co mówią znajomi, szef, influencerzy?</td><td>„Ten korepetytor jest świetny”</td></tr>
+<tr><td><b>Widzi</b></td><td>Jakie jest otoczenie, co oferuje rynek?</td><td>dziesiątki podobnych ogłoszeń</td></tr>
+<tr><td><b>Myśli i czuje</b></td><td>Co się liczy, jakie ma obawy i aspiracje?</td><td>boi się, że nie zda</td></tr>
+<tr><td><b>Mówi i robi</b></td><td>Jak się zachowuje wobec innych?</td><td>mówi „mam czas”, a szuka ofert w nocy</td></tr>
+<tr><td><b>Bóle</b> (pain)</td><td>Obawy, frustracje, przeszkody</td><td>niejasne ceny</td></tr>
+<tr><td><b>Korzyści</b> (gain)</td><td>Pragnienia, potrzeby, miary sukcesu</td><td>zdany egzamin</td></tr></table>
+<h3>Jak powstaje</h3>
+<ul><li>Wybierasz jedną osobę albo jeden segment i stawiasz go w środku.</li><li>Zbierasz dane z wywiadów i obserwacji.</li><li>Zespół wypełnia pola karteczkami.</li><li>Szukacie sprzeczności, na przykład między tym, co osoba mówi, a tym, co robi.</li></ul>
+<h3>Zalety i wady</h3><p>Jest szybka, tania i daje zespołowi wspólny obraz klienta. Bez badań staje się zbiorem domysłów zespołu.</p>
+<p class="pul">Pułapka: persona opisuje, kim jest typowy klient (wiek, praca, cele). Mapa empatii opisuje, co on przeżywa. Często robi się je razem.</p>`,
+q:[
+['Do czego służy mapa empatii?',['Do zrozumienia potrzeb i przeżyć użytkownika','Do zaplanowania zadań projektu w czasie','Do pomiaru liczby wad w procesie','Do oceny wyników i potencjału pracowników'],'Zadania w czasie pokazuje wykres Gantta, wady mierzy Six Sigma, a pracowników ocenia 9-box.'],
+['Który zestaw to perspektywy mapy empatii?',['Słyszy, widzi, myśli i czuje, mówi i robi','Mocne strony, słabe strony, szanse, zagrożenia','Finanse, klienci, procesy, rozwój','Zaplanuj, wykonaj, sprawdź, popraw'],'Pozostałe zestawy to SWOT, BSC i PDCA.'],
+['Klientka mówi w wywiadzie, że cena nie ma znaczenia, ale zawsze wybiera najtańszą ofertę. Do którego pola trafia jej zachowanie?',['Mówi i robi','Słyszy','Widzi','Korzyści'],'To pole zbiera wypowiedzi i zachowania. Sprzeczność między nimi jest cenną wskazówką.'],
+['„Rodzice powtarzają mu, że powinien znaleźć stabilną pracę”. Do którego pola to wpiszesz?',['Słyszy','Widzi','Mówi i robi','Korzyści'],'Słyszy obejmuje to, co mówi otoczenie: rodzina, znajomi, szef, media.'],
+['Co wpisuje się w polu „bóle”?',['Obawy, frustracje i przeszkody użytkownika','Koszty, które firma poniesie na produkt','Błędy znalezione podczas testów produktu','Skargi pracowników na warunki pracy'],'Bóle i korzyści zawsze dotyczą osoby, dla której robimy mapę.'],
+['W którym etapie Design thinking mapa empatii przydaje się najbardziej?',['Empatyzacja','Prototypowanie','Generowanie pomysłów','Testowanie'],'Mapa porządkuje to, czego zespół dowiedział się o użytkowniku, zanim zdefiniuje problem.'],
+['Zespół wypełnił mapę empatii w godzinę, bez rozmowy z żadnym klientem. Jaki jest główny problem?',['Mapa zawiera domysły zespołu','Mapa jest zbyt szczegółowa','Mapa powinna obejmować budżet','Mapę może wypełnić tylko klient'],'Mapa ma wartość wtedy, gdy opiera się na wywiadach i obserwacji.'],
+['Czym mapa empatii różni się od persony?',['Skupia się na przeżyciach i otoczeniu osoby','Opisuje wyłącznie wiek, płeć i dochód osoby','Dotyczy całego rynku, a persona jednej firmy','Powstaje po wprowadzeniu produktu na rynek'],'Persona to portret typowego klienta. Mapa pokazuje, co on słyszy, widzi, czuje i robi.']
+]},
+{id:'zakres',nr:12,n:'Pełzanie zakresu',o:'Scope creep, kamienie milowe, kontrola zmian',
+z:'slajdy o projektach (trójkąt projektowy, wniosek o zmianę) i ogólna wiedza',
+m:`<p>Pełzanie zakresu (scope creep) to stopniowe i niekontrolowane rozszerzanie projektu. Dochodzą nowe wymagania, a czas, budżet i zasoby zostają bez zmian.</p>
+<h3>Przykład</h3><p>Firma zamawia prostą stronę internetową. W trakcie prosi o blog, potem o sklep, potem o wersję angielską. Każda prośba wydaje się mała. Termin i cena są stare, więc projekt się spóźnia.</p>
+<h3>Przyczyny</h3><ul><li>niejasno opisany zakres na starcie</li><li>brak procedury zatwierdzania zmian</li><li>zgoda na „drobne” prośby klienta</li><li>za późne włączenie ważnych interesariuszy</li></ul>
+<h3>Jak zapobiegać</h3><ul><li>spisać zakres i to, czego projekt nie obejmuje</li><li>rozpisać strukturę prac (WBS)</li><li>każdą zmianę prowadzić przez wniosek o zmianę (Change Request) z oceną wpływu na czas i koszt</li><li>sprawdzać postęp na kamieniach milowych</li></ul>
+<h3>Trójkąt projektowy</h3><p>Czas, koszt i zakres są ze sobą związane. Większy zakres wymaga więcej czasu albo pieniędzy. Gdy ich nie dodasz, spada jakość.</p>
+<h3>Kamienie milowe</h3><p>To ważne punkty kontrolne w harmonogramie. Mają datę i zerowy czas trwania. Przykłady: podpisanie umowy, zatwierdzenie projektu graficznego, zakończenie testów, premiera. Przy kamieniu milowym zespół sprawdza, czy zrobił to, co było w planie, więc szybciej zauważa pełzanie zakresu.</p>
+<p class="pul">Pułapka: zmiana zakresu, którą zatwierdzono razem z nowym budżetem i terminem, nie jest pełzaniem zakresu. W Agile zmiany są normalne, bo trafiają do backlogu i mają priorytet.</p>`,
+q:[
+['Czym jest pełzanie zakresu?',['Niekontrolowanym rozszerzaniem projektu','Celowym skracaniem listy zadań','Opóźnieniem płatności od klienta','Podziałem projektu na krótkie sprinty'],'Zakres rośnie, a czas, budżet i zasoby pozostają bez zmian.'],
+['Która sytuacja jest pełzaniem zakresu?',['Klient dorzuca kolejne funkcje bez zmiany terminu i ceny','Klient podpisuje aneks z nową funkcją, terminem i ceną','Zespół kończy zadanie wcześniej, niż zakładał plan','Kierownik zmienia wykonawcę jednego z zadań w planie'],'Aneks z nowym terminem i budżetem to kontrolowana zmiana.'],
+['Czym jest kamień milowy?',['Ważnym punktem kontrolnym w harmonogramie','Najdłuższym zadaniem w całym projekcie','Zapasem czasu na nieprzewidziane problemy','Dokumentem opisującym ryzyka projektu'],'Kamień milowy wyznacza moment, na przykład odbiór etapu.'],
+['Który element jest kamieniem milowym przy tworzeniu aplikacji?',['Zatwierdzenie prototypu przez klienta','Programowanie przez sześć tygodni','Codzienna praca zespołu graficznego','Budżet na reklamę w internecie'],'To jedno zdarzenie w czasie. Programowanie i praca grafików trwają, więc są zadaniami.'],
+['Co najlepiej chroni projekt przed pełzaniem zakresu?',['Formalna procedura zatwierdzania zmian','Rezygnacja z kontaktu z klientem','Ukrywanie opóźnień przed sponsorem','Zwiększenie liczby osób w zespole'],'Wniosek o zmianę pokazuje, ile dodatkowego czasu i pieniędzy kosztuje nowe wymaganie.'],
+['Zakres projektu urósł, a budżet i termin zostały takie same. Co według trójkąta projektowego jest najbardziej zagrożone?',['Jakość','Wizja firmy','Struktura własności','Liczba klientów'],'Czas, koszt i zakres są powiązane. Gdy rośnie tylko zakres, cierpi jakość.'],
+['Jaka jest częsta przyczyna pełzania zakresu?',['Niejasno opisane wymagania na początku','Zbyt dokładna struktura podziału prac','Zbyt duża liczba kamieni milowych','Zatwierdzanie zmian przez sponsora'],'Gdy nie wiadomo, co projekt obejmuje, każda prośba wygląda na jego część.'],
+['Jak kamienie milowe pomagają wykryć pełzanie zakresu?',['Pozwalają porównać wykonaną pracę z planem','Automatycznie wydłużają termin projektu','Zastępują opis zakresu i strukturę prac','Zabraniają klientowi zgłaszania uwag'],'Regularne sprawdzenie pokazuje prace, których nie było w planie.']
+]},
+{id:'ewolucja',nr:13,n:'Ewolucja zarządzania jakością',o:'Kontrola, QC, QA, TQM',
+z:'Czerska, Szpitter, rozdz. 9 i 10; Klincewicz, rozdział o zarządzaniu operacyjnym',
+m:`<p>Podejście do jakości rozwijało się w czterech poziomach. Każdy następny zawiera poprzednie. Kierunek zmian: od wykrywania wad do zapobiegania im i od jednego działu do całej firmy.</p>
+<table><tr><th>Poziom</th><th>Na czym polega</th><th>Typowe działania</th></tr>
+<tr><td><b>I. Kontrola</b> (inspection)</td><td>sprawdzenie gotowego wyrobu</td><td>sortowanie, złomowanie, naprawa, szukanie winnych</td></tr>
+<tr><td><b>II. Sterowanie jakością</b> (QC)</td><td>nadzór nad procesem produkcji</td><td>badanie wyrobu, podstawowa statystyka, proste planowanie jakości</td></tr>
+<tr><td><b>III. Zapewnienie jakości</b> (QA)</td><td>system, który zapobiega wadom</td><td>systemy jakości, analiza możliwych błędów (FMEA), koszty jakości, statystyczne sterowanie procesami</td></tr>
+<tr><td><b>IV. Kompleksowe zarządzanie jakością</b> (TQM)</td><td>filozofia całej organizacji</td><td>praca zespołowa, zaangażowanie pracowników, dostawców i klientów, ciągłe doskonalenie</td></tr></table>
+<h3>Przedstawiciele</h3>
+<ul><li><b>Shewhart:</b> karty kontrolne, sterowanie zmiennością procesu. Kojarz go z QC.</li><li><b>Deming:</b> cykl PDCA, 14 zasad, orientacja na klienta.</li><li><b>Juran:</b> trylogia jakości, czyli planowanie, kontrola i doskonalenie.</li><li><b>Feigenbaum:</b> kompleksowe sterowanie jakością (TQC, 1961). Za jakość odpowiada całe przedsiębiorstwo.</li><li><b>Crosby:</b> „zero błędów”. Jakość to zgodność z wymaganiami.</li><li><b>Ishikawa:</b> koła jakości, siedem narzędzi, diagram ryby.</li></ul>
+<p>Dorobek Deminga, Jurana i Crosby’ego stworzył podstawy TQM.</p>
+<h3>Przykład: piekarnia</h3><p>Kontrola: odrzuca spalone bochenki. QC: mierzy temperaturę pieca podczas pieczenia. QA: ma procedury i szkolenia, które zapobiegają spaleniu. TQM: wszyscy, od dostawcy mąki po sprzedawcę, stale poprawiają pracę pod potrzeby klienta.</p>
+<p class="pul">Pułapka: TQC Feigenbauma to sterowanie, TQM to zarządzanie. TQC jest poprzednikiem TQM. Nie myl też QC (nadzór nad procesem i wyrobem) z QA (system zapobiegania).</p>`,
+q:[
+['Jaka jest właściwa kolejność poziomów ewolucji zarządzania jakością?',['Kontrola, sterowanie, zapewnienie, TQM','Sterowanie, kontrola, TQM, zapewnienie','Zapewnienie, kontrola, sterowanie, TQM','TQM, zapewnienie, sterowanie, kontrola'],'Po angielsku: inspection, QC, QA, TQM.'],
+['Fabryka sprawdza gotowe wyroby, wadliwe złomuje i szuka winnego. Na którym jest poziomie?',['Kontrola (inspection)','Sterowanie jakością (QC)','Zapewnienie jakości (QA)','Kompleksowe zarządzanie (TQM)'],'Działanie po fakcie, sortowanie i złomowanie to poziom pierwszy.'],
+['Co wyróżnia TQM na tle wcześniejszych poziomów?',['Udział całej organizacji, dostawców i klientów','Odpowiedzialność jednego działu kontroli','Sprawdzanie każdego gotowego wyrobu','Rezygnacja z pomiarów i statystyki'],'TQM to filozofia całej firmy, oparta na zaangażowaniu i ciągłym doskonaleniu.'],
+['Kto stosował karty kontrolne do sterowania zmiennością procesu?',['W.A. Shewhart','P.B. Crosby','K. Ishikawa','F. Laloux'],'Shewhart pracował w Bell Laboratories. Na jego pracach oparł się Deming.'],
+['Z kim kojarzy się hasło „zero błędów”?',['Z Crosbym','Z Juranem','Z Demingiem','Z Feigenbaumem'],'Crosby uważał, że nie ma dopuszczalnego poziomu wad, a jakość to zgodność z wymaganiami.'],
+['Co tworzy trylogię Jurana?',['Planowanie, kontrola i doskonalenie jakości','Zadowolenie klienta, dostawcy i pracownika','Marnotrawstwo, nierównomierność i przeciążenie','Jakość produktu, procesu i całego systemu'],'Marnotrawstwo, nierównomierność i przeciążenie to 3M Toyoty: muda, mura, muri.'],
+['Firma przed startem produkcji analizuje możliwe błędy, szkoli ludzi i wdraża system jakości, żeby wady nie powstały. Który to poziom?',['Zapewnienie jakości (QA)','Kontrola (inspection)','Sterowanie jakością (QC)','Kontrola końcowa'],'Zapobieganie przez system to QA. Do TQM brakuje zaangażowania całej organizacji i partnerów.'],
+['Kto wprowadził pojęcie kompleksowego sterowania jakością (TQC)?',['A.V. Feigenbaum','W.E. Deming','K. Ishikawa','J.M. Juran'],'Feigenbaum twierdził, że za jakość odpowiadają wszystkie komórki przedsiębiorstwa.'],
+['Dlaczego firmy odeszły od samej kontroli gotowych wyrobów?',['Była kosztowna i nie usuwała wszystkich wad','Była zakazana przez normy serii ISO 9000','Wymagała zbyt dużego udziału klientów','Dawała zbyt niski poziom zmienności'],'Nawet stuprocentowa kontrola nie gwarantuje braku wad, więc zaczęto im zapobiegać.']
+]},
+{id:'ishikawa',nr:15,n:'Diagram Ishikawy',o:'Rybia ość, kategorie 6M, szukanie przyczyn',
+z:'Czerska, Szpitter, rozdz. 9; Hopej, Kral, rozdział o TQM; ogólna wiedza',
+m:`<p>Diagram Ishikawy, czyli diagram rybiej ości (fishbone) albo przyczynowo-skutkowy, porządkuje możliwe przyczyny jednego problemu. Stworzył go Kaoru Ishikawa, japoński specjalista od jakości.</p>
+<h3>Elementy</h3><ul><li><b>Głowa ryby:</b> problem, czyli skutek</li><li><b>Kręgosłup:</b> pozioma linia prowadząca do problemu</li><li><b>Duże ości:</b> kategorie przyczyn</li><li><b>Małe ości:</b> konkretne przyczyny i przyczyny tych przyczyn</li></ul>
+<h3>Kategorie 6M</h3>
+<table><tr><th>Kategoria</th><th>Przykład: zimna pizza w dostawie</th></tr>
+<tr><td><b>Man</b> (ludzie)</td><td>nowy kurier nie zna miasta</td></tr><tr><td><b>Machine</b> (maszyny)</td><td>zepsuta torba termiczna</td></tr><tr><td><b>Material</b> (materiał)</td><td>cienkie pudełka</td></tr><tr><td><b>Method</b> (metoda)</td><td>pięć zamówień w jednym kursie</td></tr><tr><td><b>Measurement</b> (pomiar)</td><td>nikt nie mierzy czasu dostawy</td></tr><tr><td><b>Mother Nature</b> (otoczenie)</td><td>mróz i korki</td></tr></table>
+<p>Wersja 5M pomija otoczenie. Czasem spotkasz też Management (zarządzanie). Kategorie można dopasować do branży.</p>
+<h3>Jak go zrobić</h3><p>Nazwij problem, wybierz kategorie, zrób burzę mózgów, dopytuj „dlaczego?” (metoda 5 Why), wskaż najważniejsze przyczyny i sprawdź je na danych.</p>
+<h3>Zastosowanie, zalety, wady</h3><p>Reklamacje, wady produktu, opóźnienia, wypadki. Jest prosty i angażuje zespół. Pokazuje możliwe przyczyny, ale nie mówi, które działają najmocniej. Dlatego łączy się go z diagramem Pareto.</p>
+<h3>Ishikawa stworzył też</h3><p>Koła jakości, czyli małe grupy pracowników rozwiązujące problemy z jakością. Opisał siedem narzędzi: analiza Pareto, diagram ryby, stratyfikacja, wykresy ilościowe, histogramy, diagramy rozproszenia, karty kontrolne.</p>
+<p class="pul">Pułapka: w głowie ryby stoi skutek. Rozwiązań na diagramie się nie wpisuje.</p>`,
+q:[
+['Do czego służy diagram Ishikawy?',['Do uporządkowania możliwych przyczyn problemu','Do pokazania terminów zadań w projekcie','Do obliczenia liczby wad na milion możliwości','Do opisania modelu biznesowego firmy'],'Dlatego nazywa się go też diagramem przyczynowo-skutkowym.'],
+['Co znajduje się w głowie ryby?',['Problem, czyli skutek','Najważniejsza przyczyna','Proponowane rozwiązanie','Osoba odpowiedzialna'],'Ości prowadzą od przyczyn do skutku.'],
+['Co oznaczają główne ości diagramu?',['Kategorie przyczyn','Etapy projektu','Rodzaje klientów','Kolejne terminy'],'Najczęściej są to kategorie 5M albo 6M.'],
+['Restauracja bada przyczyny długiego czekania na danie. „Piekarnik nagrzewa się za wolno” należy do kategorii:',['Machine','Man','Method','Measurement'],'Machine obejmuje maszyny i sprzęt.'],
+['„Nikt nie zapisuje, ile trwa obsługa zgłoszenia”. Do której kategorii 6M to pasuje?',['Measurement','Material','Mother Nature','Machine'],'Measurement to pomiary i dane, także ich brak.'],
+['Której kategorii brakuje w zestawie: Man, Machine, Material, Method, Measurement, żeby powstało 6M?',['Mother Nature','Marketing','Money','Motivation'],'Mother Nature to otoczenie, na przykład pogoda, temperatura, hałas.'],
+['Zespół ma na diagramie 30 przyczyn i chce wybrać te, które powodują najwięcej wad. Po co powinien sięgnąć?',['Po diagram Pareto','Po mapę empatii','Po wykres Gantta','Po model 9-box'],'Ishikawa pokazuje możliwe przyczyny, a Pareto ustawia je według wagi na podstawie danych.'],
+['Co jeszcze jest pomysłem Kaoru Ishikawy?',['Koła jakości','Karta wyników','Teoria X i Y','Cele SMART'],'Koła jakości to małe grupy pracowników, które wspólnie rozwiązują problemy.'],
+['Co jest ograniczeniem diagramu Ishikawy?',['Sam nie pokazuje, która przyczyna jest najważniejsza','Można na nim umieścić tylko jedną kategorię przyczyn','Nadaje się wyłącznie do problemów w produkcji','Wymaga specjalnego programu i znajomości statystyki'],'Przyczyny trzeba potem sprawdzić na danych. Narzędzie działa też w usługach i wystarczy do niego kartka.']
+]},
+{id:'pareto',nr:16,n:'Zasada Pareto',o:'80/20 i diagram Pareto',
+z:'Latusek, rozdział o podejściu systemowym; Czerska, Szpitter, rozdz. 9; ogólna wiedza',
+m:`<p>Zasada Pareto (80/20) mówi, że około 80% skutków wynika z około 20% przyczyn. Nazwa pochodzi od Vilfreda Pareta, włoskiego ekonomisty i socjologa. Zauważył, że około 80% ziemi we Włoszech należy do około 20% ludzi. Do zarządzania jakością przeniósł tę zasadę Joseph Juran.</p>
+<h3>Przykłady</h3><ul><li>20% klientów daje 80% przychodów</li><li>20% rodzajów usterek powoduje 80% reklamacji</li><li>20% produktów daje 80% sprzedaży</li></ul>
+<h3>Diagram Pareto</h3><ul><li><b>Słupki:</b> przyczyny ułożone od największej do najmniejszej</li><li><b>Linia:</b> skumulowany procent, rośnie do 100%</li></ul>
+<h3>Jak go zrobić</h3><p>Zbierz dane o przyczynach, policz je, ułóż malejąco, oblicz procent skumulowany, zaznacz przyczyny do około 80%.</p>
+<table><tr><th>Reklamacje sklepu (100)</th><th>Liczba</th><th>Razem</th></tr><tr><td>Spóźniona dostawa</td><td>50</td><td>50%</td></tr><tr><td>Uszkodzona paczka</td><td>30</td><td>80%</td></tr><tr><td>Zły rozmiar</td><td>10</td><td>90%</td></tr><tr><td>Błąd na fakturze</td><td>6</td><td>96%</td></tr><tr><td>Inne</td><td>4</td><td>100%</td></tr></table>
+<p>Dwie pierwsze przyczyny dają 80% reklamacji. Od nich firma zaczyna.</p>
+<h3>Po co</h3><p>Do ustalania priorytetów. Przy małych zasobach zajmujesz się tym, co daje największy efekt.</p>
+<p class="pul">Pułapka: 80 i 20 to przybliżenie, czasem wychodzi 70/30 albo 90/10. Te liczby nie muszą sumować się do 100, bo jedna dotyczy skutków, a druga przyczyn.</p>`,
+q:[
+['Co mówi zasada Pareto?',['Mała część przyczyn powoduje większość skutków','Wszystkie przyczyny mają podobny wpływ na skutek','Większość przyczyn powoduje większość skutków','Każdy skutek ma dokładnie jedną przyczynę'],'W przybliżeniu 20% przyczyn odpowiada za 80% skutków.'],
+['Jak ułożone są słupki na diagramie Pareto?',['Od największego do najmniejszego','Według kolejności w czasie','W porządku alfabetycznym','Od najmniejszego do największego'],'Dzięki temu od razu widać najważniejsze przyczyny.'],
+['Co pokazuje linia na diagramie Pareto?',['Skumulowany udział procentowy','Średnią liczbę wad','Dopuszczalny poziom błędów','Prognozę na kolejny rok'],'Linia dodaje udziały kolejnych przyczyn i dochodzi do 100%.'],
+['Firma ma 200 reklamacji: 110 za opóźnienia, 50 za uszkodzenia, 40 z pozostałych powodów. Jaki udział mają dwie pierwsze przyczyny?',['80%','55%','75%','160%'],'(110 + 50) / 200 = 0,8, czyli 80%.'],
+['Co powinien zrobić menedżer, który stosuje zasadę Pareto?',['Zacząć od kilku najważniejszych przyczyn','Rozwiązywać wszystkie problemy naraz','Zacząć od problemów najłatwiejszych','Usunąć 80% produktów z oferty'],'Zasada służy do ustalania priorytetów.'],
+['Kto przeniósł zasadę Pareto do zarządzania jakością?',['Joseph Juran','Henry Gantt','Eric Ries','Frederic Laloux'],'Juran nadał jej nazwę od Vilfreda Pareta, który badał podział bogactwa.'],
+['Który przykład pokazuje zasadę Pareto?',['Kilku dużych klientów daje większość przychodów','Każdy klient kupuje co miesiąc za podobną kwotę','Przychody firmy rosną co roku o równe 20%','Co piąty klient rezygnuje z usługi po roku'],'Mała grupa odpowiada za większość wyniku.'],
+['Firma zbadała dane i wyszło, że 25% usterek powoduje 75% kosztów. Czy to przeczy zasadzie Pareto?',['Nie, bo 80/20 to przybliżenie','Tak, bo musi wyjść dokładnie 80/20','Tak, bo zasada nie dotyczy kosztów','Nie, bo suma zawsze musi dać 100'],'Liczy się nierówny rozkład. Liczby dotyczą różnych rzeczy, więc suma 100 jest przypadkiem.']
+]},
+{id:'sixsigma',nr:17,n:'Six Sigma',o:'DPU, DPMO i DMAIC, z obliczeniami',
+z:'Czerska, Szpitter, rozdz. 11; Klincewicz; wzór na DPU z ogólnej wiedzy',
+m:`<p>Six Sigma to metoda poprawy procesów, która opiera się na pomiarach i statystyce. Ma zmniejszyć zmienność procesu i liczbę wad. Poziom 6 sigma oznacza <b>3,4 wady na milion możliwości</b>.</p>
+<h3>Kto</h3><ul><li><b>Motorola</b>, lata 80. XX wieku: pierwsze wdrożenie</li><li><b>Mikel Harry:</b> podręcznik nazywa go twórcą koncepcji. Inne źródła wskazują też Billa Smitha z Motoroli</li><li><b>Jack Welch:</b> rozpowszechnił metodę w General Electric</li></ul>
+<h3>Założenia</h3><ul><li>decyzje na podstawie danych</li><li>zapobieganie wadom w procesie</li><li>CTQ, czyli cecha krytyczna dla jakości, ustalana według potrzeb klienta</li><li>wyższa jakość obniża koszty</li><li>zaangażowanie kierownictwa</li></ul>
+<h3>Wskaźniki</h3><ul><li><b>DPU</b> = wady / jednostki</li><li><b>DPO</b> = wady / (jednostki × możliwości wady w jednostce)</li><li><b>DPMO</b> = DPO × 1 000 000</li></ul>
+<p><b>Przykład.</b> Pizzeria sprawdza 500 zamówień. W każdym może pójść źle 5 rzeczy. Znaleziono 25 wad.<br>DPU = 25 / 500 = 0,05<br>DPO = 25 / (500 × 5) = 0,01<br>DPMO = 0,01 × 1 000 000 = 10 000</p>
+<h3>DMAIC</h3>
+<table><tr><th>Etap</th><th>Co robisz</th></tr><tr><td><b>Define</b> (definiuj)</td><td>określasz problem i CTQ</td></tr><tr><td><b>Measure</b> (mierz)</td><td>mierzysz obecny stan procesu</td></tr><tr><td><b>Analyze</b> (analizuj)</td><td>szukasz przyczyn wad w danych</td></tr><tr><td><b>Improve</b> (usprawnij)</td><td>wdrażasz rozwiązanie</td></tr><tr><td><b>Control</b> (kontroluj)</td><td>pilnujesz, żeby poprawa się utrzymała</td></tr></table>
+<h3>Role</h3><p><b>Champion</b> z kierownictwa wspiera i wybiera projekty. <b>Master black belt</b> uczy. <b>Black belt</b> prowadzi projekty na pełny etat. <b>Green belt</b> pomaga i łączy to ze swoją zwykłą pracą.</p>
+<p class="pul">Pułapka: DPU nie uwzględnia liczby możliwości, DPMO tak. Druga pułapka: DMAIC poprawia istniejący proces, a Improve jest przed Control.</p>`,
+q:[
+['Ile wad na milion możliwości oznacza poziom 6 sigma?',['3,4','6','34','6 000'],'To najważniejsza liczba w tym temacie: 3,4 DPMO.'],
+['Co oznacza skrót DMAIC?',['Definiuj, mierz, analizuj, usprawnij, kontroluj','Decyduj, mierz, akceptuj, inwestuj, kontroluj','Definiuj, motywuj, analizuj, integruj, koordynuj','Deleguj, monitoruj, adaptuj, innowuj, komunikuj'],'Po angielsku: Define, Measure, Analyze, Improve, Control.'],
+['W 200 produktach znaleziono 10 wad. Ile wynosi DPU?',['0,05','0,5','20','50 000'],'DPU = wady / jednostki = 10 / 200 = 0,05.'],
+['Sprawdzono 1000 formularzy. Każdy ma 10 pól, w których może być błąd. Znaleziono 50 błędów. Ile wynosi DPMO?',['5 000','50 000','500','0,05'],'DPO = 50 / (1000 × 10) = 0,005. Razy milion daje 5000. Wynik 50 000 wychodzi, gdy zapomnisz o 10 możliwościach.'],
+['Czym DPMO różni się od DPU?',['Uwzględnia liczbę możliwości powstania wady','Uwzględnia koszt naprawy każdej wady','Dotyczy tylko usług, a DPU produktów','Mierzy zadowolenie klienta z produktu'],'Dzięki temu DPMO pozwala porównać procesy o różnej złożoności.'],
+['Zespół wdrożył poprawkę i teraz stale monitoruje proces, żeby wady nie wróciły. Który to etap DMAIC?',['Control','Improve','Measure','Analyze'],'Utrzymanie efektu to ostatni etap.'],
+['W której firmie wprowadzono Six Sigma w latach 80. XX wieku?',['Motorola','Toyota','Zappos','IBM'],'General Electric rozpowszechnił ją później. Toyota kojarzy się z lean i kaizen.'],
+['Kto w Six Sigma prowadzi projekty na pełny etat?',['Black belt','Green belt','Champion','Członek zespołu'],'Green belt łączy projekty ze zwykłymi obowiązkami, a champion wspiera z poziomu kierownictwa.'],
+['Które zdanie pasuje do Six Sigma?',['Wyższa jakość może obniżać koszty','Wysoka jakość zawsze musi więcej kosztować','Najważniejsza jest kontrola gotowych wyrobów','Decyzje opierają się na intuicji ekspertów'],'Mniej wad oznacza mniej poprawek, odpadów i reklamacji.'],
+['Czym jest CTQ?',['Cechą krytyczną dla jakości','Całkowitym kosztem kontroli','Centrum treningu jakości','Czasem trwania procesu'],'Critical to Quality, czyli cecha, na której klientowi najbardziej zależy.']
+]},
+{id:'turkus',nr:18,n:'Organizacja turkusowa',o:'Kolory Laloux i turkusowy lider',
+z:'ogólna wiedza (książka „Pracować inaczej” F. Laloux). Brak slajdów i opisu w podręcznikach',
+m:`<p>Frederic Laloux opisał w książce „Reinventing Organizations” (2014, po polsku „Pracować inaczej”) rozwój organizacji. Każdy etap ma kolor.</p>
+<table><tr><th>Kolor</th><th>Metafora</th><th>Cechy</th><th>Przykład</th></tr>
+<tr><td><b>Czerwony</b></td><td>wilcze stado</td><td>siła i strach, władza wodza</td><td>mafia, gang</td></tr>
+<tr><td><b>Bursztynowy</b></td><td>armia</td><td>hierarchia, stałe role, procedury</td><td>wojsko, urząd, Kościół</td></tr>
+<tr><td><b>Pomarańczowy</b></td><td>maszyna</td><td>cele, zysk, innowacje, nagradzanie wyników</td><td>korporacja</td></tr>
+<tr><td><b>Zielony</b></td><td>rodzina</td><td>wartości, równość, upoważnianie pracowników</td><td>firma mocno oparta na kulturze</td></tr>
+<tr><td><b>Turkusowy</b></td><td>żywy organizm</td><td>samozarządzanie, pełnia, cel ewolucyjny</td><td>Buurtzorg</td></tr></table>
+<h3>Trzy cechy turkusu</h3><ul><li><b>Samozarządzanie:</b> zespoły decydują bez szefów. Przed decyzją pytasz o radę ekspertów i osoby, których ona dotyczy (proces doradczy).</li><li><b>Pełnia:</b> człowiek może być w pracy sobą, bez zawodowej maski.</li><li><b>Cel ewolucyjny:</b> firma słucha, w którą stronę się rozwija. Zysk jest skutkiem ubocznym.</li></ul>
+<h3>Turkusowy lider</h3><p>Ufa ludziom, tworzy im warunki, słucha i jest wzorem. Nie wydaje poleceń i nie kontroluje. Broni zasad samozarządzania.</p>
+<h3>Przykłady</h3><p>Buurtzorg (holenderska opieka pielęgniarska, małe samodzielne zespoły), Morning Star (przetwórstwo pomidorów), FAVI (francuska odlewnia).</p>
+<h3>Zalety i wady</h3><p>Zaangażowanie, szybkie decyzje blisko klienta. Trudne we wdrożeniu, wymaga dojrzałości i zgody właścicieli.</p>
+<p class="pul">Pułapka: zielona firma nadal ma hierarchię, tylko oddaje część decyzji w dół. Turkusowa działa bez stałej hierarchii szefów. Metafora rodziny to zielony, żywy organizm to turkus.</p>`,
+q:[
+['Która kolejność etapów według Laloux jest poprawna?',['Czerwony, bursztynowy, pomarańczowy, zielony, turkusowy','Bursztynowy, czerwony, zielony, pomarańczowy, turkusowy','Czerwony, pomarańczowy, bursztynowy, turkusowy, zielony','Zielony, czerwony, bursztynowy, pomarańczowy, turkusowy'],'Od siły wodza, przez hierarchię i zysk, do wartości i samozarządzania.'],
+['Jakie są trzy cechy organizacji turkusowej?',['Samozarządzanie, pełnia, cel ewolucyjny','Hierarchia, procedury, kontrola wyników','Zysk, konkurencja, nagradzanie wyników','Równość, konsensus, silny lider u góry'],'Laloux nazywa je przełomami turkusu.'],
+['Firma działa jak maszyna: stawia cele, mierzy wyniki, płaci premie i walczy o zysk. Jaki to kolor?',['Pomarańczowy','Bursztynowy','Zielony','Czerwony'],'Bursztynowy to stałe role i procedury, bez takiego nacisku na wyniki i innowacje.'],
+['Jaka metafora opisuje organizację zieloną?',['Rodzina','Żywy organizm','Maszyna','Armia'],'Żywy organizm to turkus, maszyna to pomarańcz, armia to bursztyn.'],
+['Pracownik turkusowej firmy chce kupić drogi sprzęt. Co robi?',['Pyta o radę ekspertów i zainteresowanych, potem decyduje','Składa wniosek i czeka, aż dyrektor podpisze zgodę','Zwołuje głosowanie wszystkich pracowników całej firmy','Kupuje sprzęt od razu i nikogo o tym nie informuje'],'To proces doradczy. Rady trzeba wysłuchać, ale decyzja należy do pracownika.'],
+['Jak zachowuje się turkusowy lider?',['Tworzy warunki i ufa zespołom','Rozdziela zadania i sprawdza ich wykonanie','Podejmuje wszystkie ważne decyzje','Motywuje głównie premiami i karami'],'Lider wspiera samozarządzanie i jest wzorem dla innych.'],
+['Która organizacja jest częstym przykładem turkusu?',['Buurtzorg','Ford z początku XX wieku','Armia','Urząd skarbowy'],'Buurtzorg to holenderska opieka pielęgniarska oparta na małych samodzielnych zespołach.'],
+['Czym jest zysk w organizacji turkusowej?',['Skutkiem dobrego realizowania celu','Najważniejszym celem działania firmy','Czymś, czego firma stara się unikać','Jedyną miarą pracy zespołów'],'Zysk jest potrzebny, ale firma istnieje dla swojego celu.'],
+['Czym turkus różni się od zieleni?',['Rezygnuje ze stałej hierarchii szefów','Wprowadza ścisłe procedury pracy','Skupia się bardziej na zysku firmy','Oddaje całą władzę założycielowi'],'Zielone firmy upoważniają pracowników, ale piramida stanowisk zostaje.']
+]},
+{id:'talenty',nr:19,n:'Zarządzanie talentami',o:'Koncepcje i macierz 9-box',
+z:'ogólna wiedza. Brak slajdów, podręczniki tylko wspominają temat',
+m:`<p>Zarządzanie talentami to przyciąganie, rozwijanie i zatrzymywanie osób, które są szczególnie ważne dla wyników firmy. Temat stał się głośny po raporcie McKinsey o „wojnie o talenty” (1997).</p>
+<h3>Dwie główne koncepcje</h3>
+<table><tr><th></th><th>Ekskluzywna</th><th>Inkluzywna</th></tr><tr><td><b>Kto jest talentem</b></td><td>wybrana, mała grupa</td><td>każdy pracownik</td></tr><tr><td><b>Działania</b></td><td>osobne programy dla najlepszych</td><td>rozwój mocnych stron wszystkich</td></tr><tr><td><b>Zaleta</b></td><td>pieniądze idą tam, gdzie efekt jest największy</td><td>większe zaangażowanie i poczucie sprawiedliwości</td></tr><tr><td><b>Ryzyko</b></td><td>zniechęcenie pominiętych</td><td>wysoki koszt, brak priorytetów</td></tr></table>
+<p>Trzecie podejście zaczyna od <b>kluczowych stanowisk</b>. Firma najpierw ustala, które stanowiska najmocniej wpływają na strategię, a potem szuka na nie najlepszych osób.</p>
+<h3>Etapy</h3><p>Pozyskanie, rozpoznanie talentów, rozwój (mentoring, trudne projekty), zatrzymanie, plan sukcesji.</p>
+<h3>Macierz 9-box</h3><p>Siatka 3 × 3. Jedna oś to <b>wyniki</b> (co pracownik osiąga dziś), druga to <b>potencjał</b> (co może osiągnąć w przyszłości). Każda oś ma poziom niski, średni i wysoki.</p>
+<table><tr><th>Potencjał</th><th>Niskie wyniki</th><th>Średnie wyniki</th><th>Wysokie wyniki</th></tr>
+<tr><td><b>Wysoki</b></td><td>zagadka: sprawdź przyczynę, zmień rolę</td><td>przyszły lider: rozwijaj</td><td>gwiazda: awans, sukcesja</td></tr>
+<tr><td><b>Średni</b></td><td>wspieraj i obserwuj</td><td>solidny pracownik</td><td>mocny pracownik: nowe wyzwania</td></tr>
+<tr><td><b>Niski</b></td><td>plan naprawczy albo rozstanie</td><td>stabilny wykonawca</td><td>ekspert: doceniaj, zatrzymaj</td></tr></table>
+<p>Nazwy pól różnią się w zależności od firmy. Macierz służy do planowania sukcesji, rozwoju i rozmów kadrowych.</p>
+<h3>Wady 9-box</h3><p>Potencjał trudno zmierzyć, oceny bywają subiektywne, a etykieta może przylgnąć do pracownika.</p>
+<p class="pul">Pułapka: wysokie wyniki nie oznaczają wysokiego potencjału. Najlepszy sprzedawca może nie nadawać się na szefa sprzedaży.</p>`,
+q:[
+['Jakie dwa wymiary ma macierz 9-box?',['Wyniki i potencjał','Staż i wynagrodzenie','Wiedza i lojalność','Produkty i rynki'],'Produkty i rynki to osie macierzy Ansoffa.'],
+['Do czego firma używa macierzy 9-box?',['Do planowania rozwoju i sukcesji pracowników','Do wyboru rynków, na które chce wejść','Do znalezienia przyczyn wad produktu','Do rozpisania zadań w harmonogramie'],'Macierz porządkuje pracowników i podpowiada, w kogo i jak inwestować.'],
+['Pracownica osiąga świetne wyniki i ma wysoki potencjał. Co powinna zrobić firma?',['Przygotować ją do awansu i większej roli','Zostawić ją bez zmian, bo radzi sobie sama','Objąć ją planem naprawczym','Przenieść ją do łatwiejszych zadań'],'To gwiazda, czyli kandydatka do sukcesji. Bez wyzwań może odejść.'],
+['Nowy pracownik ma wysoki potencjał, ale niskie wyniki. Jaka reakcja jest najlepsza?',['Znaleźć przyczynę i dać wsparcie','Od razu zakończyć współpracę','Awansować go na kierownika','Uznać go za eksperta w dziedzinie'],'Powodem może być źle dobrana rola, krótki staż albo słabe wdrożenie.'],
+['Firma uznaje, że każdy pracownik ma talent, i rozwija wszystkich. Jaka to koncepcja?',['Inkluzywna','Ekskluzywna','Kluczowych stanowisk','Naukowego zarządzania'],'Podejście ekskluzywne wybiera małą grupę najlepszych.'],
+['Jakie jest ryzyko podejścia ekskluzywnego?',['Zniechęcenie osób spoza wybranej grupy','Brak pieniędzy dla najlepszych osób','Zbyt równe traktowanie pracowników','Brak możliwości wskazania talentów'],'Pominięci mogą czuć się gorsi i mniej się starać.'],
+['Świetny programista nie chce kierować ludźmi i nie ma do tego predyspozycji. Wyniki ma wysokie, potencjał kierowniczy niski. Co zrobić?',['Docenić go i rozwijać jako eksperta','Awansować go na szefa działu','Obniżyć ocenę jego wyników','Skierować go na plan naprawczy'],'Awans na szefa byłby błędem. Firma powinna zadbać, żeby ekspert został.'],
+['Od czego zaczyna podejście oparte na kluczowych stanowiskach?',['Od ustalenia, które role najmocniej wpływają na strategię','Od wyrównania wynagrodzeń wszystkich pracowników','Od zwolnienia osób z najniższymi wynikami w firmie','Od szkolenia wszystkich pracowników w tym samym zakresie'],'Dopiero potem firma szuka osób, które najlepiej obsadzą te stanowiska.'],
+['Co jest słabością macierzy 9-box?',['Subiektywna ocena potencjału','Brak miejsca na wyniki pracy','Zbyt duża liczba osi','Pomijanie najlepszych osób'],'Wyniki da się zmierzyć, a potencjał jest prognozą oceniającego.']
+]},
+{id:'holakracja',nr:20,n:'Holakracja',o:'Role, kręgi i władza zapisana w zasadach',
+z:'ogólna wiedza (Brian Robertson, „Holacracy”). Brak slajdów i opisu w podręcznikach',
+m:`<p>Holakracja (holokracja) to system zarządzania, w którym władza należy do ról i kręgów, a nie do szefów. Zasady spisuje konstytucja holakracji. Stworzył ją Brian Robertson w firmie Ternary Software. Nazwę ogłoszono w 2007 roku.</p>
+<p>Nazwa pochodzi od słowa <b>holon</b> (Arthur Koestler): całość, która jest zarazem częścią większej całości.</p>
+<h3>Struktura</h3><ul><li><b>Rola:</b> ma cel, obszar decyzji i zakres odpowiedzialności. Jedna osoba może mieć kilka ról.</li><li><b>Krąg:</b> grupa ról ze wspólnym celem. Sam decyduje, jak pracuje. Mniejsze kręgi leżą w większych.</li><li><b>Łącznicy:</b> łącznik wiodący (lead link) wnosi do kręgu cele z szerszego kręgu. Łącznik reprezentujący (rep link) niesie sprawy kręgu wyżej.</li></ul>
+<h3>Jak działa</h3><ul><li><b>Napięcie:</b> różnica między tym, co jest, a tym, co mogłoby być. Każdy może je zgłosić.</li><li><b>Spotkanie zarządcze</b> (governance): zmienia role i zasady.</li><li><b>Spotkanie taktyczne:</b> bieżąca praca i przeszkody.</li><li>Propozycja przechodzi, gdy nikt nie zgłosi uzasadnionego sprzeciwu, że zaszkodzi. Pełna zgoda wszystkich nie jest potrzebna.</li></ul>
+<h3>Zalety i wady</h3><table><tr><th>Zalety</th><th>Wady</th></tr><tr><td>szybkie decyzje blisko problemu</td><td>dużo reguł do nauczenia</td></tr><tr><td>jasne role i odpowiedzialność</td><td>dużo spotkań na początku</td></tr><tr><td>łatwa zmiana struktury</td><td>niejasne awanse i płace</td></tr><tr><td>samodzielność pracowników</td><td>opór menedżerów, odejścia</td></tr></table>
+<h3>Przykłady</h3><p>Zappos (sklep z butami, wdrożenie od 2013 roku, część pracowników odeszła). Medium zrezygnowało z holakracji w 2016 roku.</p>
+<p class="pul">Pułapka: holakracja ma strukturę i dużo reguł. Znikają szefowie, zasady zostają. Turkus to szersza filozofia organizacji, a holakracja to jeden konkretny system samozarządzania.</p>`,
+q:[
+['Do kogo należy władza w holakracji?',['Do ról i kręgów opisanych w zasadach','Do dyrektora generalnego i zarządu','Do pracowników z najdłuższym stażem','Do wszystkich, przez ciągłe głosowanie'],'Uprawnienia wynikają z konstytucji i opisu roli.'],
+['Kto stworzył holakrację?',['Brian Robertson','Frederic Laloux','Peter Senge','Tony Hsieh'],'Laloux opisał turkus, Senge organizację uczącą się, a Tony Hsieh wdrożył holakrację w Zappos.'],
+['Czym jest krąg?',['Samodzielną grupą ról ze wspólnym celem','Spotkaniem całej firmy raz w roku','Grupą menedżerów najwyższego szczebla','Zespołem do kontroli jakości produktów'],'Kręgi mogą zawierać mniejsze kręgi, tak jak holony.'],
+['Pracownica prowadzi media społecznościowe i jednocześnie organizuje szkolenia. Jak opisze to holakracja?',['Jedna osoba pełni dwie role','Jedna osoba zajmuje dwa etaty','Pracownica jest szefową dwóch działów','Pracownica łamie zasadę jednej roli'],'Holakracja oddziela osobę od roli. Jedna osoba może mieć ich kilka.'],
+['Co w holakracji oznacza „napięcie”?',['Różnicę między stanem obecnym a możliwym','Osobisty konflikt między pracownikami','Stres wywołany zbyt krótkim terminem','Spór właścicieli o podział zysku'],'Zgłoszone napięcie uruchamia zmianę roli lub zasad.'],
+['Gdzie zmienia się role i zasady kręgu?',['Na spotkaniu zarządczym','Na spotkaniu taktycznym','Na rozmowie z prezesem','Na walnym zgromadzeniu'],'Spotkania taktyczne dotyczą bieżącej pracy.'],
+['Która firma jest znana z wdrożenia holakracji?',['Zappos','Motorola','Toyota','McDonald’s'],'Motorola kojarzy się z Six Sigma, a Toyota z lean.'],
+['Co jest wadą holakracji?',['Dużo reguł i trudne wdrożenie','Brak opisu ról i odpowiedzialności','Zbyt duża władza kierowników','Niemożność zmiany struktury'],'Role są opisane dokładnie, a strukturę zmienia się często. Kłopotem jest nauka systemu.'],
+['Które zdanie o holakracji jest prawdziwe?',['Ma jasną strukturę, ale nie ma tradycyjnych szefów','Nie ma w niej żadnych zasad ani podziału obowiązków','Każda decyzja wymaga zgody wszystkich pracowników','Pracownik może mieć tylko jedno stałe stanowisko'],'Propozycję zatrzymuje dopiero uzasadniony sprzeciw. Role są jasno opisane.']
+]},
+{id:'design',nr:21,n:'Design thinking',o:'Pięć etapów, od empatii do testów',
+z:'zakres tematyczny z zajęć i ogólna wiedza. Brak slajdów',
+m:`<p>Design thinking to metoda tworzenia rozwiązań, która zaczyna od potrzeb człowieka. Rozwinęły ją firma IDEO (David Kelley, Tim Brown) i Uniwersytet Stanforda (d.school).</p>
+<h3>Założenia</h3><ul><li>w centrum jest użytkownik</li><li>zespół łączy różne specjalizacje</li><li>najpierw rozumiesz problem, potem szukasz rozwiązań</li><li>szybko budujesz tanie prototypy i uczysz się na błędach</li><li>proces jest iteracyjny, można wracać do wcześniejszych etapów</li></ul>
+<h3>Etapy</h3>
+<table><tr><th>Etap</th><th>Co robisz</th><th>Narzędzia</th></tr>
+<tr><td><b>1. Empatyzacja</b></td><td>poznajesz użytkownika</td><td>wywiad, obserwacja, mapa empatii</td></tr>
+<tr><td><b>2. Definiowanie problemu</b></td><td>nazywasz właściwy problem</td><td>persona, pytanie „Jak moglibyśmy…?”</td></tr>
+<tr><td><b>3. Generowanie pomysłów</b></td><td>tworzysz dużo pomysłów bez oceniania</td><td>burza mózgów, mapa myśli</td></tr>
+<tr><td><b>4. Prototypowanie</b></td><td>budujesz prosty model</td><td>makieta z papieru, szkic ekranu, storyboard</td></tr>
+<tr><td><b>5. Testowanie</b></td><td>sprawdzasz z użytkownikami</td><td>testy użyteczności, rozmowa</td></tr></table>
+<h3>Dobre rozwiązanie</h3><p>Spełnia trzy warunki: ludzie go chcą (desirability), da się je zrobić (feasibility), opłaca się (viability).</p>
+<h3>Przykład</h3><p>Szpital chce skrócić kolejki. Zespół rozmawia z pacjentami i odkrywa, że najbardziej męczy ich brak informacji. Powstaje prosty ekran z kolejnością, najpierw jako papierowa makieta.</p>
+<h3>Zalety i wady</h3><p>Trafia w prawdziwe potrzeby i zmniejsza ryzyko drogiej pomyłki. Zajmuje czas, a przy prostych, znanych problemach jest zbędny.</p>
+<p class="pul">Pułapka: definiowanie problemu jest po empatyzacji, a przed pomysłami. Design thinking szuka rozwiązania dla potrzeby, Lean Startup sprawdza, czy pomysł na biznes działa.</p>`,
+q:[
+['Jaka jest kolejność etapów Design thinking?',['Empatyzacja, definiowanie, pomysły, prototyp, testy','Definiowanie, empatyzacja, prototyp, pomysły, testy','Pomysły, prototyp, testy, empatyzacja, definiowanie','Empatyzacja, pomysły, definiowanie, testy, prototyp'],'Najpierw poznajesz człowieka, potem nazywasz problem i dopiero szukasz rozwiązań.'],
+['Co jest w centrum Design thinking?',['Potrzeby użytkownika','Koszty produkcji','Działania konkurencji','Hierarchia w firmie'],'Koszty i technologia też się liczą, ale punktem wyjścia jest człowiek.'],
+['Zespół spędza dzień w przychodni, obserwuje pacjentów i z nimi rozmawia. Który to etap?',['Empatyzacja','Testowanie','Prototypowanie','Generowanie pomysłów'],'Obserwacja i wywiady służą poznaniu użytkownika.'],
+['Zespół buduje aplikację z kartek papieru, żeby pokazać ją użytkownikom. Który to etap?',['Prototypowanie','Definiowanie problemu','Empatyzacja','Wdrożenie'],'Prototyp ma być tani i szybki, żeby łatwo go zmienić.'],
+['Jaka zasada obowiązuje podczas generowania pomysłów?',['Najpierw dużo pomysłów, ocena później','Każdy pomysł od razu ocenia kierownik','Zgłasza się tylko pomysły tanie i pewne','Pomysły zgłaszają tylko projektanci'],'Krytyka na starcie blokuje nietypowe pomysły.'],
+['Test pokazał, że zespół źle zrozumiał problem użytkowników. Co dalej?',['Wrócić do wcześniejszego etapu','Zakończyć projekt jako porażkę','Wdrożyć produkt mimo wyników','Zmienić grupę testową na przychylną'],'Proces jest iteracyjny, więc powroty są normalne.'],
+['Jakie trzy warunki spełnia dobre rozwiązanie?',['Jest pożądane, wykonalne i opłacalne','Jest tanie, szybkie i powtarzalne','Jest rzadkie, cenne i trudne do kopiowania','Jest mierzalne, realne i określone w czasie'],'Trzecia odpowiedź przypomina zasoby VRIN, a czwarta cele SMART.'],
+['Które pytanie pasuje do etapu definiowania problemu?',['Jak moglibyśmy ułatwić seniorom zakupy online?','Ile kosztuje serwer dla naszej aplikacji?','Kto w zespole przygotuje prototyp do piątku?','Czy użytkownik znalazł przycisk płatności?'],'Pytanie „Jak moglibyśmy…?” nazywa potrzebę i zostawia miejsce na różne pomysły.'],
+['Dlaczego zespół Design thinking łączy różne specjalizacje?',['Daje to więcej spojrzeń na ten sam problem','Zmniejsza to potrzebę rozmów z użytkownikami','Pozwala to pominąć etap testowania','Ułatwia to utrzymanie hierarchii'],'Inżynier, sprzedawca i psycholog zauważą co innego.']
+]},
+{id:'gamifikacja',nr:22,n:'Gamifikacja',o:'Mechanizmy z gier a motywacja',
+z:'Latusek, rozdział o grach w organizacji (krótki opis); reszta z ogólnej wiedzy',
+m:`<p>Gamifikacja (grywalizacja) to użycie elementów z gier w sytuacjach, które grami nie są: w pracy, nauce, sprzedaży. Ma zwiększyć zaangażowanie i motywację.</p>
+<h3>Mechanizmy i ich działanie</h3>
+<table><tr><th>Mechanizm</th><th>Jak wpływa na ludzi</th></tr>
+<tr><td><b>Punkty</b></td><td>dają natychmiastową informację zwrotną</td></tr>
+<tr><td><b>Odznaki</b></td><td>pokazują osiągnięcia, dają uznanie</td></tr>
+<tr><td><b>Rankingi</b></td><td>budzą rywalizację</td></tr>
+<tr><td><b>Poziomy, pasek postępu</b></td><td>pokazują rozwój i bliskość celu</td></tr>
+<tr><td><b>Wyzwania, misje</b></td><td>dają jasny cel</td></tr>
+<tr><td><b>Zadania zespołowe</b></td><td>budują więzi i współpracę</td></tr>
+<tr><td><b>Serie (streak)</b></td><td>utrwalają nawyk</td></tr></table>
+<h3>Dlaczego działa</h3><p>Teoria autodeterminacji (Deci i Ryan) wskazuje trzy potrzeby: <b>autonomię</b> (mam wybór), <b>kompetencję</b> (widzę postęp) i <b>więzi</b> (robię to z innymi). Dobra gamifikacja wspiera wszystkie trzy.</p>
+<ul><li><b>Motywacja zewnętrzna:</b> nagroda, punkty, premia</li><li><b>Motywacja wewnętrzna:</b> ciekawość, satysfakcja, sens</li></ul>
+<h3>Przykłady</h3><p>Duolingo (serie i ligi), programy lojalnościowe z poziomami, szkolenie BHP z misjami, ranking działu sprzedaży.</p>
+<h3>Ryzyka</h3><ul><li>po odebraniu nagród motywacja spada</li><li>ranking zniechęca osoby z dołu listy</li><li>ludzie grają pod punkty, a gubią cel</li><li>poczucie kontroli i manipulacji</li></ul>
+<p class="pul">Pułapka: gra szkoleniowa to pełna gra. Gamifikacja dodaje tylko wybrane elementy gry do zwykłej czynności. Same punkty działają głównie na motywację zewnętrzną.</p>`,
+q:[
+['Czym jest gamifikacja?',['Użyciem elementów gier poza grami','Tworzeniem gier komputerowych na sprzedaż','Organizowaniem turniejów po godzinach pracy','Badaniem uzależnienia pracowników od gier'],'Elementy takie jak punkty czy poziomy trafiają do zwykłej pracy, nauki lub zakupów.'],
+['Aplikacja do nauki języka pokazuje, że uczysz się 30 dni z rzędu. Jak to wpływa na użytkownika?',['Utrwala nawyk codziennej nauki','Zmniejsza jego poczucie postępu','Zastępuje mu informację zwrotną','Ogranicza mu dostęp do lekcji'],'Seria zachęca do powrotu, bo szkoda ją przerwać.'],
+['Które potrzeby wskazuje teoria autodeterminacji?',['Autonomia, kompetencja, więzi','Pieniądze, władza, prestiż','Bezpieczeństwo, sen, jedzenie','Rywalizacja, wygrana, nagroda'],'Autorami teorii są Deci i Ryan.'],
+['Firma wprowadziła ranking sprzedawców. Najlepsi pracują więcej, a osoby z końca listy przestały się starać. Co to pokazuje?',['Ranking może zniechęcać słabszych','Ranking zawsze motywuje wszystkich','Gamifikacja działa tylko na klientów','Pracownicy nie rozumieją punktów'],'Można dodać cele zespołowe albo porównywać pracownika z jego własnym wynikiem.'],
+['Pasek postępu przy uzupełnianiu profilu działa głównie na:',['poczucie kompetencji i bliskości celu','potrzebę rywalizacji z innymi osobami','potrzebę bezpieczeństwa finansowego','lęk przed utratą stanowiska w firmie'],'Widoczny postęp zachęca do dokończenia zadania.'],
+['Co może się stać, gdy firma opiera motywację tylko na punktach i nagrodach?',['Zaangażowanie spadnie po ich odebraniu','Wzrośnie trwała ciekawość pracą','Pracownicy przestaną widzieć swoje wyniki','Zniknie potrzeba jasnych celów'],'Motywacja zewnętrzna znika razem z nagrodą i może osłabić wewnętrzną.'],
+['Który przykład jest gamifikacją?',['Odznaki za ukończone moduły szkolenia','Konsola do gier w pokoju socjalnym','Premia wypłacana raz w roku','Studio, które produkuje gry mobilne'],'Element gry został dodany do zwykłej czynności, czyli szkolenia.'],
+['Jak najlepiej wzmocnić potrzebę więzi?',['Dać zespołowi wspólne wyzwanie','Dać każdemu wybór koloru awatara','Pokazać ranking indywidualny','Skrócić czas na wykonanie zadania'],'Wspólny cel buduje współpracę. Wybór wspiera autonomię.']
+]},
+{id:'canvas',nr:23,n:'Business Model Canvas',o:'Dziewięć pól, które opisują firmę',
+z:'Klincewicz, rozdz. 20 (tabela elementów modelu biznesu); przykład własny',
+m:`<p>Business Model Canvas to szablon, który na jednej stronie pokazuje, jak firma tworzy wartość, dostarcza ją i na niej zarabia. Autorzy: Alexander Osterwalder i Yves Pigneur. Ma dziewięć pól w czterech obszarach.</p>
+<table><tr><th>Pole</th><th>Czego się dowiadujesz</th><th>Przykład: Netflix</th></tr>
+<tr><td colspan="2"><b>Oferta</b></td><td></td></tr>
+<tr><td>Propozycja wartości</td><td>jaki problem firma rozwiązuje</td><td>filmy i seriale na żądanie</td></tr>
+<tr><td colspan="2"><b>Klienci</b></td><td></td></tr>
+<tr><td>Segmenty klientów</td><td>dla kogo działa</td><td>domownicy z internetem</td></tr>
+<tr><td>Kanały</td><td>jak dociera do klienta</td><td>aplikacja, strona</td></tr>
+<tr><td>Relacje z klientami</td><td>jak pozyskuje i utrzymuje klienta</td><td>samoobsługa, rekomendacje</td></tr>
+<tr><td colspan="2"><b>Infrastruktura</b></td><td></td></tr>
+<tr><td>Kluczowe zasoby</td><td>co musi mieć</td><td>treści, algorytm, marka</td></tr>
+<tr><td>Kluczowe działania</td><td>co musi robić</td><td>produkcja i zakup treści</td></tr>
+<tr><td>Kluczowi partnerzy</td><td>kto jej pomaga</td><td>studia filmowe</td></tr>
+<tr><td colspan="2"><b>Finanse</b></td><td></td></tr>
+<tr><td>Strumienie przychodów</td><td>za co płacą klienci</td><td>abonament</td></tr>
+<tr><td>Struktura kosztów</td><td>na co idą pieniądze</td><td>treści, technologia</td></tr></table>
+<h3>Układ</h3><p>Prawa strona dotyczy klientów i przychodów. Lewa dotyczy zaplecza i kosztów. W środku stoi propozycja wartości.</p>
+<h3>Po co</h3><p>Do opisania nowej firmy, porównania z konkurencją i sprawdzenia, czy pola do siebie pasują.</p>
+<h3>Zalety i wady</h3><p>Jest krótki i czytelny. Pomija konkurencję i otoczenie, a wpisy bywają tylko założeniami.</p>
+<p class="pul">Pułapka: kanały mówią, jak firma dociera do klienta. Relacje mówią, jak go traktuje i utrzymuje. Zasób to coś, co firma ma. Działanie to coś, co robi.</p>`,
+q:[
+['Ile pól ma Business Model Canvas?',['Dziewięć','Cztery','Pięć','Dwanaście'],'Dziewięć pól tworzy cztery obszary: ofertę, klientów, infrastrukturę i finanse.'],
+['Co opisuje propozycja wartości?',['Jaki problem klienta rozwiązuje firma','Ile firma jest warta na giełdzie','Jakie wartości etyczne ma zarząd','Ile klient płaci za abonament'],'To zestaw produktów i usług, które dają wartość wybranemu segmentowi.'],
+['Kto stworzył Business Model Canvas?',['Osterwalder i Pigneur','Kaplan i Norton','Burrell i Morgan','Deci i Ryan'],'Kaplan i Norton to BSC, Burrell i Morgan paradygmaty, Deci i Ryan teoria autodeterminacji.'],
+['Piekarnia sprzedaje przez własny sklep i aplikację z dostawą. Które pole to opisuje?',['Kanały','Kluczowe zasoby','Relacje z klientami','Segmenty klientów'],'Kanały pokazują, jak oferta dociera do klienta.'],
+['Firma ma opatentowaną technologię. Do którego pola ją wpiszesz?',['Kluczowe zasoby','Kluczowe działania','Kluczowi partnerzy','Strumienie przychodów'],'Patent firma posiada, więc jest zasobem. Działaniem byłyby na przykład badania.'],
+['Z którego pola dowiesz się, za co klienci płacą firmie?',['Strumienie przychodów','Struktura kosztów','Kluczowe działania','Relacje z klientami'],'Na przykład abonament, prowizja, opłata za sztukę.'],
+['Program lojalnościowy i osobisty opiekun klienta należą do pola:',['relacje z klientami','kluczowi partnerzy','segmenty klientów','kluczowe zasoby'],'To pole opisuje, jak firma pozyskuje i utrzymuje klientów.'],
+['Czego Business Model Canvas nie pokazuje wprost?',['Działań konkurencji','Grup klientów','Najważniejszych partnerów','Głównych kosztów'],'Konkurencję i otoczenie trzeba zbadać osobno, na przykład modelem pięciu sił Portera.'],
+['Restauracja wpisała drogie dania premium, a jako segment studentów z małym budżetem. Co pokazuje analiza?',['Oferta nie pasuje do segmentu','Kanały są źle dobrane','Brakuje kluczowych partnerów','Koszty są wyższe od przychodów'],'Szablon pomaga zauważyć, że pola do siebie nie pasują.']
+]},
+{id:'leanstartup',nr:24,n:'Lean Startup',o:'Buduj, mierz, ucz się. MVP i pivot',
+z:'zakres tematyczny z zajęć i ogólna wiedza (Eric Ries). Brak slajdów',
+m:`<p>Lean Startup to metoda rozwijania nowych produktów przy dużej niepewności. Opisał ją Eric Ries (2011). Zamiast długo budować gotowy produkt, firma szybko sprawdza swoje założenia na prawdziwych klientach. Nazwa nawiązuje do lean, czyli usuwania marnotrawstwa.</p>
+<h3>Pętla</h3>
+<table><tr><th>Krok</th><th>Co robisz</th><th>Przykład: catering dla studentów</th></tr>
+<tr><td><b>Buduj</b></td><td>zamieniasz pomysł w MVP</td><td>prosty formularz zamówień</td></tr>
+<tr><td><b>Mierz</b></td><td>zbierasz dane o zachowaniu klientów</td><td>ile osób zamówiło i wróciło</td></tr>
+<tr><td><b>Ucz się</b></td><td>sprawdzasz hipotezę i decydujesz</td><td>wracają tylko po śniadania</td></tr></table>
+<p>Potem zaczynasz kolejną pętlę. Liczy się jej szybkość.</p>
+<h3>Pojęcia</h3><ul><li><b>MVP</b> (Minimum Viable Product): najprostsza wersja produktu, która pozwala sprawdzić założenie</li><li><b>Pivot:</b> zmiana kierunku na podstawie danych, na przykład inny segment lub inna funkcja</li><li><b>Wytrwanie</b> (persevere): kontynuacja, gdy dane potwierdzają założenie</li><li><b>Potwierdzone uczenie się</b> (validated learning): wiedza oparta na danych od klientów</li><li><b>Metryki próżności:</b> ładne liczby, które nie pomagają w decyzji, na przykład liczba odsłon</li></ul>
+<h3>Jak wspiera innowacje</h3><ul><li>zmniejsza ryzyko, bo błąd wychodzi wcześnie i tanio</li><li>oszczędza czas i pieniądze</li><li>opiera decyzje na faktach</li><li>dopasowuje produkt do potrzeb rynku</li></ul>
+<h3>Przykład</h3><p>Dropbox pokazał krótki film o działaniu usługi, zanim produkt był gotowy. Lista chętnych szybko urosła, więc założenie się potwierdziło.</p>
+<h3>Ograniczenia</h3><p>Trudno stosować ją tam, gdzie niegotowy produkt jest niebezpieczny, na przykład przy lekach. Zbyt słabe MVP może zniechęcić klientów.</p>
+<p class="pul">Pułapka: MVP musi działać na tyle, żeby coś sprawdzić. Prototyp w Design thinking bada rozwiązanie, MVP bada, czy klienci naprawdę tego chcą. PDCA poprawia istniejący proces, a pętla Lean Startup testuje nowy pomysł.</p>`,
+q:[
+['Jaka jest kolejność w pętli Lean Startup?',['Buduj, mierz, ucz się','Mierz, buduj, sprzedawaj','Planuj, wykonaj, sprawdź','Ucz się, sprzedawaj, buduj'],'Build, Measure, Learn. Planuj, wykonaj, sprawdź to początek PDCA.'],
+['Czym jest MVP?',['Najprostszą wersją do sprawdzenia założenia','Najlepszą wersją produktu w ofercie firmy','Planem marketingowym na pierwszy rok','Nagrodą dla najlepszego pracownika'],'Minimum Viable Product ma dać jak najwięcej wiedzy przy małym koszcie.'],
+['Aplikacja dla biegaczy ma mało użytkowników, ale dane pokazują, że chętnie używają jej osoby na rehabilitacji. Firma zmienia grupę docelową. Co to jest?',['Pivot','MVP','Pełzanie zakresu','Benchmarking'],'Zmiana kierunku oparta na danych od klientów to pivot.'],
+['Kto opisał metodę Lean Startup?',['Eric Ries','Tim Brown','Mikel Harry','Dave Gray'],'Brown kojarzy się z Design thinking, Harry z Six Sigma, Gray z mapą empatii.'],
+['Startup chwali się liczbą odsłon strony, choć nikt nic nie kupuje. Czym jest ta liczba?',['Metryką próżności','Potwierdzonym uczeniem się','Kluczowym zasobem','Kamieniem milowym'],'Ładna liczba nie mówi, czy klienci chcą płacić.'],
+['Jak pętla Lean Startup zmniejsza ryzyko innowacji?',['Pozwala wcześnie i tanio wykryć błędne założenia','Gwarantuje sukces każdego nowego produktu','Usuwa potrzebę kontaktu z klientami','Wymaga pełnego planu na kilka lat naprzód'],'Firma dowiaduje się o pomyłce, zanim wyda większość pieniędzy.'],
+['Założyciele chcą sprawdzić, czy ludzie zamówią zdrowe lunche do biura. Co jest najlepszym MVP?',['Prosta strona z zamówieniami w jednym biurowcu','Własna kuchnia i flota aut w całym kraju','Ankieta wśród rodziny i znajomych','Biznesplan z prognozą na pięć lat'],'Prawdziwe zamówienia pokazują zachowanie klientów. Ankieta wśród znajomych zbiera uprzejme opinie.'],
+['Dane potwierdziły założenie startupu. Co powinien zrobić?',['Kontynuować i zacząć kolejną pętlę','Wykonać pivot do innej branży','Zakończyć zbieranie danych','Wrócić do pierwszej wersji pomysłu'],'To wytrwanie (persevere). Kolejna pętla sprawdza następne założenie.'],
+['Gdzie Lean Startup sprawdzi się najlepiej?',['Przy nowym produkcie i niepewnym popycie','Przy powtarzalnej produkcji znanego wyrobu','Przy budowie mostu według gotowego projektu','Przy rocznym rozliczeniu podatkowym'],'Metoda służy do uczenia się w warunkach dużej niepewności.']
 ]},
 {id:'klasyka',nr:0,n:'Klasyka i ludzie',o:'Taylor, Mayo, McGregor, Maslow. Dodatek z wykładu 1',
 m:`<p>Tego tematu nie ma na głównej liście 25 zagadnień. Pierwszy wykład wymienia jednak jako zagadnienia do egzaminu teorię McGregora, chronometraż i piramidę Maslowa.</p>
 <h3>Trzy okresy</h3><table><tr><th></th><th>Człowiek</th><th>Otoczenie</th></tr><tr><td><b>Klasyczne</b> (1900–1930)</td><td>homo economicus, motywują go pieniądze</td><td>system zamknięty</td></tr><tr><td><b>Neoklasyczne</b> (1930–1950)</td><td>istota społeczna, liczą się relacje</td><td>zamknięty lub częściowo otwarty</td></tr><tr><td><b>Współczesne</b> (od lat 50.)</td><td>najważniejszy, autonomiczny zasób</td><td>system otwarty</td></tr></table>
-<h3>Nazwiska</h3><ul><li><b>Taylor:</b> naukowe zarządzanie, jedna najlepsza metoda pracy</li><li><b>Gilbrethowie:</b> badanie ruchów roboczych</li><li><b>Emerson:</b> 12 zasad efektywności</li><li><b>Fayol:</b> 14 zasad i 5 funkcji: przewidywanie, organizowanie, rozkazywanie, koordynowanie, kontrolowanie</li><li><b>Weber:</b> idealny model biurokracji i trzy typy władzy: charyzmatyczna, tradycyjna, racjonalna (legalna)</li><li><b>Mayo:</b> badania w Hawthorne (1924–1933)</li></ul>
+<h3>Nazwiska</h3><ul><li><b>Taylor:</b> naukowe zarządzanie, jedna najlepsza metoda pracy</li><li><b>Gilbrethowie:</b> badanie ruchów roboczych</li><li><b>Emerson:</b> 12 zasad efektywności</li><li><b>Fayol:</b> 14 zasad i 5 funkcji: przewidywanie, organizowanie, rozkazywanie, koordynowanie, kontrolowanie</li><li><b>Weber:</b> idealny model biurokracji i trzy typy władzy: charyzmatyczna, tradycyjna, racjonalna (legalna)</li><li><b>Mayo:</b> badania w Hawthorne (wykład: 1924–1933, podręcznik: 1924–1932)</li></ul>
 <h3>Chronometraż</h3><p>Pomiar czasu poszczególnych czynności roboczych. Służył do ustalania norm i usuwania zbędnych ruchów.</p>
-<h3>Efekt Hawthorne</h3><p>Ludzie zmieniają zachowanie, bo wiedzą, że są obserwowani lub wyróżnieni.</p>
+<h3>Efekt Hawthorne</h3><p>Ludzie zmieniają zachowanie, bo wiedzą, że są obserwowani lub wyróżnieni. Podręcznik Czerskiej ujmuje to inaczej: wydajność rośnie, gdy zaspokaja się potrzeby społeczne pracownika. Wniosek z badań jest ten sam: liczą się relacje i uwaga, nie tylko pieniądze i warunki pracy.</p>
 <h3>McGregor (1960)</h3><ul><li><b>Teoria X:</b> ludzie nie lubią pracy, trzeba ich kontrolować. Przykład: monitoring każdej minuty pracy.</li><li><b>Teoria Y:</b> praca jest naturalna, ludzie chcą odpowiedzialności. Przykład: zespół sam planuje swoje zadania.</li></ul>
 <h3>Maslow, od dołu</h3><p>Potrzeby fizjologiczne, bezpieczeństwo, przynależność, szacunek, samorealizacja.</p>
 <p class="pul">Pułapka: teoria X i Y opisuje przekonania menedżerów o pracownikach. Nie dzieli pracowników na dwa typy.</p>`,
@@ -271,6 +589,7 @@ q:[
 ]}
 ],
 // Zagadnienia z listy, do których nie ma jeszcze slajdów
-BRAKI:[[11,'Mapa empatii'],[12,'Pełzanie zakresu'],[13,'Ewolucja zarządzania jakością'],[15,'Diagram Ishikawy'],[16,'Zasada Pareto'],[17,'Six Sigma'],[18,'Organizacja turkusowa'],[19,'Zarządzanie talentami'],[20,'Holakracja'],[21,'Design thinking'],[22,'Gamifikacja'],[23,'Business Model Canvas'],[24,'Lean Startup']]
+BRAKI:[]
 };
+window.WSP.TEMATY.sort((a,b)=>(a.nr||99)-(b.nr||99));
 if(typeof module!=='undefined')module.exports=window.WSP;
