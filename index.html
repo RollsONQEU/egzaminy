@@ -28,6 +28,7 @@ a span{display:block;font-size:15px;margin-top:3px}
 <a href="./przedsiebiorczosc/index.html" style="--k:#4a3a6b"><b>Przedsiębiorczość</b><span id="prz">Materiał, pytania ABCD, próbny test</span></a>
 <a href="./makro/index.html" style="--k:#2f5d4a"><b>Makroekonomia</b><span id="mak">Materiał, pytania ABCD, egzamin ustny</span></a>
 <a href="./statystyka/index.html" style="--k:#37424d"><b>Statystyka</b><span id="st">Zadania z losowymi liczbami, teoria, próbny test</span></a>
+<a href="./r/index.html" style="--k:#37424d"><b>Statystyka: język R</b><span id="r">Kod krok po kroku, co wypisze, znajdź błąd</span></a>
 <a href="https://rollsonqeu.github.io/angielski-c1/hiszpanski/" style="--k:#8a4a24"><b>Hiszpański A1</b><span>Słówka, czasowniki, tłumaczenie zdań</span></a>
 <a href="https://rollsonqeu.github.io/angielski-c1/" style="--k:#234a6b"><b>Angielski C1</b><span>Słownictwo biznesowe i testy</span></a>
 <script>
@@ -36,6 +37,7 @@ try{const t=(JSON.parse(localStorage.getItem('egz_wsp_v1')||'{}').testy||[]).sli
 try{const n=Object.values(JSON.parse(localStorage.getItem('egz_met_v1')||'{}').o||{}).filter(x=>x===1).length;if(n)document.getElementById('met').textContent='Pytania ustne, które umiesz: '+n}catch(e){}
 try{const t=(JSON.parse(localStorage.getItem('egz_prz_v1')||'{}').testy||[]).slice(-1)[0];if(t)document.getElementById('prz').textContent='Ostatni próbny test: '+t.p+' z '+t.m}catch(e){}
 try{const n=Object.values(JSON.parse(localStorage.getItem('egz_makro_v1')||'{}').o||{}).filter(x=>x===1).length;if(n)document.getElementById('mak').textContent='Pytania ustne, które umiesz: '+n+' z 38'}catch(e){}
+try{const t=(JSON.parse(localStorage.getItem('egz_r_v1')||'{}').testy||[]).slice(-1)[0];if(t)document.getElementById('r').textContent='Ostatni próbny test: '+t.p+' z '+t.m}catch(e){}
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js');
 </script>
 </body>
