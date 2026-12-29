@@ -32,6 +32,7 @@ m:`<p>Wykres Gantta pokazuje zadania na osi czasu. Zestawia prace wykonane z cza
 <ul><li>lista zadań w wierszach i oś czasu w poziomie</li><li>paski, których długość oznacza czas trwania zadania</li><li>daty rozpoczęcia i zakończenia</li><li>zależności między zadaniami</li><li><b>kamienie milowe</b>, czyli ważne punkty kontrolne, na przykład „projekt zatwierdzony”</li><li>osoby przypisane do zadań</li></ul>
 <h3>Zastosowanie</h3><p>Organizacja szkolenia, budowa domu, kampania reklamowa, wdrożenie systemu. Sprawdza się tam, gdzie zadania można z góry rozpisać. W metodyce Waterfall powstaje w fazie planowania jako harmonogram.</p>
 <h3>Zalety i ograniczenia</h3><p>Jest czytelny, pokazuje opóźnienia i zadania równoległe. Przy bardzo wielu zadaniach traci czytelność, a przy częstych zmianach trzeba go stale poprawiać. Nie pokazuje sam z siebie jakości ani kosztów.</p><p>Według podręcznika istotą wykresu jest porównanie pracy wykonanej z zaplanowaną. Służy więc do planowania i do kontroli. Gantt stworzył też czasowo-premiowy system płac. Podobne harmonogramy opracował Polak Karol Adamiecki.</p>
+<h3>Cztery rodzaje zależności</h3><table><tr><th>Skrót</th><th>Zasada</th><th>Przykład</th></tr><tr><td><b>FS</b> finish-to-start</td><td>B rusza, gdy A się skończy</td><td>malowanie po postawieniu ścian</td></tr><tr><td><b>SS</b> start-to-start</td><td>B rusza, gdy A ruszy</td><td>nadzór razem z budową</td></tr><tr><td><b>FF</b> finish-to-finish</td><td>B kończy się, gdy A się skończy</td><td>dokumentacja razem z testami</td></tr><tr><td><b>SF</b> start-to-finish</td><td>B kończy się, gdy A ruszy</td><td>stary system działa do startu nowego</td></tr></table><p>Najczęstsza jest FS, a najrzadsza SF. Pierwsza litera zawsze opisuje zadanie A. Ta tabela pochodzi z notatki studenckie z wcześniejszych roczników i ogólna wiedza.</p>
 <p class="pul">Pułapka: kamień milowy to moment. Zadanie ma czas trwania, kamień milowy go nie ma.</p>`,
 q:[
 ['Do czego służy wykres Gantta?',['Do planowania i śledzenia zadań na osi czasu','Do szukania przyczyn wad produktu','Do oceny strategii w czterech perspektywach','Do porównania produktów i rynków firmy'],'Przyczyny wad pokazuje diagram Ishikawy, cztery perspektywy ma BSC, a produkty i rynki macierz Ansoffa.'],
@@ -41,6 +42,8 @@ q:[
 ['Do czego wykres Gantta nadaje się najlepiej?',['Do wdrożenia, w którym znamy zadania, terminy i kolejność','Do zbadania, co klient myśli i czuje','Do ustalenia, które zasoby firmy są rzadkie','Do rozpoznania potrzeb pracowników'],'Gantt działa dobrze, gdy prace da się rozpisać z góry.'],
 ['Dwa paski na wykresie Gantta nachodzą na siebie w czasie. Co to znaczy?',['Zadania są wykonywane równolegle','Jedno z zadań jest opóźnione','Zadania mają ten sam budżet','Jedno zadanie zastąpiło drugie'],'Nakładanie się na osi czasu oznacza pracę w tym samym okresie.'],
 ['W której fazie projektu Waterfall zwykle powstaje wykres Gantta?',['W planowaniu','W inicjacji','W realizacji','W zamknięciu'],'W planowaniu tworzy się szczegółowy plan, strukturę prac (WBS), harmonogram i kosztorys.'],
+['Malowanie może ruszyć dopiero po zakończeniu tynkowania. Jaka to zależność?',['Finish-to-start','Start-to-start','Finish-to-finish','Start-to-finish'],'Koniec pierwszego zadania pozwala zacząć drugie. To najczęstszy typ.'],
+['Stary system wyłączamy dopiero wtedy, gdy wystartuje nowy. Jaka to zależność?',['Start-to-finish','Finish-to-start','Start-to-start','Finish-to-finish'],'Start nowego systemu pozwala zakończyć pracę starego. To najrzadszy typ.'],
 ['Co jest ograniczeniem wykresu Gantta?',['Przy częstych zmianach planu trzeba go stale aktualizować','Nie pozwala zaznaczyć terminu zakończenia zadania','Nie pokazuje kolejności zadań','Można go stosować tylko w produkcji'],'Terminy i kolejność to jego podstawowe elementy, a stosuje się go w projektach wszelkiego rodzaju.']
 ]},
 {id:'metafory',nr:3,n:'Metafory organizacji',o:'Osiem obrazów organizacji według Morgana',
@@ -184,6 +187,7 @@ m:`<p><b>Projekt</b> to złożone przedsięwzięcie ograniczone w czasie i zasob
 <table><tr><th></th><th>Projekt</th><th>Proces</th></tr><tr><td>Czas</td><td>ma początek i koniec</td><td>trwa stale</td></tr><tr><td>Rezultat</td><td>unikalny</td><td>powtarzalny</td></tr><tr><td>Cel</td><td>osiągnąć wynik i zakończyć</td><td>utrzymać stabilność i wydajność</td></tr><tr><td>Zespół</td><td>powołany na czas projektu, z różnych działów</td><td>stały</td></tr><tr><td>Ryzyko</td><td>wysokie</td><td>niskie</td></tr><tr><td>Budżet</td><td>jednorazowy</td><td>cykliczny</td></tr></table>
 <h3>Trójkąt projektowy</h3><p>Boki to czas, koszt i zakres. Z nich wynika jakość. Zmiana jednego wymusza zmianę pozostałych. Krótszy termin zwykle oznacza wyższy koszt albo mniejszy zakres.</p>
 <h3>Rodzaje projektów</h3><ul><li><b>inwestycyjne</b>, na przykład budowa hali</li><li><b>organizacyjne</b>, na przykład zmiana struktury firmy</li><li><b>rozwojowe</b>, na przykład nowy lek</li><li><b>biznesowe (finansowe)</b>, na przykład pozyskanie finansowania</li></ul>
+<h3>Ryzyko a problem</h3><p><b>Ryzyko</b> może się zdarzyć: dostawa może się spóźnić. <b>Problem</b> już trwa: dostawa się spóźniła i trzeba działać. To rozróżnienie pochodzi z notatki studenckie z wcześniejszych roczników i ogólna wiedza.</p>
 <p class="pul">Pułapka: ta sama firma robi jedno i drugie. Zaprojektowanie nowego modelu auta to projekt. Jego codzienna produkcja to proces.</p>`,
 q:[
 ['Co odróżnia projekt od procesu?',['Ma określony koniec i unikalny rezultat','Jest powtarzany według stałego schematu','Prowadzi go zawsze stały zespół','Wiąże się z niższym ryzykiem'],'Powtarzalność, stały zespół i niskie ryzyko to cechy procesu.'],
@@ -193,6 +197,7 @@ q:[
 ['Jakie parametry tworzą trójkąt projektowy?',['Czas, koszt i zakres','Ludzie, procesy i technologia','Cel, plan i kontrola','Klient, sponsor i zespół'],'Jakość wynika z tych trzech parametrów.'],
 ['Dlaczego projekt wiąże się z większą niepewnością niż proces?',['Robi się coś nowego lub w nowych warunkach','Projekt nigdy nie ma ustalonego budżetu','Projekt nie ma jasno określonego celu','Zespół projektowy pracuje bez kierownika'],'Procesy są przetestowane i ustandaryzowane.'],
 ['Zmiana struktury firmy z działowej na zespołową to projekt:',['organizacyjny','inwestycyjny','rozwojowy','finansowy'],'Dotyczy sposobu zorganizowania firmy.'],
+['Zespół zapisuje, że programista może zachorować przed premierą. Co to jest?',['Ryzyko','Problem','Kamień milowy','Zakres'],'To jeszcze się nie stało. Gdyby zachorował, byłby to problem.'],
 ['Jaki jest typowy zespół projektowy?',['Tymczasowy, często z różnych działów','Stały i przypisany do stanowisk pracy','Złożony wyłącznie z członków zarządu','Złożony tylko z osób spoza firmy'],'Po zakończeniu projektu zespół się rozwiązuje.']
 ]},
 {id:'metodyki',nr:9,n:'Klasyczne metodyki projektowe',o:'Waterfall, PMBOK, PRINCE2',
@@ -201,6 +206,7 @@ m:`<p>Metodyka zarządzania projektami to uporządkowany zestaw zasad, etapów i
 <ul><li><b>Inicjacja:</b> sens biznesowy, cele, karta projektu, interesariusze</li><li><b>Planowanie:</b> WBS, harmonogram, kosztorys, ryzyka</li><li><b>Realizacja:</b> właściwa praca zespołu</li><li><b>Monitorowanie:</b> odchylenia od planu, wnioski o zmianę</li><li><b>Zakończenie:</b> odbiór, rozliczenie, wnioski na przyszłość (lessons learned)</li></ul>
 <h3>PMBOK</h3><p>Zbiór dobrych praktyk instytutu PMI, skierowany do kierownika projektu. Wersja z wykładu ma 42 procesy w 5 grupach i 9 obszarów wiedzy. Najwięcej procesów jest w planowaniu.</p>
 <h3>PRINCE2</h3><p>Projekty w sterowanym środowisku. Metodyka oparta na produktach. Składa się z pryncypiów, tematów i 7 procesów. Mówi, co i dlaczego zrobić, ale nie mówi jak. Jednym z pryncypiów jest ciągła zasadność biznesowa.</p>
+<p><b>Siedem pryncypiów:</b> ciągła zasadność biznesowa, korzystanie z doświadczeń, zdefiniowane role, zarządzanie etapowe, zarządzanie z użyciem tolerancji, koncentracja na produktach, dostosowanie do projektu.</p><p><b>Tolerancja</b> to dopuszczalne odchylenie, na przykład budżet 100 tys. zł plus minus 10%. Kierownik działa sam, dopóki się w niej mieści. Lista pryncypiów i ten opis: notatki studenckie z wcześniejszych roczników i ogólna wiedza.</p>
 <h3>Zalety i wady podejścia klasycznego</h3><p>Daje jasny plan, budżet, dokumentację i odpowiedzialność. Jest mało elastyczne, a klient widzi efekt późno. Pasuje do projektów o stałych wymaganiach, na przykład budowlanych.</p>
 <p class="pul">Pułapka: PMBOK to zbiór praktyk, z których dobiera się metodykę. PRINCE2 to gotowa metodyka.</p>`,
 q:[
@@ -210,6 +216,8 @@ q:[
 ['Czym jest PMBOK?',['Zbiorem dobrych praktyk dla kierownika projektu','Zwinną metodyką opartą na sprintach','Programem do tworzenia harmonogramów','Umową między klientem a wykonawcą'],'Opublikował go Project Management Institute.'],
 ['Co wyróżnia PRINCE2?',['Ciągła zasadność biznesowa projektu','Brak podziału na role i etapy','Codzienne 15-minutowe spotkania zespołu','Rezygnacja z planowania na rzecz eksperymentów'],'Codzienne spotkania to Daily Scrum.'],
 ['Na które pytanie PRINCE2 nie odpowiada?',['Jak wykonać pracę','Co zrobić w projekcie','Dlaczego coś zrobić','Kto za co odpowiada'],'Metodyka opisuje, co i dlaczego, a sposób wykonania zostawia zespołowi.'],
+['Budżet może odchylić się o 10% bez zgody przełożonych. Które pryncypium PRINCE2 to opisuje?',['Zarządzanie z użyciem tolerancji','Ciągła zasadność biznesowa projektu','Korzystanie z doświadczeń','Koncentracja na produktach'],'Dopiero przekroczenie tolerancji wymaga decyzji wyżej.'],
+['W połowie projektu okazuje się, że nie przyniesie on już korzyści. Co z tego wynika w PRINCE2?',['Projekt należy zamknąć','Trzeba wydłużyć harmonogram','Trzeba zmienić kierownika','Projekt trwa zgodnie z planem'],'Zasadność biznesowa musi istnieć przez cały czas trwania projektu.'],
 ['Co jest wadą klasycznych metodyk?',['Mała elastyczność przy zmianie wymagań','Brak harmonogramu i budżetu','Niejasny podział odpowiedzialności','Zbyt częste pokazywanie efektów klientowi'],'Harmonogram, budżet i odpowiedzialność to ich mocne strony.'],
 ['Kiedy w Waterfall powstaje karta projektu?',['W inicjacji','W planowaniu','W realizacji','W zakończeniu'],'To dokument założycielski, razem z analizą wykonalności i listą interesariuszy.'],
 ['Firma planuje budżet i etapy klasycznie, a oprogramowanie tworzy w sprintach. To podejście:',['hybrydowe','kaskadowe','systemowe','planistyczne'],'Łączy elementy klasyczne i zwinne. Dziś spotyka się je najczęściej.']
@@ -241,6 +249,7 @@ m:`<p>PDCA, czyli cykl lub koło Deminga, to powtarzany w kółko schemat ciąg�
 <p>Po ostatnim kroku cykl zaczyna się od nowa.</p>
 <h3>Przykład</h3><p>Kawiarnia ma długie kolejki. Planuje drugą kasę w godzinach szczytu i cel 3 minut czekania. Testuje to przez tydzień. Mierzy czas i wychodzi 4 minuty. Zmienia układ stanowiska i powtarza cykl.</p>
 <h3>Zastosowania</h3><ul><li>wprowadzanie zmian organizacyjnych</li><li>opracowywanie i wdrażanie innowacji</li><li>optymalizacja istniejących procesów</li></ul>
+<h3>PDCA a SDCA</h3><p>W kaizen PDCA służy do <b>ulepszania</b>, a SDCA (standaryzuj, wykonaj, sprawdź, działaj) do <b>utrzymania</b> osiągniętego standardu. Źródło: notatki studenckie z wcześniejszych roczników i ogólna wiedza.</p>
 <h3>Kim był Deming</h3><p>William Edwards Deming (1900–1993), amerykański statystyk. Uczył japońskich inżynierów statystycznej kontroli jakości i miał duży wpływ na odbudowę japońskiej gospodarki po wojnie. Cykl wywodzi się z prac Waltera Shewharta, dlatego bywa nazywany cyklem Shewharta i Deminga.</p>
 <p class="pul">Pułapka: pomiar efektu to Check. Korekta na podstawie pomiaru to Act.</p>`,
 q:[
@@ -248,6 +257,7 @@ q:[
 ['Firma porównuje liczbę reklamacji po zmianie z założonym celem. Który to krok PDCA?',['Check','Act','Do','Plan'],'Pomiar i porównanie z celem to sprawdzanie.'],
 ['Test wypadł dobrze i firma wprowadza nowe rozwiązanie jako stałą procedurę. Który to krok?',['Act','Do','Check','Plan'],'Po sprawdzeniu firma działa na podstawie wyniku: poprawia albo standaryzuje.'],
 ['Restauracja przez tydzień testuje nowy sposób przyjmowania zamówień w jednym lokalu. Który to krok?',['Do','Plan','Check','Act'],'To wykonanie na małą skalę, przed oceną efektu.'],
+['Firma poprawiła proces i chce tylko utrzymać nowy poziom. Który cykl do tego służy?',['SDCA','PDCA','DMAIC','SMART'],'S oznacza standaryzację. PDCA służy do kolejnych ulepszeń.'],
 ['Co się dzieje po zakończeniu kroku Act?',['Cykl zaczyna się od nowa','Projekt zostaje zamknięty','Kontrolę przejmuje firma zewnętrzna','Wraca się tylko do kroku Do'],'PDCA to doskonalenie ciągłe, dlatego rysuje się je jako koło.'],
 ['Do czego stosuje się PDCA?',['Do ulepszania procesów i zmian','Do podziału rynku na segmenty','Do oceny potencjału pracowników','Do ustalania ceny produktu'],'Obszary z wykładu to zmiany organizacyjne, innowacje i optymalizacja procesów.'],
 ['W którym kraju Deming przyczynił się do odbudowy gospodarki po II wojnie światowej?',['W Japonii','W Niemczech','W Wielkiej Brytanii','We Francji'],'Uczył tam statystycznej kontroli jakości.'],
@@ -392,6 +402,7 @@ m:`<p>Six Sigma to metoda poprawy procesów, która opiera się na pomiarach i s
 <h3>Założenia</h3><ul><li>decyzje na podstawie danych</li><li>zapobieganie wadom w procesie</li><li>CTQ, czyli cecha krytyczna dla jakości, ustalana według potrzeb klienta</li><li>wyższa jakość obniża koszty</li><li>zaangażowanie kierownictwa</li></ul>
 <h3>Wskaźniki</h3><ul><li><b>DPU</b> = wady / jednostki</li><li><b>DPO</b> = wady / (jednostki × możliwości wady w jednostce)</li><li><b>DPMO</b> = DPO × 1 000 000</li></ul>
 <p><b>Przykład.</b> Pizzeria sprawdza 500 zamówień. W każdym może pójść źle 5 rzeczy. Znaleziono 25 wad.<br>DPU = 25 / 500 = 0,05<br>DPO = 25 / (500 × 5) = 0,01<br>DPMO = 0,01 × 1 000 000 = 10 000</p>
+<p><b>COPQ</b> to koszt złej jakości: poprawki, reklamacje, zwroty. Niższy COPQ oznacza wyższy zysk.</p><p>Wartość 3,4 zakłada, że średnia procesu przesuwa się w czasie o <b>1,5 sigmy</b>. Źródło obu informacji: notatki studenckie z wcześniejszych roczników i ogólna wiedza.</p>
 <h3>DMAIC</h3>
 <table><tr><th>Etap</th><th>Co robisz</th></tr><tr><td><b>Define</b> (definiuj)</td><td>określasz problem i CTQ</td></tr><tr><td><b>Measure</b> (mierz)</td><td>mierzysz obecny stan procesu</td></tr><tr><td><b>Analyze</b> (analizuj)</td><td>szukasz przyczyn wad w danych</td></tr><tr><td><b>Improve</b> (usprawnij)</td><td>wdrażasz rozwiązanie</td></tr><tr><td><b>Control</b> (kontroluj)</td><td>pilnujesz, żeby poprawa się utrzymała</td></tr></table>
 <h3>Role</h3><p><b>Champion</b> z kierownictwa wspiera i wybiera projekty. <b>Master black belt</b> uczy. <b>Black belt</b> prowadzi projekty na pełny etat. <b>Green belt</b> pomaga i łączy to ze swoją zwykłą pracą.</p>
@@ -411,12 +422,12 @@ q:[
 {id:'turkus',nr:18,n:'Organizacja turkusowa',o:'Kolory Laloux i turkusowy lider',
 z:'ogólna wiedza (książka „Pracować inaczej” F. Laloux). Brak slajdów i opisu w podręcznikach',
 m:`<p>Frederic Laloux opisał w książce „Reinventing Organizations” (2014, po polsku „Pracować inaczej”) rozwój organizacji. Każdy etap ma kolor.</p>
-<table><tr><th>Kolor</th><th>Metafora</th><th>Cechy</th><th>Przykład</th></tr>
-<tr><td><b>Czerwony</b></td><td>wilcze stado</td><td>siła i strach, władza wodza</td><td>mafia, gang</td></tr>
-<tr><td><b>Bursztynowy</b></td><td>armia</td><td>hierarchia, stałe role, procedury</td><td>wojsko, urząd, Kościół</td></tr>
-<tr><td><b>Pomarańczowy</b></td><td>maszyna</td><td>cele, zysk, innowacje, nagradzanie wyników</td><td>korporacja</td></tr>
-<tr><td><b>Zielony</b></td><td>rodzina</td><td>wartości, równość, upoważnianie pracowników</td><td>firma mocno oparta na kulturze</td></tr>
-<tr><td><b>Turkusowy</b></td><td>żywy organizm</td><td>samozarządzanie, pełnia, cel ewolucyjny</td><td>Buurtzorg</td></tr></table>
+<table><tr><th>Kolor i metafora</th><th>Cechy</th><th>Przykład</th></tr>
+<tr><td><b>Czerwony</b><br>wilcze stado</td><td>siła i strach, władza wodza</td><td>mafia, gang</td></tr>
+<tr><td><b>Bursztynowy</b><br>armia</td><td>hierarchia, stałe role, procedury</td><td>wojsko, urząd, Kościół</td></tr>
+<tr><td><b>Pomarańczowy</b><br>maszyna</td><td>cele, zysk, innowacje, nagradzanie wyników</td><td>korporacja</td></tr>
+<tr><td><b>Zielony</b><br>rodzina</td><td>wartości, równość, upoważnianie pracowników</td><td>firma mocno oparta na kulturze</td></tr>
+<tr><td><b>Turkusowy</b><br>żywy organizm</td><td>samozarządzanie, pełnia, cel ewolucyjny</td><td>Buurtzorg</td></tr></table>
 <h3>Trzy cechy turkusu</h3><ul><li><b>Samozarządzanie:</b> zespoły decydują bez szefów. Przed decyzją pytasz o radę ekspertów i osoby, których ona dotyczy (proces doradczy).</li><li><b>Pełnia:</b> człowiek może być w pracy sobą, bez zawodowej maski.</li><li><b>Cel ewolucyjny:</b> firma słucha, w którą stronę się rozwija. Zysk jest skutkiem ubocznym.</li></ul>
 <h3>Turkusowy lider</h3><p>Ufa ludziom, tworzy im warunki, słucha i jest wzorem. Nie wydaje poleceń i nie kontroluje. Broni zasad samozarządzania.</p>
 <h3>Przykłady</h3><p>Buurtzorg (holenderska opieka pielęgniarska, małe samodzielne zespoły), Morning Star (przetwórstwo pomidorów), FAVI (francuska odlewnia).</p>
@@ -593,6 +604,7 @@ q:[
 m:`<p>Tego tematu nie ma na głównej liście 25 zagadnień. Pierwszy wykład wymienia jednak jako zagadnienia do egzaminu teorię McGregora, chronometraż i piramidę Maslowa.</p>
 <h3>Trzy okresy</h3><table><tr><th></th><th>Człowiek</th><th>Otoczenie</th></tr><tr><td><b>Klasyczne</b> (1900–1930)</td><td>homo economicus, motywują go pieniądze</td><td>system zamknięty</td></tr><tr><td><b>Neoklasyczne</b> (1930–1950)</td><td>istota społeczna, liczą się relacje</td><td>zamknięty lub częściowo otwarty</td></tr><tr><td><b>Współczesne</b> (od lat 50.)</td><td>najważniejszy, autonomiczny zasób</td><td>system otwarty</td></tr></table>
 <h3>Nazwiska</h3><ul><li><b>Taylor:</b> naukowe zarządzanie, jedna najlepsza metoda pracy</li><li><b>Gilbrethowie:</b> badanie ruchów roboczych</li><li><b>Emerson:</b> 12 zasad efektywności</li><li><b>Fayol:</b> 14 zasad i 5 funkcji: przewidywanie, organizowanie, rozkazywanie, koordynowanie, kontrolowanie</li><li><b>Weber:</b> idealny model biurokracji i trzy typy władzy: charyzmatyczna, tradycyjna, racjonalna (legalna)</li><li><b>Mayo:</b> badania w Hawthorne (wykład: 1924–1933, podręcznik: 1924–1932)</li></ul>
+<h3>Biurokracja Webera</h3><p>Hierarchia, podział pracy, pisemne procedury, dobór i awans według kwalifikacji, z góry ustalone płace. Do tego <b>bezosobowość</b>: urzędnik traktuje każdego według przepisów, bez sympatii i znajomości.</p>
 <h3>Chronometraż</h3><p>Pomiar czasu poszczególnych czynności roboczych. Służył do ustalania norm i usuwania zbędnych ruchów.</p>
 <h3>Efekt Hawthorne</h3><p>Ludzie zmieniają zachowanie, bo wiedzą, że są obserwowani lub wyróżnieni. Podręcznik Czerskiej ujmuje to inaczej: wydajność rośnie, gdy zaspokaja się potrzeby społeczne pracownika. Wniosek z badań jest ten sam: liczą się relacje i uwaga, nie tylko pieniądze i warunki pracy.</p>
 <h3>McGregor (1960)</h3><ul><li><b>Teoria X:</b> ludzie nie lubią pracy, trzeba ich kontrolować. Przykład: monitoring każdej minuty pracy.</li><li><b>Teoria Y:</b> praca jest naturalna, ludzie chcą odpowiedzialności. Przykład: zespół sam planuje swoje zadania.</li></ul>
@@ -606,6 +618,7 @@ q:[
 ['Która potrzeba leży na szczycie piramidy Maslowa?',['Samorealizacja','Szacunek','Przynależność','Bezpieczeństwo'],'Od dołu: fizjologiczne, bezpieczeństwo, przynależność, szacunek, samorealizacja.'],
 ['Pracownik ma stabilną umowę i dobrą pensję, ale czuje się w zespole samotny. Której potrzeby mu brakuje?',['Przynależności','Bezpieczeństwa','Fizjologicznej','Samorealizacji'],'Niższe potrzeby są zaspokojone, więc ujawnia się potrzeba przynależności.'],
 ['Jaki rodzaj władzy jest podstawą biurokracji Webera?',['Racjonalna (legalna)','Charyzmatyczna','Tradycyjna','Nieformalna'],'Opiera się na bezosobowych przepisach.'],
+['Urzędniczka załatwia sprawę kuzyna w zwykłej kolejce, według tych samych przepisów. Którą cechę biurokracji to pokazuje?',['Bezosobowość','Hierarchię','Specjalizację','Pisemność'],'Relacje osobiste nie wpływają na decyzję.'],
 ['Jak człowieka widziały teorie klasyczne?',['Jako istotę racjonalną, motywowaną pieniędzmi','Jako istotę społeczną, która szuka akceptacji','Jako autonomiczny i twórczy zasób','Jako osobę kierowaną przez nieświadome lęki'],'To homo economicus. Istota społeczna pojawia się w teoriach neoklasycznych.']
 ]}
 ],

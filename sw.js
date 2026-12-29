@@ -1,5 +1,5 @@
 // Nowy przedmiot: dopisz jego pliki do PLIKI. Po zmianie listy podbij numer.
-const CACHE = 'egzaminy-v11';
+const CACHE = 'egzaminy-v12';
 const PLIKI = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './statystyka/', './statystyka/index.html', './statystyka/zadania.js', './wspolczesne/', './wspolczesne/index.html', './wspolczesne/pytania.js', './metodologia/', './metodologia/index.html', './metodologia/pytania.js', './przedsiebiorczosc/', './przedsiebiorczosc/index.html', './przedsiebiorczosc/pytania.js', './makro/', './makro/index.html', './makro/pytania.js', './r/', './r/index.html', './r/pytania.js'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(PLIKI.map(u => new Request(u, { cache: 'reload' }))))); });
 // Kasuje tylko własne stare wersje. Pod tą samą domeną są też apki hiszpańska i angielska.

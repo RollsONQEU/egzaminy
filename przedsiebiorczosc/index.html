@@ -103,9 +103,9 @@ function vPow(){
   g('a').onclick=()=>start('pow','Moje błędy',miesz(zl).slice(0,20),{});
   g('b').onclick=()=>start('pow','Runda',miesz(wsz).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
 }
-// Po jednym pytaniu z każdego zagadnienia z listy, reszta losowo, razem 25
+// Każde pytanie z innego tematu. Gdy tematów jest mniej niż pytań, reszta losowo
 function losTest(){
-  const a=T.filter(t=>t.nr).map(t=>miesz(klucze(t))[0]);
+  const a=miesz(T.filter(t=>t.nr)).slice(0,APKA.test).map(t=>miesz(klucze(t))[0]);
   return miesz(a.concat(miesz(wsz.filter(k=>!a.includes(k))).slice(0,APKA.test-a.length)));
 }
 function vTest(){
