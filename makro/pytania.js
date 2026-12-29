@@ -182,7 +182,7 @@ q:[
 u:[['Jak łączą się płaca nominalna i realna, produktywność oraz jednostkowe koszty pracy?',['płaca nominalna i realna, CPI','produktywność','wzór na ULC','ULC rośnie, gdy płace wyprzedzają produktywność','skutki dla cen i konkurencyjności','przykład liczbowy'],'Płaca nominalna to kwota wypłaty, a realna to jej siła nabywcza, czyli płaca podzielona przez poziom cen. Gdy płace rosną wolniej niż ceny, pracownik realnie traci. Produktywność to realna produkcja na godzinę pracy. Jednostkowy koszt pracy, ULC, to koszt pracy na godzinę podzielony przez produktywność, czyli koszt pracy w jednej sztuce produktu. Rośnie, gdy płace rosną szybciej niż produktywność. Gdy płace wzrosną o 10 procent, a wydajność o 3 procent, ULC wzrośnie o około 7 procent. Firmy mogą wtedy podnosić ceny, a eksporterzy tracą konkurencyjność. Jeśli wydajność rośnie w tym samym tempie co płace, ULC się nie zmienia i podwyżki nie wywołują presji na ceny.']]},
 {id:'bezrobocie',nr:16,n:'Trzy rodzaje bezrobocia',o:'Frykcyjne, strukturalne, cykliczne',z:'wykład 7; polityki wobec bezrobocia z notatek do egzaminu',
 m:`<p>Bezrobotny nie pracuje, aktywnie szuka pracy i może ją szybko podjąć. Stopa bezrobocia = bezrobotni / (pracujący + bezrobotni).</p>
-<table><tr><th>Rodzaj</th><th>Przyczyna</th><th>Przykład</th><th>Co pomaga</th></tr><tr><td><b>Frykcyjne</b></td><td>szukanie pracy zajmuje czas</td><td>absolwent szuka pierwszej pracy</td><td>pośrednictwo, bazy ofert, doradztwo</td></tr><tr><td><b>Strukturalne</b></td><td>kwalifikacje lub miejsce nie pasują do ofert</td><td>znika zawód w regionie</td><td>przekwalifikowanie, edukacja, wsparcie mobilności</td></tr><tr><td><b>Cykliczne</b></td><td>słaby popyt w gospodarce</td><td>firmy tną produkcję w recesji</td><td>niższe stopy, wyższe wydatki, niższe podatki</td></tr></table>
+<ul><li><b>Frykcyjne:</b> szukanie pracy zajmuje czas. Przykład: absolwent szuka pierwszej pracy. Pomaga: pośrednictwo, bazy ofert, doradztwo.</li><li><b>Strukturalne:</b> kwalifikacje lub miejsce nie pasują do ofert. Przykład: znika zawód w regionie. Pomaga: przekwalifikowanie, edukacja, wsparcie mobilności.</li><li><b>Cykliczne:</b> słaby popyt w gospodarce. Przykład: firmy tną produkcję w recesji. Pomaga: niższe stopy, wyższe wydatki, niższe podatki.</li></ul>
 <p><b>Naturalna stopa bezrobocia</b> = frykcyjne + strukturalne. Występuje także wtedy, gdy produkcja jest na poziomie potencjału.</p>
 <h3>Krzywa Beveridge’a</h3>
 <p>Łączy bezrobocie z wakatami. Ruch wzdłuż niej to cykl. Przesunięcie na zewnątrz może oznaczać gorsze dopasowanie ludzi do ofert.</p>
@@ -534,3 +534,143 @@ q:[
 ['Które zdanie jest argumentem przeciw długotrwałemu wsparciu firm?',['Zatrzymuje pracowników w mało wydajnych firmach','Zwiększa napływ pracowników do lepszych firm','Obniża dług publiczny i podatki','Zmniejsza ryzyko cyklu wyborczego'],'Utrudnia realokację, czyli przepływ ludzi i kapitału do lepszych zastosowań.']],
 u:[['Jaką rolę postkeynesiści przypisują popytowi w długim okresie i jakie są argumenty przeciw jego fiskalnemu pobudzaniu?',['główny nurt: długi okres to podaż','postkeynesizm: popyt kształtuje inwestycje i potencjał','histereza','przeciw: konkurencyjność i koszty','przeciw: wypieranie, dług, inflacja','przeciw: realokacja, motywy polityczne'],'W głównym nurcie popyt wpływa na produkcję w krótkim okresie, a w długim decyduje podaż. Postkeynesiści uważają, że popyt kształtuje też potencjał. Firmy rozbudowują moce, gdy spodziewają się sprzedaży, więc długo utrzymujący się słaby popyt oznacza mniej inwestycji i mniejszą przyszłą produkcję. Z tym wiąże się histereza, czyli trwałe straty po recesji. Przeciw aktywnemu pobudzaniu popytu wydatkami przemawia kilka argumentów. Rosnące płace i koszty mogą osłabić eksporterów. Dług może wypierać prywatne inwestycje, a do tego rośnie ryzyko inflacji. Długie wsparcie zatrzymuje pracowników w mało wydajnych firmach. Politycy mogą też wybierać wydatki o szybkim efekcie wyborczym zamiast tych najbardziej potrzebnych. Ważne jest też rozróżnienie między ochroną gospodarki w recesji a stymulacją w dobrych czasach.']]}
 ]};
+
+// Z poprzednich lat (d:1). Pojęcia z dawnych testów, których nie ma na liście zagadnień na ustny. Nie wchodzą do testu ani do losowania.
+window.APKA.TEMATY.push(
+{id:'d_pnb',d:1,n:'PKB a PNB, dobra finalne',o:'Na terenie kraju czy przez obywateli kraju',z:'testy i notatki z poprzednich lat; przykłady własne',u:[],
+m:`<table><tr><th>Miara</th><th>Co liczy</th></tr><tr><td>PKB</td><td>produkcję na terenie kraju, bez względu na to, czyja jest firma</td></tr><tr><td>PNB</td><td>dochody obywateli i firm kraju, także te zarobione za granicą</td></tr></table>
+<p><b>PNB = PKB + dochody z zagranicy − dochody wypłacone za granicę.</b></p>
+<h3>Przykłady</h3><ul><li>Polak pracuje w Norwegii: rośnie PNB Polski i PKB Norwegii.</li><li>Niemiecka fabryka działa w Polsce: rośnie PKB Polski, a zysk należy do PNB Niemiec.</li><li>Kraj, który dużo inwestuje za granicą, na przykład Japonia, ma PNB większy niż PKB.</li></ul>
+<h3>Dobra finalne i pośrednie</h3><p>Mąka kupiona do domu jest dobrem finalnym. Mąka kupiona przez piekarnię jest pośrednim. PKB obejmuje tylko finalne, inaczej mąka liczyłaby się dwa razy.</p>
+<h3>Czego nie ma w PKB</h3><p>Handlu rzeczami używanymi, zakupu akcji, zasiłków i emerytur, pracy we własnym domu.</p>
+<p class="pul">Pułapka: sprzedaż istniejącej fabryki obcokrajowcowi nie zwiększa PKB. Zmienia się tylko właściciel.</p>`,
+q:[
+['Bezrobotny Polak znajduje pracę w Holandii. Co rośnie?',['PNB Polski','PKB Polski','PNB Holandii','Obie miary w Polsce'],'Dochód należy do Polaka, ale produkcja powstaje w Holandii.'],
+['Zagraniczne firmy zarabiają w kraju więcej, niż krajowe firmy zarabiają za granicą. Co z tego wynika?',['PKB jest większy niż PNB','PNB jest większy niż PKB','PKB i PNB są równe','PNB jest ujemny'],'Więcej dochodów odpływa z kraju, niż do niego napływa.'],
+['Która transakcja zwiększa PKB?',['Zakup nowego roweru z polskiej fabryki','Zakup używanego roweru od sąsiada','Zakup akcji producenta rowerów','Wypłata emerytury byłemu kolarzowi'],'Tylko nowy rower jest tegoroczną produkcją.'],
+['Kiedy mleko jest dobrem pośrednim?',['Gdy kupuje je lodziarnia do produkcji','Gdy rodzina kupuje je na śniadanie','Gdy sklep sprzedaje je studentowi','Gdy turysta wypija je w podróży'],'Lodziarnia przerabia mleko, więc jego wartość jest już w cenie lodów.'],
+['Obcokrajowiec kupuje działającą od lat fabrykę w Polsce. Co się dzieje z PKB?',['Sama transakcja go nie zmienia','Rośnie o cenę całej fabryki','Spada o cenę całej fabryki','Rośnie o połowę ceny fabryki'],'Zmienił się właściciel, a nic nowego nie powstało.']
+]},
+{id:'d_popyt',d:1,n:'Konsumpcja, KSK i mnożnik',o:'Prosty model keynesowski na liczbach',z:'testy i notatki z poprzednich lat; liczby własne',u:[],
+m:`<p>Popyt globalny: <b>C + I + G + NX</b>. W równowadze produkcja jest równa planowanym wydatkom, a zapasy nie rosną ani nie spadają wbrew planom.</p>
+<h3>Funkcja konsumpcji</h3><p><b>C = konsumpcja autonomiczna + KSK · dochód rozporządzalny</b></p>
+<ul><li><b>Konsumpcja autonomiczna</b> nie zależy od dochodu. Jesz także wtedy, gdy nic nie zarabiasz.</li><li><b>KSK</b> (krańcowa skłonność do konsumpcji): ile wydasz z dodatkowej złotówki. KSK 0,8 oznacza 80 groszy.</li><li><b>KSO</b> to reszta, którą oszczędzasz. KSK + KSO = 1.</li></ul>
+<h3>Mnożnik</h3><p><b>1 / (1 − KSK)</b>, czyli 1 / KSO. Przy KSK 0,8 mnożnik wynosi 5. Wzrost inwestycji o 10 zwiększa produkcję o 50.</p>
+<p>To wersja uproszczona, bez podatków i importu. W rzeczywistości mnożnik jest dużo mniejszy.</p>
+<h3>Mnożnik zrównoważonego budżetu</h3><p>Wydatki i podatki rosną o tyle samo. W prostym modelu produkcja rośnie dokładnie o tę kwotę, więc mnożnik wynosi 1.</p>
+<h3>Salda sektorów</h3><p><b>(S − I) + (T − G) = NX.</b> Jeśli prywatni i państwo wydają ponad swoje dochody, różnicę finansuje zagranica.</p>
+<p class="pul">Pułapka: konsumpcja autonomiczna przesuwa wykres funkcji konsumpcji. Jego nachylenie zależy od KSK.</p>`,
+q:[
+['KSK wynosi 0,75. Ile wynosi prosty mnożnik?',['4','0,75','1,33','7,5'],'1 / (1 − 0,75) = 1 / 0,25 = 4.'],
+['Mnożnik wynosi 2, a inwestycje rosną o 30 mld. O ile rośnie produkcja?',['O 60 mld','O 15 mld','O 32 mld','O 30 mld'],'30 · 2 = 60. Mnożnik dotyczy zmiany inwestycji.'],
+['Czym jest konsumpcja autonomiczna?',['Wydatkami niezależnymi od dochodu','Wydatkami z dodatkowej złotówki','Zakupami dóbr z importu','Oszczędnościami na starość'],'Te wydatki ponosisz także przy zerowym dochodzie.'],
+['Rząd podnosi wydatki o 10 mld i podatki o 10 mld. Co stanie się z produkcją w prostym modelu?',['Wzrośnie o 10 mld','Nie zmieni się','Spadnie o 10 mld','Wzrośnie o 50 mld'],'Wydatki działają w całości, a część podatku ludzie i tak by zaoszczędzili.'],
+['Sektor prywatny ma deficyt i budżet państwa też. Kto to finansuje?',['Zagranica','Bank centralny','Gospodarstwa domowe','Krajowe firmy'],'(S − I) + (T − G) = NX, więc NX jest ujemne i kraj korzysta z kapitału z zewnątrz.'],
+['Co osłabia mnożnik?',['Rosnące zatory płatnicze między firmami','Wyższa skłonność do konsumpcji','Niższa skłonność do oszczędzania','Mniejszy udział importu w zakupach'],'Pieniądze nie docierają dalej, więc kolejne rundy wydatków są mniejsze.']
+]},
+{id:'d_pieniadz',d:1,n:'Pieniądz: funkcje i agregaty',o:'M0, M1, M2, motywy Keynesa',z:'testy i notatki z poprzednich lat; definicje agregatów z ogólnej wiedzy',u:[],
+m:`<h3>Funkcje</h3><ul><li><b>Miernik wartości:</b> cena na metce.</li><li><b>Środek wymiany:</b> płacisz za bułkę.</li><li><b>Środek płatniczy:</b> spłacasz ratę lub podatek.</li><li><b>Środek tezauryzacji:</b> przechowujesz wartość.</li></ul>
+<h3>Agregaty</h3><table><tr><th>Agregat</th><th>Skład</th></tr><tr><td>M0 (baza)</td><td>gotówka i rezerwy banków w banku centralnym</td></tr><tr><td>M1</td><td>gotówka w obiegu i pieniądze na kontach bieżących</td></tr><tr><td>M2</td><td>M1 i lokaty terminowe do 2 lat oraz wkłady z krótkim wypowiedzeniem</td></tr></table>
+<h3>Po co ludzie trzymają pieniądz (Keynes)</h3><ul><li><b>Motyw transakcyjny:</b> na codzienne zakupy.</li><li><b>Przezornościowy:</b> na czarną godzinę.</li><li><b>Spekulacyjny (portfelowy):</b> czekasz na okazję, na przykład na tańsze obligacje.</li></ul>
+<h3>Systemy</h3><p><b>Bimetalizm:</b> złoto i srebro są pieniądzem jednocześnie. <b>Pieniądz fiducjarny</b> nie ma pokrycia w kruszcu i opiera się na zaufaniu.</p>
+<p class="pul">Pułapka: lokata terminowa nie należy do M1. Zaczyna się liczyć w M2.</p>`,
+q:[
+['Co należy do M2, ale nie do M1?',['Roczna lokata terminowa','Pieniądze na koncie bieżącym','Banknoty w portfelu','Monety w sklepowej kasie'],'M1 to gotówka w obiegu i depozyty bieżące.'],
+['Trzymasz 2000 zł na nagłą naprawę auta. Jaki to motyw?',['Przezornościowy','Transakcyjny','Spekulacyjny','Podatkowy'],'Chodzi o nieprzewidziany wydatek.'],
+['PKB rośnie i ludzie potrzebują więcej pieniędzy na zakupy. Który motyw to tłumaczy?',['Transakcyjny','Przezornościowy','Spekulacyjny','Portfelowy'],'Więcej transakcji wymaga większej ilości pieniądza.'],
+['Odkładasz gotówkę, żeby zachować wartość na później. Która to funkcja pieniądza?',['Środek tezauryzacji','Środek wymiany','Miernik wartości','Środek płatniczy'],'Tezauryzacja to przechowywanie wartości.'],
+['Na czym polegał bimetalizm?',['Złoto i srebro były pieniądzem jednocześnie','Do złotych monet dodawano tańszy metal','Banknoty wymieniano wyłącznie na złoto','W obiegu były tylko monety i bez banknotów'],'Oba kruszce działały równolegle jako środek wymiany.'],
+['Co wchodzi w skład bazy monetarnej?',['Gotówka i rezerwy banków w NBP','Kredyty udzielone firmom przez banki','Lokaty terminowe i obligacje skarbowe','Akcje spółek i jednostki funduszy'],'Bazę tworzy bank centralny. Kredyty banków budują szersze agregaty.']
+]},
+{id:'d_nbp',d:1,n:'Narzędzia banku centralnego',o:'RPP, operacje otwartego rynku, rezerwa, BFG',z:'testy i notatki z poprzednich lat; opis BFG i luzowania z ogólnej wiedzy',u:[],
+m:`<p>Bank centralny jest bankiem banków, bankiem państwa i bankiem emisyjnym. W Polsce o stopach decyduje <b>Rada Polityki Pieniężnej</b>.</p>
+<h3>Narzędzia</h3><table><tr><th>Narzędzie</th><th>Więcej pieniądza</th><th>Mniej pieniądza</th></tr><tr><td>Stopy procentowe</td><td>obniżka</td><td>podwyżka</td></tr><tr><td>Operacje otwartego rynku</td><td>bank kupuje papiery</td><td>bank sprzedaje papiery</td></tr><tr><td>Rezerwa obowiązkowa</td><td>niższa stopa</td><td>wyższa stopa</td></tr></table>
+<p>Skup walut też zwiększa ilość pieniądza, bo bank płaci za nie złotymi.</p>
+<h3>Luzowanie ilościowe (QE)</h3><p>Gdy stopy są blisko zera, bank skupuje obligacje na dużą skalę, żeby obniżyć długoterminowe stopy.</p>
+<h3>Reguła Taylora</h3><p>Podpowiada wysokość stopy na podstawie dwóch odchyleń: <b>inflacji od celu</b> i <b>produkcji od potencjału</b>.</p>
+<h3>BFG</h3><p>Bankowy Fundusz Gwarancyjny gwarantuje depozyty do równowartości 100 tys. euro na osobę w banku. Prowadzi też przymusową restrukturyzację banków zagrożonych upadkiem.</p>
+<h3>Bilans banku centralnego</h3><p>Rezerwy walutowe to aktywa. Gotówka w obiegu to pasywa.</p>
+<p class="pul">Pułapka: operacje otwartego rynku należą do polityki pieniężnej. W krążących odpowiedziach bywa błędnie zaznaczona fiskalna.</p>`,
+q:[
+['Co zwiększa ilość pieniądza?',['Zakup obligacji przez bank centralny','Podwyżka stopy rezerwy obowiązkowej','Sprzedaż walut przez bank centralny','Podwyżka stóp procentowych'],'Bank płaci za obligacje i pieniądz trafia na rynek.'],
+['Kto w Polsce ustala stopy procentowe banku centralnego?',['Rada Polityki Pieniężnej','Ministerstwo Finansów','Bankowy Fundusz Gwarancyjny','Komisja Nadzoru Finansowego'],'RPP jest organem NBP.'],
+['Co uwzględnia reguła Taylora?',['Odchylenie inflacji i produkcji','Deficyt budżetu i dług publiczny','Kurs złotego i saldo handlu','Bezrobocie i płacę minimalną'],'Chodzi o odchylenie inflacji od celu i produkcji od potencjału.'],
+['Bank podnosi stopę rezerwy obowiązkowej. Jaki jest skutek?',['Banki mogą udzielić mniej kredytów','Banki muszą obniżyć oprocentowanie','Rośnie ilość gotówki w portfelach','Spada kurs krajowej waluty do zera'],'Większa część depozytów pozostaje zablokowana.'],
+['Za co odpowiada Bankowy Fundusz Gwarancyjny?',['Za ochronę depozytów i ratowanie banków','Za ustalanie stóp i celu inflacyjnego','Za emisję banknotów i monet','Za kontrolę cen usług bankowych'],'Stopy i banknoty to zadania NBP.'],
+['Czym w bilansie banku centralnego jest gotówka w obiegu?',['Pasywem','Aktywem','Kapitałem własnym','Pozycją pozabilansową'],'To zobowiązanie banku. Aktywami są na przykład rezerwy walutowe.']
+]},
+{id:'d_praca',d:1,n:'Rynek pracy: miary i pojęcia',o:'Siła robocza, klin, Beveridge, płaca minimalna',z:'testy i notatki z poprzednich lat; liczby własne',u:[],
+m:`<h3>Kto jest kim</h3><ul><li><b>Zasób siły roboczej</b> = pracujący + bezrobotni.</li><li><b>Bezrobotny</b> nie ma pracy, szuka jej i może ją podjąć.</li><li>Uczeń, emeryt i osoba, która nie szuka pracy, są <b>bierni zawodowo</b>.</li></ul>
+<h3>Wskaźniki</h3><ul><li><b>Stopa bezrobocia</b> = bezrobotni / siła robocza.</li><li><b>Współczynnik aktywności</b> = siła robocza / ludność w danym wieku.</li><li><b>Wskaźnik zatrudnienia</b> = pracujący / ludność w danym wieku.</li></ul>
+<p>Przykład: 90 pracujących i 10 bezrobotnych. Stopa bezrobocia to 10 / 100 = 10%.</p>
+<h3>Pojęcia z testów</h3><ul><li><b>Zniechęcony pracownik:</b> przestaje szukać, bo nie wierzy, że znajdzie. Znika ze statystyki bezrobocia, a aktywność spada.</li><li><b>Bezrobocie klasyczne:</b> płaca jest za wysoka, na przykład przez bardzo wysoką płacę minimalną.</li><li><b>Klin podatkowy:</b> różnica między kosztem pracodawcy a kwotą na rękę.</li><li><b>Krzywa Beveridge’a:</b> gdy jest dużo wakatów, bezrobocie jest zwykle niskie.</li><li><b>Wyższa płaca</b> działa dwojako. Efekt substytucyjny zachęca do pracy, a dochodowy pozwala pracować mniej.</li></ul>
+<p class="pul">Pułapka: stopę bezrobocia dzielisz przez siłę roboczą. Dzielenie przez samych pracujących to częsty błąd w krążących odpowiedziach.</p>`,
+q:[
+['Pracuje 180 osób, a 20 szuka pracy. Ile wynosi stopa bezrobocia?',['10%','11,1%','20%','9%'],'20 / (180 + 20) = 10%. Wynik 11,1% to błędne dzielenie przez samych pracujących.'],
+['Kto należy do siły roboczej?',['Bezrobotny, który szuka pracy','Emeryt, który nie pracuje','Uczeń, który nie szuka pracy','Rentier, który żyje z najmu'],'Siła robocza to pracujący i bezrobotni.'],
+['Bezrobotni tracą nadzieję i przestają szukać pracy. Co się dzieje?',['Spada stopa bezrobocia i aktywność','Rośnie stopa bezrobocia i aktywność','Rośnie wskaźnik zatrudnienia','Rośnie zasób siły roboczej'],'Stają się bierni, więc nie liczą się jako bezrobotni.'],
+['Płaca minimalna rośnie znacznie powyżej produktywności i firmy zwalniają. Jakie to bezrobocie?',['Klasyczne','Frykcyjne','Sezonowe','Koniunkturalne'],'Przyczyną jest zbyt wysoka płaca.'],
+['Co mierzy klin podatkowy?',['Różnicę między kosztem pracy a płacą netto','Różnicę między płacą kobiet i mężczyzn','Udział podatku VAT w cenie towaru','Różnicę między płacą średnią a minimalną'],'Klin tworzą podatek i składki.'],
+['Co pokazuje krzywa Beveridge’a?',['Związek wakatów z bezrobociem','Związek inflacji z bezrobociem','Związek podatków z dochodem państwa','Związek płac z wydajnością'],'Związek inflacji i bezrobocia to krzywa Phillipsa, a podatków i wpływów to krzywa Laffera.'],
+['Po podwyżce pracownik bierze mniej godzin, bo stać go na wolne. Który efekt przeważył?',['Dochodowy','Substytucyjny','Mnożnikowy','Wypierania'],'Efekt substytucyjny skłoniłby go do dłuższej pracy.']
+]},
+{id:'d_panstwo',d:1,n:'Rola państwa i podatki',o:'Funkcje państwa, Laffer, gapowicz, Maastricht',z:'testy i notatki z poprzednich lat; przykłady własne',u:[],
+m:`<h3>Funkcje państwa</h3><ul><li><b>Alokacyjna:</b> dostarcza to, czego nie da rynek, na przykład obronę.</li><li><b>Redystrybucyjna:</b> zmniejsza różnice dochodów, na przykład zasiłkami.</li><li><b>Stabilizacyjna:</b> łagodzi cykl koniunkturalny.</li></ul>
+<h3>Zawodność rynku</h3><ul><li><b>Efekt zewnętrzny:</b> skutek dla osób trzecich. Fabryka truje rzekę (negatywny). Szczepionka chroni też innych (pozytywny).</li><li><b>Dobro publiczne:</b> nikogo nie wykluczysz, a korzystanie jednej osoby nie zabiera go innym. Przykład: latarnia uliczna.</li><li><b>Gapowicz (free rider):</b> korzysta i nie płaci. Dlatego dobra publiczne finansują podatki.</li></ul>
+<h3>Podatki</h3><ul><li><b>Bezpośrednie:</b> PIT, CIT.</li><li><b>Pośrednie:</b> VAT, akcyza. Płacisz je w cenie. VAT daje polskiemu budżetowi największe wpływy.</li><li><b>Krzywa Laffera:</b> powyżej pewnej stawki dalsza podwyżka zmniejsza wpływy, bo ludzie mniej pracują lub ukrywają dochód.</li></ul>
+<h3>Polityka fiskalna</h3><p>Ekspansywna: wyższe wydatki lub niższe podatki. Restrykcyjna: odwrotnie. <b>Deficyt</b> dotyczy jednego roku, <b>dług</b> to suma z wielu lat.</p>
+<h3>Kryteria z Maastricht</h3><p>Niska inflacja, deficyt do 3% PKB, dług do 60% PKB, stabilny kurs, niskie długoterminowe stopy.</p>
+<p class="pul">Pułapka: stopa bezrobocia nie należy do kryteriów z Maastricht.</p>`,
+q:[
+['Czego nie ma w kryteriach z Maastricht?',['Stopy bezrobocia','Stopy inflacji','Długu publicznego','Stabilności kursu'],'Kryteria dotyczą cen, finansów publicznych, kursu i stóp.'],
+['Mieszkaniec korzysta z oświetlenia podwórka, ale nie dorzuca się do rachunku. Jak go nazwiesz?',['Gapowiczem','Rentierem','Arbitrem','Spekulantem'],'Nie da się go wykluczyć z korzystania.'],
+['Rząd podnosi stawkę z 60% do 80%, a wpływy maleją. Co to tłumaczy?',['Krzywa Laffera','Krzywa Phillipsa','Krzywa Beveridge’a','Krzywa Lorenza'],'Za wysoka stawka zniechęca do pracy i zachęca do unikania podatku.'],
+['Który podatek jest pośredni?',['Akcyza','PIT','CIT','Podatek od spadku'],'Płacisz ją w cenie paliwa lub alkoholu.'],
+['Państwo wypłaca zasiłki najuboższym z podatków bogatszych. Którą funkcję pełni?',['Redystrybucyjną','Stabilizacyjną','Alokacyjną','Emisyjną'],'Chodzi o zmniejszenie różnic dochodów.'],
+['Czym różni się dług od deficytu?',['Dług to suma z wielu lat, deficyt dotyczy roku','Dług dotyczy tylko firm, a deficyt państwa','Dług dotyczy jednego roku, a deficyt wielu lat','Dług powstaje w kraju, deficyt za granicą'],'Każdy roczny deficyt powiększa dług.'],
+['Pszczoły z pasieki zapylają sad sąsiada. Co to jest?',['Pozytywny efekt zewnętrzny','Negatywny efekt zewnętrzny','Dobro publiczne','Podatek pośredni'],'Sąsiad zyskuje, choć za to nie płaci.']
+]},
+{id:'d_ceny',d:1,n:'Inflacja: skutki i skrajności',o:'Hiperinflacja, Fisher, kto traci',z:'testy i notatki z poprzednich lat; próg hiperinflacji i dane o Węgrzech z ogólnej wiedzy',u:[],
+m:`<h3>Miary</h3><p><b>CPI</b> mierzy ceny koszyka przeciętnego gospodarstwa. <b>HICP</b> to wersja unijna, porównywalna między krajami. <b>Inflacja bazowa</b> pomija ceny, które mocno się wahają, na przykład żywności i energii.</p>
+<h3>Realna stopa procentowa</h3><p><b>Stopa nominalna − inflacja.</b> Lokata 5% przy inflacji 10% daje realnie około −5%. Oszczędzający traci.</p>
+<p><b>Efekt Fishera:</b> gdy rośnie oczekiwana inflacja, rosną też stopy nominalne.</p>
+<h3>Kto zyskuje, kto traci</h3><ul><li>Nieoczekiwana inflacja pomaga <b>dłużnikom</b> ze stałym oprocentowaniem.</li><li>Tracą wierzyciele, oszczędzający i osoby ze stałym dochodem.</li><li>Zyskuje też państwo, bo realnie spada jego dług. Utratę wartości gotówki nazywa się <b>podatkiem inflacyjnym</b>.</li></ul>
+<h3>Hiperinflacja</h3><p>Ceny rosną o ponad 50% miesięcznie. Zwykle powstaje, gdy państwo pokrywa deficyt drukowaniem pieniędzy. Najwyższą zanotowano na Węgrzech w 1946 roku.</p>
+<h3>Deflacja</h3><p>Ceny spadają, więc ludzie odkładają zakupy, a realny ciężar długu rośnie.</p>
+<h3>Efekt drugiej rundy</h3><p>Ceny rosną, pracownicy żądają podwyżek, firmy przenoszą koszt na ceny.</p>
+<p class="pul">Pułapka: dezinflacja to wolniejszy wzrost cen. Deflacja to ich spadek.</p>`,
+q:[
+['Oprocentowanie lokaty wynosi 7%, a inflacja 4%. Ile wynosi w przybliżeniu realna stopa?',['3%','11%','28%','−3%'],'7 − 4 = 3.'],
+['Kto zyskuje na nieoczekiwanie wysokiej inflacji?',['Dłużnik z kredytem o stałej stopie','Emeryt z oszczędnościami w gotówce','Bank, który pożyczył na stałą stopę','Pracownik z zamrożoną pensją'],'Oddaje pieniądze, które są mniej warte.'],
+['Co najczęściej wywołuje hiperinflację?',['Druk pieniędzy na pokrycie deficytu','Obniżka podatków w okresie wzrostu','Wzrost wydajności pracy w przemyśle','Zbyt wysokie stopy procentowe'],'Pieniądza przybywa znacznie szybciej niż towarów.'],
+['Rosną oczekiwania inflacyjne i banki podnoszą oprocentowanie. Jak to się nazywa?',['Efekt Fishera','Efekt wypierania','Efekt drugiej rundy','Efekt mnożnikowy'],'Stopa nominalna podąża za oczekiwaną inflacją.'],
+['Po wzroście cen związki wywalczyły podwyżki, a firmy podniosły ceny jeszcze raz. Co to jest?',['Efekt drugiej rundy','Efekt wypierania','Efekt substytucyjny','Dezinflacja'],'Pierwszy wzrost cen uruchomił kolejny przez płace.'],
+['Czego nie obejmuje inflacja bazowa?',['Cen żywności i energii','Cen usług i ubrań','Cen mebli i leków','Cen biletów i książek'],'Pomija ceny, które zmieniają się gwałtownie i zależą od pogody lub rynku ropy.']
+]},
+{id:'d_kryzys',d:1,n:'Kryzysy: słowa z testów',o:'NINJA, Glass-Steagall, czarny łabędź, stagflacja',z:'testy z poprzednich lat; daty i opis z ogólnej wiedzy',u:[],
+m:`<ul><li><b>NINJA:</b> „no income, no job, no assets”. Klient bez dochodu, pracy i majątku. Kredyty hipoteczne dla takich osób przyczyniły się do kryzysu 2008 roku.</li><li><b>Ustawa Glassa-Steagalla (USA, 1933):</b> rozdzieliła bankowość depozytową i inwestycyjną. Kluczowe przepisy uchylono w 1999 roku.</li><li><b>Czarny łabędź</b> (Nassim Taleb): zdarzenie rzadkie, o ogromnych skutkach, które po fakcie wydaje się oczywiste.</li><li><b>Antykruchość:</b> system, który dzięki wstrząsom staje się silniejszy.</li><li><b>Stagflacja:</b> stagnacja i inflacja jednocześnie. Przykład: szok naftowy z lat 70.</li><li><b>PIIGS:</b> Portugalia, Włochy, Irlandia, Grecja, Hiszpania. Kraje z problemami w kryzysie zadłużenia strefy euro.</li></ul>
+<h3>Jak powstał kryzys 2008</h3><ol><li>Tani kredyt i rosnące ceny domów.</li><li>Kredyty dla ludzi, których na nie nie było stać.</li><li>Banki sprzedawały te kredyty dalej w pakietach.</li><li>Ceny domów spadły, a pakiety straciły wartość.</li><li>Banki przestały sobie ufać i ograniczyły kredyt.</li></ol>
+<h3>Korzyść Pareto</h3><p>Zmiana, na której ktoś zyskuje, a nikt nie traci. Dwoje uczniów wymienia się kanapkami, bo każdy woli tę drugą.</p>
+<p class="pul">Pułapka: stagflacji nie da się wyleczyć samym popytem. Pobudzanie podnosi inflację, a hamowanie pogłębia recesję.</p>`,
+q:[
+['Kogo oznacza skrót NINJA?',['Klienta bez dochodu, pracy i majątku','Bank bez kapitału, rezerw i nadzoru','Państwo bez rezerw walutowych','Inwestora, który gra na spadki'],'Skrót pochodzi od „no income, no job, no assets”.'],
+['Co zrobiła ustawa Glassa-Steagalla?',['Rozdzieliła dwa rodzaje bankowości','Ustaliła najwyższy deficyt budżetu USA','Wprowadziła wspólną walutę w Europie','Zakazała bankom udzielania hipotek'],'Chodzi o bankowość depozytową i inwestycyjną. Oszczędności klientów miały nie finansować ryzykownych inwestycji.'],
+['Bezrobocie rośnie, produkcja stoi, a ceny szybko idą w górę. Jak to nazwiesz?',['Stagflacja','Deflacja','Dezinflacja','Ekspansja'],'Typową przyczyną jest szok podażowy.'],
+['Co cechuje „czarnego łabędzia”?',['Rzadkość i ogromne skutki','Regularność i małe skutki','Pełna przewidywalność terminu','Wpływ tylko na handel zagraniczny'],'Po fakcie ludzie uznają takie zdarzenie za oczywiste.'],
+['Kiedy zachodzi korzyść Pareto?',['Gdy ktoś zyskuje, a nikt nie traci','Gdy wszyscy tracą po równo','Gdy zysk jednych pokrywa straty innych','Gdy państwo wyrównuje dochody'],'Jeśli choć jedna osoba traci, nie jest to korzyść Pareto.']
+]},
+{id:'d_handel',d:1,n:'Handel i przewaga komparatywna',o:'Ricardo, cła, eksport i import',z:'testy i notatki z poprzednich lat; liczby własne, definicje z ogólnej wiedzy',u:[],
+m:`<h3>Przewaga absolutna i komparatywna</h3><ul><li><b>Absolutna:</b> robisz coś mniejszym nakładem niż inni.</li><li><b>Komparatywna:</b> rezygnujesz przy tym z mniejszej ilości innych dóbr. Liczy się koszt alternatywny.</li></ul>
+<p>Przykład na godzinę pracy:</p><table><tr><th>Kraj</th><th>Wino</th><th>Ser</th></tr><tr><td>A</td><td>6</td><td>3</td></tr><tr><td>B</td><td>1</td><td>2</td></tr></table>
+<p>Kraj A jest lepszy w obu. Jeden ser kosztuje go 2 wina, a kraj B tylko pół wina. Kraj B ma więc przewagę komparatywną w serze, a A w winie. Handel opłaca się obu.</p>
+<h3>Protekcjonizm</h3><p>Ochrona krajowych firm: cła, kwoty (limity ilości), subsydia, normy techniczne. Zyskują chronieni producenci. Konsument płaci więcej, a partner może odpowiedzieć tym samym.</p>
+<h3>Od czego zależą</h3><ul><li><b>Import</b> rośnie, gdy rośnie dochód w kraju.</li><li><b>Eksport</b> zależy od dochodu za granicą. W prostym modelu nie zależy od dochodu krajowego.</li></ul>
+<p class="pul">Pułapka: kraj gorszy we wszystkim nadal ma przewagę komparatywną w tym, w czym jest gorszy najmniej.</p>`,
+q:[
+['Co decyduje o przewadze komparatywnej?',['Niższy koszt alternatywny','Większa liczba ludności','Niższy kurs waluty','Wyższy PKB na mieszkańca'],'Liczy się to, z czego trzeba zrezygnować.'],
+['W godzinę kraj robi 4 koszule albo 2 pary butów. Ile kosztuje go jedna para butów?',['2 koszule','Pół koszuli','4 koszule','8 koszul'],'4 koszule za 2 pary, czyli 2 koszule za jedną parę.'],
+['Co nie jest narzędziem protekcjonizmu?',['Zniesienie ceł na import','Limit ilości importu','Dopłata do krajowej produkcji','Surowa norma dla obcych towarów'],'Zniesienie ceł to liberalizacja handlu.'],
+['Kto najczęściej płaci za wprowadzenie cła?',['Krajowi konsumenci w wyższych cenach','Krajowi producenci w niższych zyskach','Bank centralny z rezerw walutowych','Pracownicy chronionej branży'],'Drożeje import, a krajowe firmy też mogą podnieść ceny.'],
+['Od czego w prostym modelu zależy import?',['Od dochodu w kraju','Od dochodu za granicą','Od liczby banków','Od konsumpcji autonomicznej'],'Bogatsi mieszkańcy kupują więcej, także z zagranicy.']
+]}
+);

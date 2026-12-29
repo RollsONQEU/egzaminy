@@ -254,6 +254,24 @@ const G = {
     }
     return mk(3, `Średnia to ${m}, odchylenie standardowe ${s}, wynik osoby ${f(x)}. Ile wynosi z-score?`, op(z), [op(-z), op(z + (z === -.5 ? -1 : .5)), op(z * 2), op(z * s)], ['z = (wynik − średnia) / odchylenie', `(${f(x)} − ${m}) / ${s} = ${f(x - m)} / ${s} = ${zn(z)}`, z > 0 ? 'Plus, więc powyżej średniej' : 'Minus, więc poniżej średniej'], { d: { m, s, z, x } });
   },
+  indeks() {
+    const a = los([100, 200, 400, 500]), p = los([10, 20, 30, 40, 50, -10, -20, -30]), b = a * (1 + p / 100), c = Math.round(a + (b - a) * .6), I = b / a, sl = p > 0 ? 'wzrost' : 'spadek', nie = p > 0 ? 'spadek' : 'wzrost';
+    return mk(2, `Liczba klientów w kolejnych latach. Oblicz indeks jednopodstawowy dla 2024 roku, podstawa to 2022. Co oznacza?${tab(['Rok', 'Klienci'], [[2022, a], [2023, c], [2024, Math.round(b)]])}`,
+      `${f(I)}, czyli ${sl} o ${Math.abs(p)}%`, [`${f(b / c)}, czyli ${sl} o ${f(Math.abs(b / c - 1) * 100, 1)}%`, `${f(I)}, czyli wzrost o ${f(I * 100)}%`, `${f(a / b)}, czyli ${nie} o ${f(Math.abs(a / b - 1) * 100, 1)}%`, `${f(I)}, czyli ${nie} o ${Math.abs(p)}%`],
+      [`Podziel rok badany przez bazowy: ${Math.round(b)} / ${a} = ${f(I)}`, `Odejmij 1: ${f(I)} − 1 = ${f(I - 1)}`, `Zamień na procenty: ${sl} o ${Math.abs(p)}%`], { p: 'Indeks 1,3 to wzrost o 30%, nie o 130%.', d: { a, b, p } });
+  },
+  tempo() {
+    const g = los([5, 10, 20, 30, 50]), a = 400, b = Math.round(a * (1 + g / 100) ** 2), c = Math.round(a + (b - a) * los([.3, .4, .6, .7])), t = (b / a - 1) * 100;
+    return mk(3, `Liczba pracowników w kolejnych latach. Ile wynosi średnie roczne tempo zmian?${tab(['Rok', 'Pracownicy'], [[2022, a], [2023, c], [2024, b]])}`,
+      `${g}%`, [`${f(t / 2)}%`, `${f(t)}%`, `${f(t / 3)}%`], [`Policz indeks całego okresu: ${b} / ${a} = ${f(b / a, 4)}`, 'Są 3 lata, ale 2 zmiany. Wyciągasz pierwiastek drugiego stopnia.', `√${f(b / a, 4)} = ${f(1 + g / 100)}`, `${f(1 + g / 100)} − 1 = ${f(g / 100)}, czyli ${g}% rocznie`],
+      { p: 'Stopień pierwiastka to liczba zmian, czyli o jeden mniej niż liczba lat.', d: { a, b, g } });
+  },
+  sredniaP() {
+    const h = los([2, 4, 10]), w = los([[1, 3, 4, 2], [2, 3, 4, 1], [4, 3, 2, 1], [1, 2, 3, 4], [2, 5, 2, 1]]).map(x => x * 10), x = w.map((_, i) => i * h + h / 2), S = suma(x.map((v, i) => v * w[i])), m = S / 100;
+    return mk(3, `Koszt usług w tys. zł. Oblicz średnią z szeregu przedziałowego.${tab(['Koszt', 'Liczba usług'], w.map((v, i) => [`${i * h}–${(i + 1) * h}`, v]))}`,
+      `${f(m)} tys. zł`, [`${f(m - h / 2)} tys. zł`, `${f(m + h / 2)} tys. zł`, `${f(2 * h)} tys. zł`, `${f(m + h)} tys. zł`], [`Weź środki przedziałów: ${lista(x)}`, `Pomnóż przez liczebności i dodaj: ${x.map((v, i) => `${f(v)}·${w[i]}`).join(' + ')} = ${f(S)}`, `Podziel przez liczbę usług: ${f(S)} / 100 = ${f(m)}`],
+      { p: 'Do obliczeń bierzesz środek przedziału, a nie jego początek lub koniec.', d: { x, w } });
+  },
   cv() {
     const a = los([100, 200, 400, 500]), b = los([10, 20, 40]), ca = los([5, 10, 15, 20]), cb = los([25, 30, 40, 50]), sa = a * ca / 100, sb = b * cb / 100; if (sa <= sb) return null;
     const zam = Math.random() < .5, [A, B] = zam ? ['B', 'A'] : ['A', 'B'], w = [[A, a, f(sa)], [B, b, f(sb)]]; if (zam) w.reverse();
@@ -326,7 +344,34 @@ const T = [
 ['skale','Kodujesz kobieta = 1, mężczyzna = 2 i liczysz średnią. Gdzie jest błąd?','Liczby są tu tylko etykietami',['Kody powinny być od zera','Trzeba użyć średniej ważonej','Nie ma błędu'],'Płeć to skala nominalna. Wolno liczyć częstości i modę.'],
 ['skale','Co odróżnia skalę ilorazową od przedziałowej?','Prawdziwe zero, które oznacza brak cechy',['Równe odstępy','Możliwość ustawienia kolejności','Liczby zamiast nazw'],'Równe odstępy mają obie. Tylko ilorazowa pozwala mówić „dwa razy więcej”.'],
 ['skale','Ułóż skale od najsłabszej do najmocniejszej.','Nominalna, porządkowa, przedziałowa, ilorazowa',['Porządkowa, nominalna, ilorazowa, przedziałowa','Ilorazowa, przedziałowa, porządkowa, nominalna','Nominalna, przedziałowa, porządkowa, ilorazowa'],'Każda kolejna potrafi wszystko, co poprzednia, i coś więcej.'],
-['skale','Zamieniasz dochód w zł na „niski, średni, wysoki”. Co tracisz?','Dokładne wartości i proporcje między nimi',['Nic','Liczbę badanych','Populację'],'Z wyższej skali można zejść do niższej, ale informacja przepada.']
+['skale','Zamieniasz dochód w zł na „niski, średni, wysoki”. Co tracisz?','Dokładne wartości i proporcje między nimi',['Nic','Liczbę badanych','Populację'],'Z wyższej skali można zejść do niższej, ale informacja przepada.'],
+// Z poprzednich lat. Dopisuj zawsze na końcu, postęp zapisuje się po numerze pytania.
+['cechy','Liczba dzieci w rodzinie to zmienna:','Ilościowa skokowa (dyskretna)',['Ilościowa ciągła','Jakościowa nominalna','Jakościowa porządkowa'],'Można mieć 2 lub 3 dzieci, nic pomiędzy.'],
+['cechy','Która zmienna jest ciągła?','Czas dojazdu na uczelnię',['Liczba kursów w semestrze','Liczba samochodów w domu','Miejsce zamieszkania'],'Czas może mieć dowolną wartość, na przykład 27,5 minuty.'],
+['cechy','Badasz tylko studentów jednej uczelni. Czym jest nazwa uczelni w tym badaniu?','Cechą stałą',['Cechą zmienną','Zmienną ciągłą','Jednostką statystyczną'],'U wszystkich jest taka sama, więc nie ma czego analizować.'],
+['cechy','Miejsce zamieszkania (miasto, wieś, zagranica) zapisujesz jako kilka kolumn z 0 i 1. Co tworzysz?','Zmienne dummy',['Zmienne ciągłe','Kwartyle','Szereg czasowy'],'Każda kategoria dostaje własną kolumnę 0/1.'],
+['cechy','Pytasz o hobby i można zaznaczyć kilka. Co może się stać z procentami?','Suma może przekroczyć 100%',['Suma zawsze wynosi 100%','Suma zawsze wynosi 50%','Procentów nie da się policzyć'],'Kategorie są nierozłączne, więc jedna osoba liczy się kilka razy.'],
+['cechy','Co oznaczają symbole N i n?','N to populacja, n to próba',['N to próba, n to populacja','N to średnia, n to mediana','N to wariancja, n to odchylenie'],'Duża litera oznacza całą zbiorowość.'],
+['cechy','Osoby do badania wylosowano z rejestru PESEL. Jaka to próba?','Losowa',['Kwotowa','Wygodna','Ochotnicza'],'Rejestr jest listą całej populacji i z niej się losuje.'],
+['cechy','Ankieter ma znaleźć 50 kobiet i 50 mężczyzn, tak jak w strukturze populacji. Jaka to próba?','Kwotowa',['Losowa prosta','Ochotnicza','Pełna'],'Proporcje się zgadzają, ale konkretne osoby wybiera ankieter.'],
+['zaleznosc','Jaki zakres ma współczynnik korelacji Pearsona?','Od −1 do 1',['Od 0 do 1','Od 0 do 100','Od −100 do 100'],'Znak pokazuje kierunek, a odległość od zera siłę.'],
+['zaleznosc','Która korelacja jest najsilniejsza?','r = −0,85',['r = 0,60','r = 0,10','r = −0,30'],'Siłę ocenia się po wartości bez znaku.'],
+['zaleznosc','Badasz związek płci z posiadaniem konta (tak/nie). Którą miarę wybierzesz?','V Cramera',['r Pearsona','rho Spearmana','Średnią geometryczną'],'Obie zmienne są nominalne.'],
+['zaleznosc','Badasz związek wykształcenia z oceną zadowolenia w skali 1–5. Którą miarę wybierzesz?','rho Spearmana',['r Pearsona','Współczynnik zmienności','Kurtozę'],'Spearman działa na rangach, więc pasuje do zmiennych porządkowych.'],
+['zaleznosc','Kiedy Pearson jest złym wyborem?','Gdy zmienne są nominalne',['Gdy związek jest liniowy','Gdy zmienne są ilościowe','Gdy korelacja jest ujemna'],'Pearson wymaga zmiennych liczbowych i związku liniowego.'],
+['zaleznosc','Staż i satysfakcja mają r = 0,39. Czy dłuższy staż powoduje większą satysfakcję?','Tego z korelacji nie wiadomo',['Tak, bo r jest dodatnie','Tak, bo r jest większe od 0,3','Nie, bo r musi wynosić 1'],'Korelacja pokazuje współwystępowanie, a nie przyczynę.'],
+['zaleznosc','Im więcej godzin pracy, tym niższa średnia ocen. Jaki znak ma korelacja?','Ujemny',['Dodatni','Zerowy','Zależy od liczby osób'],'Jedna wartość rośnie, druga maleje.'],
+['dynamika','Indeks sprzedaży wynosi 1,09. Co to znaczy?','Wzrost o 9%',['Wzrost o 109%','Wzrost o 90%','Spadek o 9%'],'(1,09 − 1) · 100% = 9%.'],
+['dynamika','Indeks wynosi 0,8. Co to znaczy?','Spadek o 20%',['Spadek o 80%','Wzrost o 80%','Wzrost o 8%'],'(0,8 − 1) · 100% = −20%.'],
+['dynamika','Porównujesz każdy rok z poprzednim. Jakie to indeksy?','Łańcuchowe',['Jednopodstawowe','Harmoniczne','Pozycyjne'],'W jednopodstawowych każdy rok porównuje się z tym samym rokiem bazowym.'],
+['dynamika','Której średniej użyjesz do średniego tempa zmian w czasie?','Geometrycznej',['Arytmetycznej','Harmonicznej','Ważonej'],'Zmiany w kolejnych latach mnożą się przez siebie.'],
+['dynamika','Zatrudnienie wzrosło ze 120 do 130 osób. Ile wynosi przyrost absolutny?','10 osób',['8,3%','1,08','130 osób'],'Przyrost absolutny to różnica w jednostkach. 8,3% to przyrost względny.'],
+['wydruk','W wydruku percentyl 25 wynosi 126 zł. Co to znaczy?','25% wartości to najwyżej 126 zł',['25% wartości to co najmniej 126 zł','Co czwarta wartość to dokładnie 126 zł','Średnia z 25 wartości to 126 zł'],'Percentyl odcina podany procent najniższych wartości.'],
+['wydruk','Jakie środki ma co najmniej 40% najzamożniejszych? Który percentyl odczytasz?','60. percentyl',['40. percentyl','4. percentyl','90. percentyl'],'Powyżej 60. percentyla zostaje 40% osób.'],
+['wydruk','Skośność wynosi 1,2, a średnia jest większa od mediany. Jaki to rozkład?','Prawoskośny',['Lewoskośny','Symetryczny','Płaski'],'Ogon wysokich wartości ciągnie średnią w górę.'],
+['wydruk','Średnia to 200 zł, a odchylenie 100 zł. Ile wynosi współczynnik zmienności?','50%',['2%','200%','100%'],'100 / 200 = 0,5.'],
+['wydruk','P25 = 130, P75 = 250. Ile wynosi rozstęp ćwiartkowy?','120',['380','190','60'],'250 − 130 = 120. Połowa tej liczby to odchylenie ćwiartkowe.'],
+['wydruk','Ze średnią podaje się odchylenie standardowe. Co podaje się z medianą?','Kwartyle',['Wariancję','Dominantę','Średnią geometryczną'],'Mediana i kwartyle to miary pozycyjne.']
 ];
 const teoria = i => { const q = T[i]; return { typ: 't' + i, kat: q[0], pkt: 1, t: q[1], o: [q[2], ...q[3]], w: [q[4]] }; };
 function gen(typ) {
@@ -379,7 +424,9 @@ const TEMATY = [
   { id: 'pr', n: 'Wariancja próby', o: 'Dzielenie przez n − 1', g: ['proba', 'proba', 'wariancja'], ile: 3, dod: 1 },
   { id: 'cv', n: 'Współczynnik zmienności', o: 'Porównanie przy różnych średnich', g: ['cv'], ile: 4, dod: 1 },
   { id: 'prz', n: 'Dominanta i mediana z przedziałów', o: 'Interpolacja', g: ['dominantaP', 'medianaP'], ile: 4, dod: 1 },
-  { id: 'kwz', n: 'Kwartyle wzorem', o: 'h = p · (n + 1)', g: ['kwartylWzor'], ile: 3, dod: 1 }
+  { id: 'kwz', n: 'Kwartyle wzorem', o: 'h = p · (n + 1)', g: ['kwartylWzor'], ile: 3, dod: 1 },
+  { id: 'ind', n: 'Indeksy i średnie tempo', o: 'Zmiana w czasie, z dawnych testów', g: ['indeks', 'tempo'], ile: 4, dod: 1 },
+  { id: 'srp', n: 'Średnia z przedziałów', o: 'Środki przedziałów, z dawnych testów', g: ['sredniaP'], ile: 3, dod: 1 }
 ];
 const TEST = ['wariancja', 'wazona', 'ksztalt', 'kwartyle', 'iqrZnaczenie', 'moda', 'kurtoza', 'zscore', 'sklepy'];
 const TEST_PLUS = ['skala', 'skala', 'proba', 'wazona', 'ksztalt', 'iqr', 'bladMody', 'skosnoscWzor', 'zscore', 'cv', 'dominantaP', 'medianaP', 'sklepy'];

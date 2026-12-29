@@ -89,6 +89,7 @@ nav button.a{color:var(--akcent);box-shadow:inset 0 2px var(--akcent)}
 .fr>span:first-child{border-bottom:1.4px solid var(--tusz);padding:0 5px 2px}.fr>span:last-child{padding:2px 5px 0}
 .sc .prz{color:var(--szary)}.sc table{font-size:14px}.sc .ramka table{min-width:520px}.sc .para td:first-child{color:var(--szary);width:34%}
 .sc .blok{background:var(--akcent-tlo);border-radius:12px;padding:13px 15px;margin-top:16px;font-size:15px}.sc .etykieta{display:block;font-weight:700;margin-bottom:4px}
+.sc .karta ul{margin:6px 0 6px 20px}
 </style>
 </head>
 <body>
@@ -135,6 +136,9 @@ Dane symetryczne: średnia i odchylenie standardowe.<br>
 Kategorie, np. ulubiona aplikacja: moda.<br>
 Porównanie dwóch grup o różnych średnich: CV.<br>
 Wynik jednej osoby na tle grupy: z-score.</div>
+<h2>Z poprzednich lat</h2><div><div class="karta"><h3>Rodzaje zmiennych</h3><ul><li><b>Skokowa:</b> liczysz sztuki. Liczba dzieci.</li><li><b>Ciągła:</b> dowolna wartość. Czas, waga.</li><li><b>Zero-jedynkowa:</b> 1 oznacza „tak”, 0 oznacza „nie”.</li><li><b>Dummy:</b> kilka kolumn 0/1 dla jednej cechy z wieloma kategoriami.</li><li><b>Cecha stała:</b> u wszystkich taka sama, nie analizujesz jej.</li></ul></div><div class="karta"><h3>Którą korelację wybrać</h3><ul><li><b>r Pearsona:</b> dwie zmienne ilościowe, związek liniowy.</li><li><b>rho Spearmana:</b> zmienne porządkowe.</li><li><b>V Cramera:</b> zmienne nominalne.</li></ul>
+<p>Pearson i Spearman mają zakres od −1 do 1, a V Cramera od 0 do 1. Korelacja nie dowodzi przyczyny.</p></div><div class="karta"><h3>Zmiany w czasie</h3><ul><li><b>Indeks jednopodstawowy:</b> rok badany / rok bazowy.</li><li><b>Indeks łańcuchowy:</b> rok badany / rok poprzedni.</li><li><b>Zmiana w procentach:</b> (indeks − 1) · 100%.</li><li><b>Średnie tempo:</b> pierwiastek z (ostatni / pierwszy), stopień to liczba zmian, potem minus 1.</li></ul>
+<p>Przykład: 100, 110, 121. 121 / 100 = 1,21. Dwie zmiany, więc √1,21 = 1,1, czyli 10% rocznie.</p></div><div class="karta"><h3>Średnia z przedziałów</h3><p>Środek przedziału razy liczebność, dodajesz, dzielisz przez liczbę obserwacji.</p></div></div>
 </template>
 <script src="zadania.js"></script>
 <script>
@@ -515,11 +519,13 @@ function vZad(){
   M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{const t=Z.TEMATY.find(x=>x.id===b.dataset.t);if(t.sesja&&Z[t.sesja])startGotowe('zadania',t.n,Z[t.sesja](),{temat:t.id});else start('zadania',t.n,typyTematu(t),{temat:t.id})});
   if(p)document.getElementById('pow').onclick=()=>start('zadania','Do powtórki',Z.miesz(Object.keys(D.pow)).slice(0,8),{});
 }
-const KAT={podstawy:'Podstawowe pojęcia',proby:'Rodzaje prób',srodek:'Średnia, mediana, moda',rozrzut:'Rozrzut',polozenie:'Kwantyle i z-score',ksztalt:'Kształt rozkładu',skale:'Skale pomiarowe'};
+const KAT={podstawy:'Podstawowe pojęcia',proby:'Rodzaje prób',srodek:'Średnia, mediana, moda',rozrzut:'Rozrzut',polozenie:'Kwantyle i z-score',ksztalt:'Kształt rozkładu',skale:'Skale pomiarowe',cechy:'Rodzaje zmiennych i prób',zaleznosc:'Korelacja',dynamika:'Indeksy, zmiany w czasie',wydruk:'Czytanie wydruku'};
+// Działy z testów z poprzednich lat. Nie wchodzą do testu „Jak na kolokwium”
+const DAWNE=['cechy','zaleznosc','dynamika','wydruk'],KOL=k=>k!=='skale'&&!DAWNE.includes(k);
 function vTeo(){
   const n=Z.T.length,u=Z.T.filter((_,i)=>D.t['t'+i]===1).length;
   M.innerHTML=`<h2>Teoria</h2><p class="opis">Umiesz ${u} z ${n} pytań. Runda bierze najpierw te, których jeszcze nie umiesz.</p>
-  <button class="glowny" id="r">Runda 10 pytań</button><h3>Albo wybierz dział</h3>${Object.keys(KAT).map(k=>{const a=Z.T.map((q,i)=>[q,i]).filter(x=>x[0][0]===k);const ok=a.filter(x=>D.t['t'+x[1]]===1).length;return `<button class="kafel" data-k="${k}"><span><b>${KAT[k]}</b></span><span class="stan ${ok===a.length?'ok':''}">${ok}/${a.length}</span></button>`}).join('')}`;
+  <button class="glowny" id="r">Runda 10 pytań</button><h3>Albo wybierz dział</h3>${Object.keys(KAT).map(k=>{const a=Z.T.map((q,i)=>[q,i]).filter(x=>x[0][0]===k);const ok=a.filter(x=>D.t['t'+x[1]]===1).length;return `${k==='cechy'?'<h3>Z poprzednich lat</h3><p class="opis">Było w dawnych testach. Krótkie wyjaśnienie jest na końcu Ściągi.</p>':''}<button class="kafel" data-k="${k}"><span><b>${KAT[k]}</b></span><span class="stan ${ok===a.length?'ok':''}">${ok}/${a.length}</span></button>`}).join('')}`;
   const ids=f=>Z.miesz(Z.T.map((q,i)=>[q,i]).filter(f).map(x=>'t'+x[1]));
   document.getElementById('r').onclick=()=>start('teoria','Teoria',ids(()=>1).sort((a,b)=>(D.t[a]||0)-(D.t[b]||0)).slice(0,10),{});
   M.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>start('teoria',KAT[b.dataset.k],ids(x=>x[0][0]===b.dataset.k),{}));
@@ -530,7 +536,7 @@ function vTest(){
   <button class="kafel" id="a"><span><b>Jak na kolokwium</b><small>19 pytań, 40 punktów, 10 teorii i 9 zadań</small></span></button>
   <button class="kafel" id="b"><span><b>Szerszy zakres</b><small>20 pytań, też skale, próba, CV i przedziały</small></span></button>
   ${D.testy.length?`<h3>Twoje wyniki</h3><table><tr><th>Kiedy</th><th>Test</th><th>Punkty</th></tr>${D.testy.slice(-10).reverse().map(t=>`<tr><td>${t.d}</td><td>${t.n}</td><td>${t.p} z ${t.m} (${Math.round(t.p/t.m*100)}%)</td></tr>`).join('')}</table>`:''}`;
-  document.getElementById('a').onclick=()=>start('test','Jak na kolokwium',losTeoria(10,k=>k!=='skale').concat(Z.TEST),{test:1});
+  document.getElementById('a').onclick=()=>start('test','Jak na kolokwium',losTeoria(10,KOL).concat(Z.TEST),{test:1});
   document.getElementById('b').onclick=()=>start('test','Szerszy zakres',losTeoria(7,()=>1).concat(Z.TEST_PLUS),{test:1});
 }
 function vSc(){M.innerHTML='<div class="sc"></div>';const c=M.firstChild;c.appendChild(document.getElementById('sc').content.cloneNode(true));c.querySelectorAll('table:not(.para)').forEach(t=>{const r=document.createElement('div');r.className='ramka';t.replaceWith(r);r.appendChild(t)})}
@@ -578,7 +584,7 @@ function vKon(){
     const tm=s.temat&&Z.TEMATY.find(x=>x.id===s.temat);
     if(tm&&tm.sesja&&Z[tm.sesja]){startGotowe(s.skad,s.tyt,Z[tm.sesja](),{temat:s.temat});return}
     let t=a.map(z=>z.typ);
-    if(s.test)t=(s.tyt==='Szerszy zakres'?losTeoria(7,()=>1).concat(Z.TEST_PLUS):losTeoria(10,k=>k!=='skale').concat(Z.TEST));
+    if(s.test)t=(s.tyt==='Szerszy zakres'?losTeoria(7,()=>1).concat(Z.TEST_PLUS):losTeoria(10,KOL).concat(Z.TEST));
     start(s.skad,s.tyt,t,{test:s.test,temat:s.temat})};
 }
 /* kalkulator */
