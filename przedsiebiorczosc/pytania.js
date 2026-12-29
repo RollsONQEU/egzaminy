@@ -1,6 +1,6 @@
 // q: [treść, [poprawna, zła, zła, zła], wyjaśnienie]. Apka miesza odpowiedzi sama. z: źródło tematu.
 window.APKA={klucz:'egz_prz_v1',test:40,prog:24,
-BRAKI:['Innowacje i ich typy','Biznesplan'],
+BRAKI:['Innowacje i ich typy','Biznesplan','Rozwój firmy','Finansowanie biznesu','Umiędzynarodowienie'],
 TEMATY:[
 {id:'prawo',nr:1,n:'Przedsiębiorca w prawie',o:'Prawo przedsiębiorców i Kodeks cywilny',z:'wykład 1; przykłady pytań własne',
 m:`<p><b>Działalność gospodarcza</b> (art. 3 Prawa przedsiębiorców) to <b>zorganizowana</b> działalność <b>zarobkowa</b>, wykonywana <b>we własnym imieniu</b> i w sposób <b>ciągły</b>. Zapamiętaj cztery cechy.</p>
