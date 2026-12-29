@@ -60,6 +60,7 @@ q:[
 ['Rocznik, który zaczął studia w 2020, badasz co roku na nowo wylosowanej próbie. To badanie:',['kohortowe','panelowe','trendu','porównawcze'],'Jeden rocznik, różne osoby, wiele pomiarów.'],
 ['Które badanie nie służy analizie zmiany?',['Jednokrotne','Kohortowe','Panelowe','Trendu'],'Jeden pomiar pokazuje stan w jednym momencie.'],
 ['Chcesz wiedzieć, ile konkretnych osób zmieniło poglądy w ciągu roku. Wybierasz:',['panel','trend','kohortę','badanie jednokrotne'],'Zmianę u pojedynczych osób widać tylko wtedy, gdy wracasz do tych samych ludzi.'],
+['Porównujesz opinie studentów z 2016 i 2026 roku na dwóch różnych próbach. Jakie muszą być te próby?',['Reprezentatywne i dobrane w ten sam sposób','Złożone z dokładnie tych samych studentów','Celowe, małe i dobrane przez ekspertów','Dobrane różnymi metodami dla porównania'],'Inaczej nie wiesz, czy zmieniły się opinie, czy tylko skład próby. Notatki nazywają takie próby ekwiwalentnymi.'],
 ['Co jest typową słabością panelu?',['Ubywanie badanych w kolejnych falach','Brak możliwości pokazania zmiany','Konieczność badania wielu krajów','Zakaz używania kwestionariusza'],'Ludzie rezygnują lub zmieniają adres, a pozostali mogą różnić się od całej próby.']],
 u:[['Czym różnią się badania trendu, kohort i panelowe?',['wszystkie służą analizie zmiany','trend: ta sama populacja, różne osoby i roczniki','kohorta: jeden rocznik, różne osoby','panel: te same osoby','przykład'],'Wszystkie trzy służą analizie zmiany i wymagają wielu pomiarów. W badaniu trendu badam tę samą populację w różnych momentach, ale za każdym razem inne osoby, na przykład kolejne roczniki pierwszoroczniaków. W badaniu kohort śledzę jeden rocznik, na przykład osoby, które zaczęły studia w 2000 roku, ale w każdym pomiarze losuję nową próbę. W panelu wracam do dokładnie tych samych osób. Dlatego tylko panel pokazuje zmianę u konkretnego człowieka.']]},
 {id:'losowe',nr:5,n:'Próba i dobór losowy',o:'Losowy prosty i systematyczny',z:'slajdy „Rodzaje prób”; przykłady liczbowe własne',
@@ -488,3 +489,121 @@ ARCH:[
 ['Co jest zaletą próby na chybił trafił?',['Dużo obserwacji w krótkim czasie','Możliwość wnioskowania statystycznego','Dokładnie znana badana populacja','Równe szanse wszystkich jednostek'],'To szybki i tani dobór, ale nie wiadomo, kogo reprezentuje.','nielosowe'],
 ['Do jakiej populacji pasuje metoda kuli śnieżnej?',['Rzadkiej i rozproszonej','Dużej i dobrze opisanej','Takiej, której listę masz','Takiej, w której znasz każdego'],'Badani pomagają dotrzeć do kolejnych osób.','nielosowe']
 ]};
+
+// Z poprzednich lat (d:1). Nie ma tego w tegorocznych slajdach. Nie wchodzi do próbnego testu ani do losowania na ustny.
+window.APKA.TEMATY.push(
+{id:'d_nauka',d:1,n:'Metodologia, hipoteza, indukcja',o:'Od problemu do hipotezy, dwa paradygmaty',z:'notatki z poprzednich lat; przykłady własne',u:[],
+m:`<h3>Cztery odmiany metodologii</h3><ul><li><b>Ogólna:</b> zasady wspólne dla wszystkich nauk, na przykład definiowanie i wnioskowanie.</li><li><b>Szczegółowa:</b> metody jednej dyscypliny, na przykład socjologii.</li><li><b>Opisowa:</b> opisuje, jak naukowcy faktycznie badają.</li><li><b>Normatywna:</b> mówi, jak powinni badać, żeby uniknąć błędów.</li></ul>
+<h3>Od problemu do hipotezy</h3><p><b>Problem badawczy</b> to pytanie, na które szukasz odpowiedzi. <b>Hipoteza</b> to przypuszczalna odpowiedź, którą można sprawdzić i odrzucić.</p>
+<ul><li><b>Pytanie rozstrzygnięcia</b> zaczyna się od „czy”. Odpowiedź brzmi tak lub nie.</li><li><b>Pytanie dopełnienia</b> zaczyna się od „kto”, „ile”, „dlaczego”. Odpowiedzi jest wiele.</li></ul>
+<h3>Indukcja i dedukcja</h3><p><b>Indukcja</b> idzie od przypadków do reguły. Rozmawiasz z 30 studentami i formułujesz wniosek ogólny. Więcej przypadków w różnych warunkach lepiej uzasadnia wniosek. <b>Dedukcja</b> idzie od teorii do przypadku. Masz teorię, wyprowadzasz hipotezę i ją sprawdzasz.</p>
+<h3>Dwa paradygmaty</h3><ul><li><b>Pozytywizm:</b> fakty społeczne bada się jak rzeczy. Badacz stoi z boku i mierzy.</li><li><b>Antypozytywizm:</b> społeczeństwo powstaje w interakcjach. Badacz jest jego częścią i stara się rozumieć znaczenia.</li></ul>
+<h3>Funkcje teorii</h3><p>Opis (deskryptywna), wyjaśnianie (eksplanacyjna), przewidywanie (prognostyczna).</p>
+<p class="pul">Pułapka: indukcja nigdy nie daje pełnej pewności. Jeden sprzeczny przypadek obala wniosek ogólny.</p>`,
+q:[
+['Która metodologia mówi, jak badacz powinien postępować?',['Normatywna','Opisowa','Szczegółowa','Eksploracyjna'],'Normatywna ustala reguły. Opisowa pokazuje, jak badacze faktycznie pracują.'],
+['„Czy studenci zaoczni częściej pracują?” Jaki to typ pytania?',['Rozstrzygnięcia','Dopełnienia','Projekcyjne','Podchwytliwe'],'Pytanie zaczyna się od „czy” i można odpowiedzieć tak lub nie.'],
+['Czym jest hipoteza?',['Sprawdzalną odpowiedzią na problem badawczy','Udowodnionym prawem danej dziedziny nauki','Listą pytań do kwestionariusza ankiety','Opisem populacji, z której losujesz próbę'],'Hipotezę można potwierdzić albo odrzucić w badaniu.'],
+['Rozmawiasz z 30 sprzedawcami i na tej podstawie formułujesz ogólny wniosek. Co to jest?',['Indukcja','Dedukcja','Standaryzacja','Triangulacja'],'Indukcja prowadzi od przypadków do reguły.'],
+['Z teorii wyprowadzasz hipotezę i sprawdzasz ją na danych. Jak to się nazywa?',['Dedukcja','Indukcja','Eksploracja','Interpretacja'],'Dedukcja prowadzi od teorii do przypadku.'],
+['Jak badacza widzi pozytywizm?',['Jako zewnętrznego obserwatora','Jako członka badanej grupy','Jako współautora znaczeń','Jako moderatora dyskusji'],'Pozytywizm wzoruje się na naukach przyrodniczych i bada fakty społeczne jak rzeczy.'],
+['Teoria pozwala przewidzieć frekwencję w kolejnych wyborach. Którą funkcję pełni?',['Prognostyczną','Deskryptywną','Eksplanacyjną','Normatywną'],'Deskryptywna opisuje, eksplanacyjna wyjaśnia, prognostyczna przewiduje.']
+]},
+{id:'d_wsk',d:1,n:'Zmienne, wskaźniki, operacjonalizacja',o:'Jak zmierzyć coś, czego nie widać',z:'notatki z poprzednich lat i tekst o konceptualizacji; przykłady częściowo własne',u:[],
+m:`<p>Miłości do gotowania ani stresu nie widać. Trzeba ustalić, po czym je poznać.</p>
+<h3>Dwa kroki</h3><ol><li><b>Konceptualizacja:</b> co dokładnie rozumiesz przez pojęcie. Definicja i lista przejawów.</li><li><b>Operacjonalizacja:</b> jak to zmierzysz. Konkretne pytanie, skala, jednostka.</li></ol>
+<p>Przykład: stres przed egzaminem. Konceptualizacja: napięcie, które utrudnia skupienie. Operacjonalizacja: ocena w skali 1–10 dzień przed egzaminem.</p>
+<h3>Zmienne w badaniu</h3><ul><li><b>Niezależna:</b> wpływa. Na przykład liczba godzin nauki.</li><li><b>Zależna:</b> to, co wyjaśniasz. Na przykład ocena.</li><li><b>Kontrolna:</b> sprawdza, czy zależność jest prawdziwa. Na przykład wcześniejsza średnia.</li></ul>
+<h3>Wskaźnik i indicatum</h3><p><b>Wskaźnik</b> to coś, co możesz zaobserwować. <b>Indicatum</b> to zjawisko, na które wskaźnik wskazuje. Związek jest prawdopodobny, nie pewny.</p>
+<table><tr><th>Wskaźnik</th><th>Zasada</th><th>Przykład</th></tr><tr><td>Definicyjny</td><td>jest częścią definicji zjawiska</td><td>liczba wyborów w teście socjometrycznym a pozycja w grupie</td></tr><tr><td>Rzeczowy (empiryczny)</td><td>zjawisko też da się zaobserwować</td><td>słupek rtęci a temperatura ciała</td></tr><tr><td>Inferencyjny</td><td>zjawiska nie widać, wnioskujesz o nim</td><td>rumieniec a napięcie emocjonalne</td></tr></table>
+<h3>Moc wskaźnika</h3><ul><li><b>Moc zawierania:</b> jaką część przypadków zjawiska wskaźnik wyłapuje.</li><li><b>Moc odrzucania:</b> jak dobrze pomija przypadki, w których zjawiska nie ma.</li><li><b>Moc rozdzielcza</b> równa się 1, gdy obie są równe 1.</li></ul>
+<p class="pul">Pułapka: konceptualizacja odpowiada na pytanie „co”, operacjonalizacja na pytanie „jak”.</p>`,
+q:[
+['Postanawiasz mierzyć stres oceną w skali od 1 do 10. Jaki to krok?',['Operacjonalizacja','Konceptualizacja','Generalizacja','Triangulacja'],'Ustalasz sposób pomiaru. Definicja stresu to wcześniejszy krok, konceptualizacja.'],
+['Badasz, czy godziny snu wpływają na wynik testu. Co jest zmienną zależną?',['Wynik testu','Liczba godzin snu','Wiek badanych','Liczebność próby'],'Zmienna zależna to skutek. Sen jest tu zmienną niezależną.'],
+['Badany się rumieni, a ty wnioskujesz, że jest zdenerwowany. Jaki to wskaźnik?',['Inferencyjny','Definicyjny','Rzeczowy','Kumulatywny'],'Zdenerwowania nie widać bezpośrednio, wnioskujesz o nim z objawu.'],
+['Słupek rtęci w termometrze jest wskaźnikiem temperatury ciała. Jakim?',['Rzeczowym','Inferencyjnym','Definicyjnym','Projekcyjnym'],'Temperatura też da się zaobserwować, a wskaźnik nie należy do jej definicji.'],
+['Czym jest indicatum?',['Zjawiskiem, na które wskazuje wskaźnik','Pytaniem, które zadajesz respondentowi','Osobą, którą wybierasz do próby','Błędem, który wynika z doboru próby'],'Wskaźnik widzisz, indicatum jest tym, o czym on świadczy.'],
+['Po co wprowadza się zmienną kontrolną?',['Żeby sprawdzić, czy zależność jest prawdziwa','Żeby zwiększyć liczebność badanej próby','Żeby zastąpić nią zmienną zależną w analizie','Żeby pilnować pracy ankieterów w terenie'],'Dwie cechy mogą iść w parze tylko dlatego, że wpływa na nie trzecia.'],
+['Wskaźnik wyłapuje wszystkich religijnych, ale także wielu niereligijnych. Czego mu brakuje?',['Mocy odrzucania','Mocy zawierania','Rzetelności pomiaru','Standaryzacji pytań'],'Moc zawierania jest pełna. Wskaźnik nie odsiewa osób spoza zjawiska.']
+]},
+{id:'d_skale',d:1,n:'Skale: Likert, Bogardus, Osgood',o:'Cztery poziomy pomiaru i gotowe skale',z:'notatki z poprzednich lat; przykłady częściowo własne',u:[],
+m:`<h3>Cztery poziomy pomiaru</h3><table><tr><th>Skala</th><th>Co możesz powiedzieć</th><th>Przykład</th></tr><tr><td>Nominalna</td><td>takie same lub różne</td><td>płeć, region</td></tr><tr><td>Porządkowa</td><td>kto ma więcej</td><td>wykształcenie</td></tr><tr><td>Interwałowa</td><td>o ile więcej</td><td>temperatura w °C</td></tr><tr><td>Ilorazowa</td><td>ile razy więcej</td><td>dochód, wiek</td></tr></table>
+<p>Różnicę między dwiema ostatnimi robi zero. W skali interwałowej jest umowne. W ilorazowej oznacza brak cechy.</p>
+<p>Mocniejszą zmienną zamienisz na słabszą, ale stracisz informację. Dochód w złotych zamienisz na „niski, średni, wysoki”. W drugą stronę się nie da.</p>
+<h3>Gotowe skale</h3><ul><li><b>Likert:</b> stopień zgody ze stwierdzeniem, od „zdecydowanie się zgadzam” do „zdecydowanie się nie zgadzam”. Mierzy postawy.</li><li><b>Bogardus:</b> dystans społeczny. Pytasz, czy zaakceptujesz osobę z danej grupy jako turystę, sąsiada, przyjaciela, członka rodziny.</li><li><b>Guttman (skalogram):</b> pytania ułożone tak, że zgoda na trudniejsze oznacza zgodę na łatwiejsze.</li><li><b>Osgood (dyferencjał semantyczny):</b> zaznaczasz punkt między dwoma przeciwnymi określeniami, na przykład „nowoczesny – staroświecki”.</li><li><b>Stapel:</b> porządkowa skala wizualna bez punktu 0.</li></ul>
+<h3>Skala kumulatywna</h3><p>Bogardus i Guttman są kumulatywne. Kto zgadza się na małżeństwo z członkiem rodziny, zgodzi się też na sąsiedztwo.</p>
+<h3>Trafność i rzetelność</h3><p><b>Trafność:</b> mierzysz to, co chciałeś. <b>Rzetelność:</b> powtórzony pomiar daje podobny wynik. Waga, która zawsze pokazuje 2 kg za dużo, jest rzetelna i nietrafna.</p>
+<p class="pul">Pułapka: 20°C to nie dwa razy cieplej niż 10°C, bo zero w skali Celsjusza jest umowne.</p>`,
+q:[
+['Do czego służy skala Bogardusa?',['Do pomiaru dystansu społecznego','Do pomiaru siły efektu ankietera','Do oceny trafności kwestionariusza','Do ustalenia wielkości próby'],'Pyta, jak bliski kontakt z członkiem danej grupy badany zaakceptuje.'],
+['Badany zaznacza punkt między określeniami „nudny” i „ciekawy”. Jaka to skala?',['Dyferencjał semantyczny Osgooda','Skala dystansu społecznego Bogardusa','Skalogram Guttmana','Skala nominalna'],'Dwa przeciwne określenia na końcach to znak dyferencjału.'],
+['„Raczej się zgadzam” to odpowiedź typowa dla skali:',['Likerta','Bogardusa','Guttmana','Stapela'],'Skala Likerta mierzy stopień zgody ze stwierdzeniem.'],
+['Co znaczy, że skala jest kumulatywna?',['Zgoda na trudniejsze pytanie oznacza zgodę na łatwiejsze','Każda odpowiedź ma taką samą wagę punktową w wyniku','Wyniki kolejnych fal badania dodaje się do siebie','Skala ma naturalne zero, więc można liczyć proporcje'],'Tak działają skale Bogardusa i Guttmana.'],
+['Masz dane „niski, średni, wysoki dochód”. Czego nie zrobisz?',['Nie odtworzysz kwot w złotych','Nie ustawisz osób w kolejności','Nie policzysz osób w grupach','Nie wskażesz najczęstszej grupy'],'Zmiennej słabszej nie da się zamienić w mocniejszą.'],
+['Waga zawsze pokazuje 2 kg za dużo. Jaki to pomiar?',['Rzetelny, ale nietrafny','Trafny, ale nierzetelny','Trafny i rzetelny','Nietrafny i nierzetelny'],'Wynik się powtarza, więc pomiar jest rzetelny. Nie pokazuje prawdziwej wagi, więc nie jest trafny.'],
+['Która zmienna jest na skali ilorazowej?',['Miesięczny dochód','Temperatura w °C','Poziom wykształcenia','Region zamieszkania'],'Dochód 0 zł oznacza brak dochodu, więc można powiedzieć „dwa razy więcej”.']
+]},
+{id:'d_eksp',d:1,n:'Eksperyment',o:'Grupa kontrolna, pretest, zakłócenia',z:'notatki z poprzednich lat; przykład z kursem własny, podwójnie ślepa próba z ogólnej wiedzy',u:[],
+m:`<p>W eksperymencie badacz <b>sam zmienia</b> zmienną niezależną (bodziec), kontroluje resztę i mierzy skutek. Dlatego eksperyment najlepiej pokazuje przyczynę.</p>
+<h3>Schemat klasyczny</h3><ol><li>Losowo dzielisz ludzi na dwie grupy. To <b>randomizacja</b>.</li><li>Mierzysz obie grupy (<b>pretest</b>).</li><li>Bodziec dostaje tylko grupa eksperymentalna.</li><li>Mierzysz obie grupy ponownie (<b>posttest</b>).</li></ol>
+<p>Wpływ bodźca: <b>zmiana w grupie eksperymentalnej minus zmiana w kontrolnej</b>.</p>
+<p>Przykład: kurs. Grupa z kursem poprawiła wynik z 50 na 70, grupa bez kursu z 50 na 58. Wpływ kursu to 20 − 8 = 12 punktów.</p>
+<h3>Inne schematy</h3><ul><li><b>Bez pretestu:</b> porównujesz tylko wyniki końcowe. Pretest nikogo nie uwrażliwia.</li><li><b>Jedna grupa, dwa pomiary:</b> nie wiesz, czy zmiana nie zaszłaby sama.</li><li><b>Solomona:</b> cztery grupy, część z pretestem, część bez. Pozwala oddzielić wpływ pretestu od wpływu bodźca.</li></ul>
+<h3>Co psuje wynik</h3><ul><li><b>Historia:</b> coś wydarzyło się na zewnątrz.</li><li><b>Dojrzewanie:</b> ludzie zmienili się sami.</li><li><b>Pretest:</b> pierwszy pomiar uwrażliwił badanych.</li><li><b>Regresja:</b> zacząłeś przy skrajnym wyniku, a taki sam wraca do średniej.</li><li><b>Zmiana narzędzia</b> między pomiarami.</li><li><b>Selekcja:</b> grupy różniły się od początku.</li><li><b>Śmiertelność:</b> część osób odpadła z badania.</li></ul>
+<h3>Dwie trafności</h3><ul><li><b>Wewnętrzna:</b> zmianę spowodował bodziec, a nie coś innego.</li><li><b>Zewnętrzna:</b> wynik można uogólnić poza eksperyment.</li></ul>
+<p><b>Podwójnie ślepa próba:</b> ani badany, ani osoba prowadząca nie wie, kto dostał bodziec.</p>
+<p class="pul">Pułapka: część notatek podaje, że schemat Solomona ma dwie grupy kontrolne. W schemacie z wykładu są trzy kontrolne i jedna eksperymentalna, razem cztery.</p>`,
+q:[
+['Grupa z bodźcem poprawiła wynik o 20 punktów, kontrolna o 8. Ile wynosi wpływ bodźca?',['12 punktów','28 punktów','20 punktów','8 punktów'],'20 − 8 = 12. Zmiana w grupie kontrolnej zaszłaby i bez bodźca.'],
+['Po co dzieli się badanych na grupy losowo?',['Żeby grupy były podobne przed bodźcem','Żeby grupy różniły się od siebie wiekiem','Żeby próba reprezentowała całą populację','Żeby można było zrezygnować z posttestu'],'Randomizacja wyrównuje grupy. O reprezentatywności decyduje dobór próby z populacji.'],
+['Między pretestem a posttestem wybuchł kryzys, który zmienił opinie wszystkich. Jakie to zakłócenie?',['Historia','Dojrzewanie','Selekcja','Regresja'],'Historia to zdarzenia zewnętrzne. Dojrzewanie to zmiany w samych badanych.'],
+['Co w eksperymencie oznacza „śmiertelność”?',['Ubywanie osób z badanych grup','Spadek zaufania do prowadzącego','Zużywanie się narzędzi pomiaru','Słabnięcie działania bodźca'],'Gdy odpadają określone osoby, grupy przestają być porównywalne.'],
+['Eksperyment w laboratorium wyszedł, ale w zwykłym życiu wynik się nie powtarza. Czego zabrakło?',['Trafności zewnętrznej','Trafności wewnętrznej','Grupy eksperymentalnej','Losowego podziału na grupy'],'Trafność zewnętrzna to możliwość uogólnienia wyniku.'],
+['Co sprawdza dodatkowo schemat Solomona?',['Czy sam pretest wpłynął na wynik','Czy próba jest wystarczająco liczna','Czy badani odpowiadają szczerze','Czy bodziec był zgodny z etyką'],'Część grup ma pretest, a część nie, więc widać jego wpływ.'],
+['Ani badany, ani prowadzący nie wie, kto dostał prawdziwy lek. Jak to się nazywa?',['Podwójnie ślepa próba','Schemat z grupą kontrolną','Badanie panelowe','Obserwacja ukryta'],'Oczekiwania obu stron nie wpływają wtedy na wynik.']
+]},
+{id:'d_wybory',d:1,n:'Sondaże wyborcze i exit poll',o:'Literary Digest, split-ballot, spirala milczenia',z:'notatki z poprzednich lat',u:[],
+m:`<h3>Lekcja z 1936 roku</h3><p>Tygodnik Literary Digest rozesłał ponad 10 mln ankiet i dostał około 2,4 mln odpowiedzi. Przewidział zwycięstwo Landona. Wygrał Roosevelt. Adresy brano z list właścicieli telefonów i samochodów, więc w próbie było za dużo zamożnych. George Gallup trafił na kilkutysięcznej próbie udziałowej.</p>
+<p>Wniosek: skład próby jest ważniejszy niż jej wielkość.</p>
+<p>W 1948 roku pomylił się też Gallup. Sondaże skończono w październiku, a poparcie dla Trumana dalej rosło.</p>
+<h3>Exit poll</h3><ul><li>Badanie wyborców tuż po wyjściu z lokalu.</li><li>Próba dwustopniowa: najpierw losuje się lokale z podziałem na regiony, potem wyborców, często co n-tego.</li><li>Błędy biorą się z doboru próby, odmów i spirali milczenia.</li></ul>
+<h3>Spirala milczenia</h3><p>Opisała ją Elisabeth Noelle-Neumann. Człowiek, który myśli, że jest w mniejszości, boi się odrzucenia i milczy. Sondaż zaniża wtedy wynik mniej popularnej partii.</p>
+<h3>Split-ballot</h3><p>Próbę losową dzielisz losowo na dwie połowy. Obie dostają to samo pytanie w innej wersji, na przykład z inną kolejnością albo innymi słowami. Różnica w wynikach pokazuje wpływ samego pytania.</p>
+<p class="pul">Pułapka: exit poll pyta o oddany głos, a zwykły sondaż przedwyborczy o zamiar.</p>`,
+q:[
+['Dlaczego Literary Digest pomylił się w 1936 roku?',['Próba przeceniała zamożnych wyborców','Próba była zbyt mała do prognozy','Ankiety wysłano dopiero po wyborach','Pytania były zbyt trudne dla badanych'],'Ankiet były miliony. Adresy pochodziły jednak z list właścicieli telefonów i aut.'],
+['Kogo i kiedy bada exit poll?',['Wyborców zaraz po wyjściu z lokalu','Wyborców tydzień przed głosowaniem','Osoby, które nie poszły na wybory','Członków komisji po liczeniu głosów'],'Pytasz o głos, który już oddano.'],
+['Zwolennik mało popularnej partii ukrywa swój wybór przed ankieterem. Co to tłumaczy?',['Spirala milczenia','Efekt synergii','Regresja do średniej','Syndrom myślenia grupowego'],'Osoba, która czuje się w mniejszości, woli milczeć.'],
+['Połowa próby dostaje inną kolejność odpowiedzi niż druga połowa. Jaka to technika?',['Split-ballot','Exit poll','Laddering','Day-after recall'],'Split-ballot pokazuje, ile wyniku zależy od samego pytania.'],
+['Jak dobiera się próbę do exit poll?',['Losuje się lokale, a potem wyborców','Losuje się wyborców z książki telefonicznej','Zaprasza się chętnych z panelu dostępu','Bierze się wszystkich z jednego miasta'],'Dobór jest dwustopniowy.'],
+['Czego uczy porównanie prognoz Gallupa i Literary Digest?',['Skład próby liczy się bardziej niż jej wielkość','Im większa próba, tym lepsza prognoza wyborcza','Ankieta pocztowa zawsze daje błędny wynik','Próba udziałowa jest zawsze lepsza od losowej'],'Kilka tysięcy dobrze dobranych osób dało lepszą prognozę niż miliony ankiet.']
+]},
+{id:'d_media',d:1,n:'Badania mediów i wpływ mediów',o:'Agenda-setting, framing, priming, pomiar widowni',z:'notatki z poprzednich lat; przykłady własne',u:[],
+m:`<h3>Jak media wpływają na opinię</h3><table><tr><th>Pojęcie</th><th>Pytanie</th><th>Przykład</th></tr><tr><td>Agenda-setting</td><td>o czym myśleć?</td><td>przez tydzień pierwszy temat to ceny prądu</td></tr><tr><td>Framing</td><td>jak o tym myśleć?</td><td>podwyżka pokazana jako „wina rządu” albo „skutek wojny”</td></tr><tr><td>Priming</td><td>co z tym zrobić?</td><td>zachęta do konkretnego głosowania</td></tr></table>
+<p>Tak definiują priming notatki z wykładu. W literaturze priming często oznacza też podsuwanie kryteriów, według których ludzie oceniają polityków.</p>
+<h3>Jak mierzy się widownię</h3><ul><li><b>Badanie założycielskie:</b> duży sondaż, który opisuje populację. Na jego podstawie rekrutuje się panel.</li><li><b>Dzienniczek:</b> domownicy sami zapisują, co i kiedy oglądali lub słuchali.</li><li><b>Day-after recall:</b> pytasz o to, co badany oglądał wczoraj.</li><li><b>Telemetria:</b> urządzenie w domu rejestruje włączenie i zmianę kanału.</li></ul>
+<h3>Internet</h3><ul><li><b>Site-centric:</b> mierzysz ruch na stronie. Wiesz, ile było odsłon, ale nie wiesz, kto to był.</li><li><b>User-centric:</b> badasz internautów. Znasz ich cechy i zwyczaje.</li></ul>
+<p class="pul">Pułapka: agenda-setting mówi, co jest ważne. Ocenę podsuwa dopiero framing.</p>`,
+q:[
+['Media przez tydzień zaczynają każdy serwis od tematu mieszkań. Ludzie uznają go za najważniejszy. Co to jest?',['Agenda-setting','Framing','Priming','Spirala milczenia'],'Media ustalają, o czym się myśli.'],
+['Dwie gazety opisują ten sam strajk: jedna jako „walkę o godność”, druga jako „paraliż miasta”. Co to pokazuje?',['Framing','Agenda-setting','Telemetrię','Spiralę milczenia'],'Fakt jest ten sam, inna jest rama oceny.'],
+['Na czym polega day-after recall?',['Pytasz, co badany oglądał poprzedniego dnia','Badany sam zapisuje oglądane programy','Urządzenie rejestruje włączony kanał','Liczysz odsłony strony z ostatniej doby'],'Zapisywanie to dzienniczek, a urządzenie to telemetria.'],
+['Znasz liczbę odsłon strony, ale nie wiesz, kto ją odwiedził. Jakie to badanie?',['Site-centric','User-centric','Panelowe','Etnograficzne'],'Site-centric śledzi ruch na stronie bez identyfikacji osób.'],
+['Co jest słabością dzienniczka?',['Badani zapominają o części zapisów','Wymaga montażu urządzenia w telewizorze','Nie można go użyć do badania radia','Nie pozwala poznać cech badanych'],'Dzienniczek wypełnia człowiek, więc wynik zależy od jego pamięci i staranności.'],
+['Po co robi się badanie założycielskie?',['Żeby opisać populację i zrekrutować panel','Żeby sprawdzić treść spotów reklamowych','Żeby zmierzyć widownię jednego programu','Żeby zastąpić telemetrię tańszą metodą'],'Panel musi odpowiadać strukturze populacji, więc najpierw trzeba ją poznać.']
+]},
+{id:'d_socjo',d:1,n:'Socjometria',o:'Kto kogo lubi w małej grupie',z:'notatki z poprzednich lat; Jacob Moreno i nazwy ról z ogólnej wiedzy',u:[],
+m:`<p>Socjometria bada <b>relacje w małej grupie</b>: klasie, zespole, drużynie. Metodę stworzył Jacob Moreno.</p>
+<h3>Jak to działa</h3><ol><li>Pytasz wszystkich członków grupy o wybór, na przykład „Z kim chcesz robić projekt?”.</li><li>Wpisujesz odpowiedzi do tabeli, czyli <b>socjomatrycy</b>.</li><li>Rysujesz <b>socjogram</b>: osoby to punkty, wybory to strzałki.</li></ol>
+<h3>Co widać na socjogramie</h3><ul><li><b>Gwiazda:</b> dostaje najwięcej wyborów.</li><li><b>Osoba izolowana:</b> nikt jej nie wybiera i ona nikogo nie wybiera.</li><li><b>Para:</b> dwie osoby wybierają się nawzajem.</li><li><b>Klika:</b> kilka osób wybiera głównie siebie.</li></ul>
+<h3>Warunki</h3><ul><li>Grupa jest mała, a ludzie się znają.</li><li>Badasz <b>całą</b> grupę, bez losowania próby.</li><li>Pytanie dotyczy konkretnej sytuacji.</li><li>Wyniki są poufne. Ujawnienie, kogo nikt nie wybrał, krzywdzi.</li></ul>
+<p class="pul">Pułapka: w teście socjometrycznym nazwiska są potrzebne do analizy. Badanie jest więc poufne, ale nie anonimowe dla badacza.</p>`,
+q:[
+['Co bada socjometria?',['Relacje w małej grupie','Poglądy całej populacji','Treść przekazów w mediach','Skuteczność kampanii reklamowej'],'Pyta członków grupy, kogo wybierają, a kogo nie.'],
+['Kto na socjogramie jest gwiazdą?',['Osoba z największą liczbą wyborów','Osoba, która wybrała najwięcej innych','Osoba, której nikt nie wskazał','Osoba, która prowadzi badanie'],'Liczą się wybory otrzymane.'],
+['Kogo bada się w teście socjometrycznym?',['Wszystkich członków grupy','Losowo wybraną część grupy','Tylko lidera grupy','Osoby spoza grupy'],'Bez jednej osoby brakuje części relacji.'],
+['Czym jest socjogram?',['Rysunkiem wyborów między osobami','Tabelą z cechami respondentów','Skalą dystansu wobec obcych grup','Zapisem przebiegu wywiadu grupowego'],'Punkty to osoby, strzałki to wybory.'],
+['Dlaczego wyniki socjometrii muszą być poufne?',['Ujawnienie odrzuconych może im zaszkodzić','Bez tego próba nie będzie reprezentatywna','Bez tego nie da się narysować socjogramu','Wymaga tego losowy dobór uczestników'],'To zasada niekrzywdzenia badanych.']
+]}
+);

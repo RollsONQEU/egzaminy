@@ -86,7 +86,7 @@ const U={};T.forEach(t=>t.u.forEach(q=>U[t.id+'|'+q[0]]={t,q}));
 if(D.ust&&D.ust.z.some(z=>!U[z.p]))D.ust=null;
 const uKl=Object.keys(U),OC={'1':'Umiem','0':'Częściowo','-1':'Nie umiem'};
 let tik=null;
-const klucze=t=>t.q.map(q=>t.id+'|'+q[0]),wsz=Object.keys(P).filter(k=>!k.startsWith('arch|'));
+const klucze=t=>t.q.map(q=>t.id+'|'+q[0]),wsz=Object.keys(P).filter(k=>!k.startsWith('arch|')),TA=T.filter(t=>!t.d),akt=TA.flatMap(klucze);
 let widok=D.ses?'ses':D.ust?'uses':'tematy',temat=null;
 function rys(){
   clearInterval(tik);
@@ -97,34 +97,34 @@ function rys(){
 const idz=w=>{widok=w;rys();scrollTo(0,0)};
 const start=(skad,tyt,ks,o)=>{D.ses={skad,tyt,z:ks.map(p=>({p,k:miesz([0,1,2,3]),w:null})),i:0,...o};zap();idz('ses')};
 function vTematy(){
-  const ok=wsz.filter(k=>D.u[k]===1).length;
-  M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${wsz.length} pytań. Najpierw przeczytaj materiał, potem zrób pytania.</p>
-  ${T.map(t=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}`;
+  const ok=akt.filter(k=>D.u[k]===1).length;
+  M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${akt.length} pytań z tegorocznego zakresu. Najpierw przeczytaj materiał, potem zrób pytania.</p>
+  ${T.map((t,i)=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `${t.d&&!T[i-1].d?'<h3>Z poprzednich lat</h3><p class="opis">Tego nie ma w tegorocznych slajdach, w próbnym teście ani w losowaniu na ustny. Zostaw na koniec.</p>':''}<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}`;
   M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{temat=b.dataset.t;idz('mat')});
 }
 function vMat(){
   const t=T.find(x=>x.id===temat);
-  M.innerHTML=`<div class="gora"><button id="x">‹ Tematy</button><span>${t.nr?'Zagadnienie '+t.nr:'Dodatek'}</span></div><h2>${t.n}</h2><div class="mat">${t.m}${t.z?`<p class="opis" style="margin-top:16px">Źródło: ${t.z}.</p>`:''}</div><div class="dol"><div class="rzad" style="margin:0"><button class="drugi" id="us">Ustne: ${t.u.length}</button><button class="glowny" id="s">Test: ${t.q.length} pytań</button></div></div>`;
+  M.innerHTML=`<div class="gora"><button id="x">‹ Tematy</button><span>${t.d?'Z poprzednich lat':t.nr?'Zagadnienie '+t.nr:'Dodatek'}</span></div><h2>${t.n}</h2><div class="mat">${t.m}${t.z?`<p class="opis" style="margin-top:16px">Źródło: ${t.z}.</p>`:''}</div><div class="dol"><div class="rzad" style="margin:0">${t.u.length?`<button class="drugi" id="us">Ustne: ${t.u.length}</button>`:''}<button class="glowny" id="s">Test: ${t.q.length} pytań</button></div></div>`;
   M.querySelectorAll('.mat table').forEach(x=>{const r=document.createElement('div');r.className='ramka';x.replaceWith(r);r.appendChild(x)});
   g('x').onclick=()=>idz('tematy');
-  g('us').onclick=()=>uStart(t.u.map(q=>t.id+'|'+q[0]),t.n,'mat');
+  if(t.u.length)g('us').onclick=()=>uStart(t.u.map(q=>t.id+'|'+q[0]),t.n,'mat');
   g('s').onclick=()=>start('tematy',t.n,miesz(klucze(t)),{temat:t.id});
 }
 function vPow(){
-  const zl=wsz.concat(arKl).filter(k=>D.u[k]===-1),nowe=wsz.filter(k=>!D.u[k]);
+  const zl=wsz.concat(arKl).filter(k=>D.u[k]===-1),nowe=akt.filter(k=>!D.u[k]);
   M.innerHTML=`<h2>Powtórka</h2><p class="opis">Pytania z różnych tematów, z wyjaśnieniem po każdym.</p>
   <button class="kafel" id="a" ${zl.length?'':'disabled'}><span><b>Moje błędy</b><small>${zl.length?'Pytanie znika stąd, gdy odpowiesz dobrze':'Na razie pusto'}</small></span><span class="stan">${zl.length}</span></button>
   <button class="kafel" id="b"><span><b>Runda 15 pytań</b><small>Najpierw błędy i nowe pytania</small></span><span class="stan">${nowe.length} nowych</span></button>`;
   g('a').onclick=()=>start('pow','Moje błędy',miesz(zl).slice(0,20),{});
-  g('b').onclick=()=>start('pow','Runda',miesz(wsz).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
+  g('b').onclick=()=>start('pow','Runda',miesz(akt).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
 }
 // n pytań, każde z innego tematu
 function losTest(n){
-  const a=miesz(T).slice(0,n).map(t=>miesz(klucze(t))[0]);
+  const a=miesz(TA).slice(0,n).map(t=>miesz(klucze(t))[0]);
   return a;
 }
 function vTest(){
-  M.innerHTML=`<h2>Próbny test</h2><p class="opis">${T.length} pytań ABCD, po jednym z każdego tematu. Sprawdza, czy znasz cały zakres. Sam egzamin jest ustny i ćwiczysz go w zakładce Ustny.</p>
+  M.innerHTML=`<h2>Próbny test</h2><p class="opis">${TA.length} pytań ABCD, po jednym z każdego tematu. Sprawdza, czy znasz cały zakres. Sam egzamin jest ustny i ćwiczysz go w zakładce Ustny.</p>
   <button class="glowny" id="s">Zacznij test</button>
   <button class="kafel" id="t24" style="margin-top:10px"><span><b>Test na 24 pytania</b><small>Krótsza wersja, tematy losowe</small></span></button>
   <h3>Baza z pierwszego roku</h3><p class="opis">${arKl.length} pytania o to, co było w testach z pierwszego roku i zgadza się z tegorocznym zakresem. Treść jest przeredagowana.</p>
@@ -185,7 +185,7 @@ function vUstny(){
 }
 const wzor=q=>`<div class="roz wzor"><h3>Musi paść</h3><ul>${q[1].map(x=>`<li>${x}</li>`).join('')}</ul><h3>Wzorcowa odpowiedź</h3><p>${q[2]}</p></div>`;
 function vUlista(){
-  M.innerHTML=`<div class="gora"><button id="x">‹ Ustny</button><span>${uKl.length} pytań</span></div>${T.map(t=>`<h3>${t.nr}. ${t.n}</h3>${t.u.map(q=>{const k=t.id+'|'+q[0],o=D.o[k];return `<button class="kafel" data-k="${uKl.indexOf(k)}"><span>${q[0]}</span><span class="stan ${o===1?'ok':o===-1?'zl':''}">${o===undefined?'':OC[o]}</span></button>`}).join('')}`).join('')}`;
+  M.innerHTML=`<div class="gora"><button id="x">‹ Ustny</button><span>${uKl.length} pytań</span></div>${TA.map(t=>`<h3>${t.nr}. ${t.n}</h3>${t.u.map(q=>{const k=t.id+'|'+q[0],o=D.o[k];return `<button class="kafel" data-k="${uKl.indexOf(k)}"><span>${q[0]}</span><span class="stan ${o===1?'ok':o===-1?'zl':''}">${o===undefined?'':OC[o]}</span></button>`}).join('')}`).join('')}`;
   g('x').onclick=()=>idz('ustny');
   M.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>uStart([uKl[+b.dataset.k]],'Pytanie','ulista'));
 }

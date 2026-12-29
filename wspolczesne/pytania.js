@@ -625,5 +625,186 @@ q:[
 // Zagadnienia z listy, do których nie ma jeszcze slajdów
 BRAKI:[]
 };
+// Z poprzednich lat (d:1). Nie ma tego na tegorocznej liście 25 zagadnień i nie wchodzi do próbnego testu.
+window.WSP.TEMATY.push(
+{id:'d_lean',d:1,nr:101,n:'Lean management',o:'Muda, just-in-time, 5S, TPM',z:'notatki z poprzednich lat; filary TPM i opis SMED uzupełnione ogólną wiedzą',
+m:`<p>Lean wyrósł z systemu produkcyjnego Toyoty. Cel: <b>jak największa wartość dla klienta przy jak najmniejszym marnotrawstwie</b>.</p>
+<h3>Muda, czyli marnotrawstwo</h3><p>Każda czynność, która zużywa zasoby, a klient nie chce za nią płacić. Siedem rodzajów:</p>
+<ol><li>nadprodukcja</li><li>oczekiwanie</li><li>zbędny transport</li><li>nadmierne przetwarzanie</li><li>zapasy</li><li>zbędny ruch</li><li>błędy</li></ol>
+<h3>Narzędzia</h3><ul><li><b>Just-in-time (JIT):</b> części przychodzą wtedy, gdy są potrzebne, i w potrzebnej ilości.</li><li><b>Pull:</b> produkcję uruchamia zamówienie klienta.</li><li><b>Kanban:</b> karta lub sygnał, że trzeba uzupełnić zapas.</li><li><b>5S:</b> selekcja, systematyka, sprzątanie, standaryzacja, samodyscyplina. Porządek na stanowisku.</li><li><b>TPM:</b> wszyscy pracownicy dbają o maszyny, żeby nie było awarii. Ma 8 filarów, na przykład autonomiczną i planową konserwację.</li><li><b>SMED:</b> skracanie czasu przezbrojenia maszyny.</li><li><b>Mapowanie strumienia wartości (VSM):</b> rysujesz cały proces i szukasz strat.</li></ul>
+<h3>Cechy firmy lean</h3><p>Płaska struktura, mała formalizacja, praca zespołowa i rotacja, stałe szkolenia, długa współpraca z niewieloma dostawcami.</p>
+<h3>Zagrożenia</h3><p>Stres pracowników, powierzchowne zwolnienia, spadek jakości, zaniedbanie osób o niższych kwalifikacjach. JIT zatrzymuje produkcję, gdy zawiedzie dostawca.</p>
+<p class="pul">Pułapka: zapasy w lean są marnotrawstwem, choć w tradycyjnej firmie uchodzą za zabezpieczenie.</p>`,
+q:[
+['Czym jest muda?',['Czynnością, która nie dodaje wartości dla klienta','Zespołem pracowników, który dba o jakość wyrobu','Kartą, która zamawia kolejną partię części','Standardem opisującym porządek na stanowisku'],'Muda zużywa zasoby, a klient nie chce za nią płacić.'],
+['Części trafiają na linię godzinę przed montażem i nie ma magazynu. Jaka to zasada?',['Just-in-time','Benchmarking','Total Productive Maintenance','Reengineering'],'JIT to dostawa na czas i w potrzebnej ilości.'],
+['Co należy do zasad 5S?',['Selekcja i standaryzacja','Sprzedaż i serwisowanie','Strategia i synergia','Segmentacja i skala'],'Pozostałe to systematyka, sprzątanie i samodyscyplina.'],
+['Operator sam czyści i smaruje swoją maszynę, żeby zapobiec awarii. Które narzędzie to pokazuje?',['TPM','SMED','VSM','QFD'],'To autonomiczna konserwacja, jeden z filarów TPM.'],
+['Fabryka skraca wymianę formy z dwóch godzin do dziewięciu minut. Co stosuje?',['SMED','TPM','Kanban','5S'],'SMED dotyczy przezbrojeń.'],
+['Co znaczy system pull?',['Produkcję uruchamia zamówienie klienta','Produkcję uruchamia roczny plan firmy','Magazyn wypycha towar do sklepów','Dostawca sam ustala wielkość partii'],'Produkowanie według planu na zapas to system push.'],
+['Co jest ryzykiem just-in-time?',['Opóźniona dostawa zatrzymuje produkcję','Magazyn zamraża zbyt dużo kapitału firmy','Produkty szybko tracą termin ważności','Pracownicy mają za dużo wolnego czasu'],'Bez zapasu nie ma bufora.']
+]},
+{id:'d_kaizen',d:1,nr:102,n:'Kaizen i koła jakości',o:'Małe kroki, PDCA i SDCA',z:'notatki z poprzednich lat; przykłady własne',
+m:`<p>Kaizen to japońska filozofia <b>ciągłych, małych usprawnień</b>, w których biorą udział wszyscy pracownicy.</p>
+<table><tr><th></th><th>Kaizen</th><th>Innowacja</th></tr><tr><td>Zmiana</td><td>małe kroki</td><td>skok</td></tr><tr><td>Koszt</td><td>niski</td><td>duża inwestycja</td></tr><tr><td>Kto</td><td>wszyscy</td><td>specjaliści</td></tr><tr><td>Ryzyko</td><td>małe</td><td>duże</td></tr></table>
+<h3>Zasady</h3><ul><li>Liczy się proces, nie tylko wynik.</li><li>Jakość jest ważniejsza niż koszt i termin.</li><li>Decyzje opierasz na danych.</li><li><b>Kolejny proces jest klientem.</b> Dział obok traktujesz jak klienta.</li></ul>
+<h3>PDCA i SDCA</h3><ul><li><b>PDCA</b> (planuj, rób, sprawdź, działaj) <b>poprawia</b> standard.</li><li><b>SDCA</b> (standaryzuj, rób, sprawdź, działaj) <b>utrwala</b> standard.</li></ul>
+<h3>Koła jakości</h3><p>Małe grupy pracowników, które dobrowolnie i regularnie spotykają się, żeby rozwiązywać problemy z jakością w swojej pracy.</p>
+<p class="pul">Pułapka: zakup nowej linii za miliony to innowacja, nawet jeśli poprawia jakość.</p>`,
+q:[
+['Która zmiana jest typowa dla kaizen?',['Pracownik przesuwa narzędzia bliżej stanowiska','Zarząd kupuje nową zautomatyzowaną linię','Firma projektuje cały proces od zera','Spółka przejmuje swojego konkurenta'],'Kaizen to tanie, małe usprawnienia robione przez wszystkich.'],
+['Do czego służy cykl SDCA?',['Do utrwalenia osiągniętego standardu','Do radykalnej zmiany całego procesu','Do wyboru najlepszego dostawcy','Do porównania się z konkurencją'],'SDCA utrwala, PDCA poprawia.'],
+['„Kolejny proces jest klientem”. Co to znaczy w praktyce?',['Oddajesz pracę bez błędów następnemu działowi','Każdy pracownik obsługuje klientów sklepu','Klient sam wykonuje część procesu w firmie','Proces zaczyna się dopiero po wpłacie klienta'],'To zasada klienta wewnętrznego.'],
+['Czym są koła jakości?',['Dobrowolnymi grupami pracowników, które poprawiają jakość','Zewnętrznymi audytorami, którzy wydają certyfikaty jakości','Wykresami kołowymi, które pokazują rodzaje wad wyrobów','Zebraniami zarządu, na których ocenia się wyniki roczne'],'Grupa sama szuka rozwiązań problemów ze swojej pracy.'],
+['Co w kaizen jest najważniejsze w triadzie jakość, koszt, dostawa?',['Jakość','Koszt','Dostawa','Wszystkie są równe'],'Niska cena nie pomoże, jeśli produkt jest zły.']
+]},
+{id:'d_reeng',d:1,nr:103,n:'Reengineering',o:'Proces projektowany od zera',z:'notatki z poprzednich lat; James Champy i przykład z ogólnej wiedzy',
+m:`<p>Reengineering to <b>radykalne zaprojektowanie procesów od nowa</b>, żeby osiągnąć przełomową poprawę. Koncepcję rozwinęli Michael Hammer i James Champy.</p>
+<h3>Założenia</h3><ul><li>Patrzysz na <b>procesy</b>, które idą w poprzek działów.</li><li>Zaczynasz od czystej kartki. Pytasz, czy dany krok jest w ogóle potrzebny.</li><li>Celem jest skok, na przykład skrócenie obsługi z 7 dni do 4 godzin.</li><li>Punktem odniesienia jest klient.</li></ul>
+<h3>Cztery działania</h3><p>Wyeliminuj, uprość, zintegruj, zautomatyzuj.</p>
+<h3>Kaizen a reengineering</h3><table><tr><th></th><th>Kaizen</th><th>Reengineering</th></tr><tr><td>Zmiana</td><td>ewolucja</td><td>rewolucja</td></tr><tr><td>Kierunek</td><td>oddolnie</td><td>odgórnie</td></tr><tr><td>Punkt startu</td><td>obecny proces</td><td>czysta kartka</td></tr></table>
+<h3>Zagrożenia</h3><p>Wysoki koszt, opór ludzi, brak związku ze strategią, brak mierników. Zaraz po zmianie sprawność często spada. Notatki nazywają to „prawem dołka”.</p>
+<p class="pul">Pułapka: wprowadzenie komputerów do starego, złego procesu to automatyzacja bałaganu. Reengineering najpierw zmienia proces.</p>`,
+q:[
+['Co wyróżnia reengineering?',['Radykalne projektowanie procesów od nowa','Stałe małe usprawnienia pracowników','Porównywanie się z liderem branży','Przekazywanie zadań firmom zewnętrznym'],'Małe kroki to kaizen, porównywanie to benchmarking, przekazywanie zadań to outsourcing.'],
+['Na czym skupia się reengineering?',['Na procesach','Na działach','Na stanowiskach','Na produktach'],'Proces przechodzi przez wiele działów i kończy się u klienta.'],
+['Co zwykle dzieje się tuż po dużej przebudowie procesów?',['Sprawność firmy przejściowo spada','Koszty firmy od razu maleją o połowę','Opór pracowników od razu znika','Strategia firmy przestaje być potrzebna'],'Ludzie dopiero uczą się nowego sposobu pracy.'],
+['Bank skraca decyzję kredytową z tygodnia do kilku godzin, bo usuwa zbędne etapy i zastępuje pięć osób jednym opiekunem. Co zastosował?',['Reengineering','Kaizen','Outsourcing','Benchmarking'],'Proces ułożono od nowa, a zmiana jest skokowa.'],
+['Czym różni się reengineering od kaizen?',['Zmiana jest skokowa i odgórna','Zmiana jest drobna i oddolna','Zmiana nie dotyczy klientów','Zmiana nie wymaga nakładów'],'Kaizen jest ewolucyjny i angażuje wszystkich.']
+]},
+{id:'d_outs',d:1,nr:104,n:'Outsourcing',o:'Rób albo kup, rodzaje i ryzyko',z:'notatki z poprzednich lat; przykłady własne',
+m:`<p>Outsourcing to <b>stałe przekazanie zadań lub procesów firmie zewnętrznej</b>. Nazwa pochodzi od „outside resource using”.</p>
+<h3>Skąd pomysł</h3><ul><li><b>Dylemat „make or buy”:</b> robić samemu czy kupić.</li><li><b>Efekt skali:</b> firma usługowa obsługuje wielu klientów, więc robi to taniej.</li><li><b>Kluczowe kompetencje</b> (Prahalad i Hamel): zostaw to, co daje ci przewagę. Oddaj resztę.</li></ul>
+<h3>Rodzaje według miejsca</h3><ul><li><b>Onshore:</b> ten sam kraj.</li><li><b>Nearshore:</b> kraj w pobliżu.</li><li><b>Offshore:</b> daleki kraj, zwykle tańszy.</li></ul>
+<p><b>Insourcing</b> to odwrotność: zadanie wraca do firmy.</p>
+<h3>Korzyści</h3><p>Niższe koszty, dostęp do specjalistów, skupienie na głównej działalności, większa elastyczność.</p>
+<h3>Ryzyko</h3><p>Utrata kontroli, wyciek wiedzy, uzależnienie od dostawcy, ukryte koszty, spadek jakości.</p>
+<p class="pul">Pułapka: jednorazowe zlecenie to zwykły zakup usługi. Outsourcing jest stałą współpracą.</p>`,
+q:[
+['Czego firma nie powinna oddawać na zewnątrz?',['Kluczowych kompetencji','Sprzątania pomieszczeń','Obsługi księgowej','Ochrony budynku'],'Kluczowe kompetencje dają przewagę nad konkurencją.'],
+['Polska firma przenosi obsługę klienta do Indii. Jaki to outsourcing?',['Offshore','Onshore','Nearshore','Insourcing'],'Offshore oznacza odległy kraj.'],
+['Firma rozwiązuje umowę z agencją i tworzy własny dział marketingu. Co to jest?',['Insourcing','Outsourcing','Benchmarking','Nearshoring'],'Zadanie wraca do środka firmy.'],
+['Dlaczego firma usługowa może zrobić to samo taniej?',['Ma efekt skali dzięki wielu klientom','Nie musi dbać o jakość swoich usług','Przejmuje kluczowe kompetencje klienta','Nie ponosi żadnych kosztów stałych'],'Koszty rozkładają się na wielu klientów.'],
+['Co jest typowym ryzykiem outsourcingu?',['Uzależnienie od dostawcy','Rozrost własnych działów','Brak dostępu do specjalistów','Wzrost liczby szczebli zarządzania'],'Pozostałe odpowiedzi odwracają zalety outsourcingu.'],
+['Na czym polega dylemat „make or buy”?',['Zrobić samemu czy zlecić na zewnątrz','Obniżyć cenę czy poprawić jakość','Kupić konkurenta czy z nim współpracować','Produkować na zapas czy na zamówienie'],'Porównujesz koszt i jakość obu rozwiązań.']
+]},
+{id:'d_bench',d:1,nr:105,n:'Benchmarking',o:'Uczenie się od najlepszych',z:'notatki z poprzednich lat; Xerox i przykłady z ogólnej wiedzy',
+m:`<p>Benchmarking to <b>porównywanie własnych procesów z najlepszymi i twórcze przejmowanie ich praktyk</b>. Kojarzy się z firmą Xerox i Robertem Campem.</p>
+<h3>Rodzaje</h3><table><tr><th>Rodzaj</th><th>Z kim się porównujesz</th><th>Przykład</th></tr><tr><td>Wewnętrzny</td><td>z innym działem lub oddziałem</td><td>sklep w Krakowie i w Gdańsku</td></tr><tr><td>Konkurencyjny</td><td>z bezpośrednim rywalem</td><td>dwie sieci drogerii</td></tr><tr><td>Funkcjonalny</td><td>z firmą spoza branży, ta sama funkcja</td><td>szpital uczy się rejestracji od hotelu</td></tr></table>
+<h3>Etapy</h3><ol><li>Wybierz proces.</li><li>Wybierz wzorzec.</li><li>Zbierz dane.</li><li>Znajdź lukę i jej przyczynę.</li><li>Dostosuj praktykę do siebie i wdróż.</li></ol>
+<h3>Co łatwe, co trudne</h3><p>Dane z własnej firmy zdobędziesz najłatwiej. Konkurent nie chce ich pokazać. Firma spoza branży podzieli się chętniej i często podsunie coś nowego.</p>
+<p class="pul">Pułapka: benchmarking wymaga dostosowania. Ślepe kopiowanie pomija powód, dla którego dana praktyka działa.</p>`,
+q:[
+['Na czym polega benchmarking?',['Na uczeniu się od najlepszych i adaptacji ich praktyk','Na przekazaniu procesów wyspecjalizowanej firmie','Na zaprojektowaniu wszystkich procesów od zera','Na ustaleniu celów razem z podwładnymi'],'Porównanie jest początkiem, celem jest wdrożenie lepszej praktyki.'],
+['Linia lotnicza uczy się szybkiej obsługi samolotu od mechaników Formuły 1. Jaki to benchmarking?',['Funkcjonalny','Wewnętrzny','Konkurencyjny','Finansowy'],'Inna branża, podobna funkcja.'],
+['W którym benchmarkingu najtrudniej o dane?',['W konkurencyjnym','W wewnętrznym','W funkcjonalnym','We wszystkich tak samo'],'Rywal nie chce ujawniać swoich metod.'],
+['Bank porównuje czas obsługi we własnych oddziałach. Jaki to benchmarking?',['Wewnętrzny','Konkurencyjny','Funkcjonalny','Zewnętrzny'],'Porównanie zostaje w jednej organizacji.'],
+['Dlaczego samo skopiowanie praktyki lidera może nie zadziałać?',['Praktyka zależy od warunków danej firmy','Benchmarking zabrania wdrażania zmian','Lider zawsze ma gorsze procesy','Porównywać można tylko wyniki finansowe'],'Praktykę trzeba dostosować do siebie.']
+]},
+{id:'d_tbm',d:1,nr:106,n:'Czas i organizacja wirtualna',o:'TBM, firma bez biura',z:'lista zagadnień z poprzednich lat; opis i przykłady z ogólnej wiedzy',
+m:`<h3>Time-based management (TBM)</h3><p>Zarządzanie oparte na czasie. <b>Czas jest źródłem przewagi</b>, tak samo jak koszt i jakość. Koncepcję rozwinęli George Stalk i Thomas Hout.</p>
+<ul><li>Skracasz cały cykl: od pomysłu do sprzedaży i od zamówienia do dostawy.</li><li>Usuwasz czekanie między działami.</li><li>Pracujesz równolegle, a nie po kolei.</li></ul>
+<p>Przykład: marka odzieżowa wprowadza nowy wzór do sklepów w kilka tygodni, a konkurent w kilka miesięcy.</p>
+<p>Ryzyko: pośpiech obniża jakość i męczy ludzi.</p>
+<h3>Organizacja wirtualna</h3><p>Sieć niezależnych firm lub osób, które <b>łączą się na czas konkretnego zadania</b> i współpracują przez internet. Dla klienta wyglądają jak jedna firma.</p>
+<ul><li><b>Cechy:</b> tymczasowość, brak wspólnej siedziby, mała formalizacja, zaufanie.</li><li><b>Zalety:</b> niskie koszty stałe, szybkość, dostęp do specjalistów z całego świata.</li><li><b>Wady:</b> słaba więź, trudniejsza kontrola, ryzyko wycieku wiedzy, zależność od technologii.</li></ul>
+<p class="pul">Pułapka: praca zdalna w zwykłej firmie nie czyni z niej organizacji wirtualnej. Tu partnerzy są niezależni i łączą się na czas zadania.</p>`,
+q:[
+['Co w TBM jest głównym źródłem przewagi?',['Czas','Cena','Marka','Lokalizacja'],'Wygrywa firma, która szybciej reaguje na klienta.'],
+['Które działanie pasuje do TBM?',['Projekt i testy idą równolegle','Każdy dział czeka na poprzedni','Firma gromadzi duży zapas części','Zarząd dodaje kolejny etap kontroli'],'Praca równoległa skraca cały cykl.'],
+['Co cechuje organizację wirtualną?',['Niezależni partnerzy łączą się na czas zadania','Jedna firma ma rozbudowaną hierarchię i siedzibę','Pracownicy etatowi wykonują stałe zadania w biurze','Firma prowadzi wyłącznie sprzedaż gier w sieci'],'Po zakończeniu zadania sieć może się rozwiązać.'],
+['Co jest wadą organizacji wirtualnej?',['Słabsza więź i trudniejsza kontrola','Wysokie koszty utrzymania siedziby','Brak dostępu do specjalistów z zagranicy','Zbyt sztywna i trwała struktura'],'Partnerzy rzadko się widują i nie podlegają jednemu szefowi.'],
+['Jakie ryzyko niesie zbyt mocne skracanie czasu?',['Spadek jakości i przemęczenie ludzi','Wzrost zapasów w magazynach firmy','Wydłużenie cyklu dostawy','Utrata efektu nowości'],'Szybkość opłaca się wtedy, gdy jakość zostaje.']
+]},
+{id:'d_jakosc',d:1,nr:107,n:'Jakość: Garvin, usługi, Juran, Crosby',o:'Po czym klient poznaje jakość',z:'lista zagadnień i notatki z poprzednich lat; wymiary Garvina i model SERVQUAL z ogólnej wiedzy',
+m:`<h3>8 wymiarów jakości produktu (Garvin)</h3><ol><li>działanie (podstawowa funkcja)</li><li>cechy dodatkowe</li><li>niezawodność</li><li>zgodność ze specyfikacją</li><li>trwałość</li><li>łatwość serwisu</li><li>estetyka</li><li>postrzegana jakość (marka, opinia)</li></ol>
+<h3>10 kryteriów jakości usług (Parasuraman, Zeithaml, Berry)</h3><p>Niezawodność, szybkość reakcji, kompetencje, dostępność, uprzejmość, komunikacja, wiarygodność, bezpieczeństwo, zrozumienie klienta, elementy materialne.</p>
+<p>Później skrócili listę do pięciu w modelu <b>SERVQUAL</b>: elementy materialne, niezawodność, reakcja, pewność, empatia. Jakość usługi to różnica między tym, czego klient oczekiwał, a tym, co dostał.</p>
+<h3>Trylogia Jurana</h3><ol><li><b>Planowanie</b> jakości</li><li><b>Kontrola</b> (sterowanie)</li><li><b>Doskonalenie</b></li></ol>
+<h3>Crosby: zero defektów</h3><p>Praca ma być zrobiona dobrze za pierwszym razem. Standardem jest zero błędów, a systemem zapobieganie. „Jakość nic nie kosztuje”, bo drogie są braki i poprawki.</p>
+<p class="pul">Pułapka: niezawodność mówi, jak rzadko produkt się psuje. Trwałość mówi, jak długo w ogóle posłuży.</p>`,
+q:[
+['Telefon działa 7 lat, zanim trzeba go wymienić. Który wymiar jakości Garvina to opisuje?',['Trwałość','Zgodność','Estetyka','Łatwość serwisu'],'Trwałość to długość życia produktu.'],
+['Z czego składa się trylogia Jurana?',['Planowanie, kontrola, doskonalenie jakości','Wizja, misja i strategia jakości w firmie','Jakość, koszt i dostawa do klienta','Ludzie, maszyny i materiały w procesie'],'Trzy procesy zarządzania jakością.'],
+['Kto głosił zasadę zero defektów?',['Crosby','Juran','Garvin','Taguchi'],'Crosby chciał, żeby praca była dobra za pierwszym razem.'],
+['Recepcjonistka zna się na ofercie, ale odpisuje dopiero po trzech dniach. Które kryterium jakości usług zawodzi?',['Szybkość reakcji','Kompetencje','Elementy materialne','Bezpieczeństwo'],'Wiedzę ma, brakuje reakcji na czas.'],
+['Jak SERVQUAL rozumie jakość usługi?',['Jako różnicę między oczekiwaniem a odczuciem','Jako liczbę wad na milion wykonanych usług','Jako zgodność usługi z przepisami prawa','Jako stosunek ceny usługi do kosztu firmy'],'Ta sama usługa może jednych zachwycić, a innych rozczarować.'],
+['Co znaczy hasło Crosby’ego „jakość nic nie kosztuje”?',['Drogie są błędy, a zapobieganie się zwraca','Kontrolę jakości prowadzą wolontariusze','Klient dostaje poprawki bez dopłaty','Dobry produkt można sprzedać bez marży'],'Koszt braków i poprawek jest wyższy niż koszt zapobiegania.']
+]},
+{id:'d_deming',d:1,nr:108,n:'14 zasad Deminga',o:'Co ma zrobić kierownictwo',z:'lista zagadnień z poprzednich lat; brzmienie zasad z ogólnej wiedzy, bo notatki je przekręcają',
+m:`<p>Zasady są skierowane do <b>kierownictwa</b>. Według Deminga większość błędów wynika z systemu, a nie z lenistwa ludzi.</p>
+<h3>Cel i filozofia</h3><ul><li>1. Stały cel: ciągłe doskonalenie.</li><li>2. Przyjmij nową filozofię.</li><li>14. Włącz do zmiany wszystkich.</li></ul>
+<h3>Proces</h3><ul><li>3. Nie polegaj na masowej kontroli. Buduj jakość w procesie.</li><li>4. Nie wybieraj dostawcy tylko po cenie.</li><li>5. Stale ulepszaj system.</li></ul>
+<h3>Ludzie</h3><ul><li>6. Szkol w miejscu pracy.</li><li>7. Wprowadź przywództwo.</li><li>8. Usuń strach.</li><li>9. Znieś bariery między działami.</li><li>13. Wspieraj naukę i rozwój.</li></ul>
+<h3>Czego nie robić</h3><ul><li>10. Bez haseł i napomnień.</li><li>11. Bez ilościowych norm.</li><li>12. Usuń to, co odbiera ludziom dumę z pracy, na przykład roczne rankingi.</li></ul>
+<p class="pul">Pułapka: Deming krytykował sztywne normy i cele liczbowe. To spór z zarządzaniem przez cele.</p>`,
+q:[
+['Do kogo Deming kieruje 14 zasad?',['Do kierownictwa','Do klientów','Do kontrolerów jakości','Do dostawców'],'To kierownictwo tworzy system, w którym pracują ludzie.'],
+['Co Deming radzi w sprawie masowej kontroli?',['Budować jakość w procesie zamiast na niej polegać','Podwoić liczbę kontrolerów na końcu linii','Kontrolować każdy wyrób przed wysyłką do klienta','Przenieść całą kontrolę do firmy zewnętrznej'],'Kontrola na końcu wykrywa wadę, ale jej nie zapobiega.'],
+['Które działanie jest sprzeczne z zasadami Deminga?',['Plakat „Zero błędów!” w hali','Szkolenie w miejscu pracy','Współpraca między działami','Rozmowa o błędach bez kar'],'Deming odrzucał hasła i napomnienia, bo nie zmieniają systemu.'],
+['Jak według Deminga wybierać dostawcę?',['Nie tylko według ceny','Zawsze najtańszego','Co miesiąc innego','Przez losowanie'],'Najtańszy materiał może podnieść koszt całkowity.'],
+['Dlaczego Deming chciał usunąć strach z firmy?',['Przestraszeni ludzie ukrywają problemy','Strach podnosi koszty zatrudnienia','Strach wydłuża czas szkolenia ludzi','Przestraszeni ludzie zmieniają dostawców'],'Bez informacji o problemach nie da się poprawić procesu.']
+]},
+{id:'d_qfd',d:1,nr:109,n:'QFD, diagram drzewa, ISO',o:'Od głosu klienta do cech produktu',z:'lista zagadnień z poprzednich lat; opis z ogólnej wiedzy',
+m:`<h3>QFD i Dom Jakości</h3><p>QFD (Quality Function Deployment) <b>tłumaczy potrzeby klienta na parametry techniczne</b>. Opracował je Yoji Akao w Japonii. Główna tabela ma kształt domu, stąd nazwa.</p>
+<ul><li><b>Lewa ściana:</b> czego chce klient (CO).</li><li><b>Sufit:</b> cechy techniczne (JAK).</li><li><b>Środek:</b> siła związku między nimi.</li><li><b>Dach:</b> które cechy techniczne się wspierają, a które przeszkadzają sobie.</li><li><b>Prawa ściana:</b> porównanie z konkurencją.</li><li><b>Fundament:</b> wartości docelowe.</li></ul>
+<p>Przykład: klient mówi „laptop ma być lekki”. Inżynier zapisuje „masa do 1,2 kg”.</p>
+<h3>Diagram drzewa</h3><p>Rozkłada cel na coraz mniejsze kroki. Od „krótsza kolejka” do „dwa okienka od 8:00”. Pokazuje, <b>jak</b> dojść do celu.</p>
+<h3>ISO 9001</h3><p>Norma z <b>wymaganiami dla systemu zarządzania jakością</b>. Certyfikat wydaje niezależna jednostka. ISO 9000 zawiera pojęcia i zasady.</p>
+<p>Zasady: orientacja na klienta, przywództwo, zaangażowanie ludzi, podejście procesowe, doskonalenie, decyzje na podstawie dowodów, zarządzanie relacjami.</p>
+<p class="pul">Pułapka: certyfikat ISO 9001 potwierdza, że firma ma uporządkowany system. Nie ocenia, czy konkretny produkt jest dobry.</p>`,
+q:[
+['Do czego służy QFD?',['Do przełożenia potrzeb klienta na cechy techniczne','Do wykrycia przyczyn wady na gotowym wyrobie','Do ustalenia kolejności zadań w projekcie','Do policzenia wad na milion możliwości'],'Przyczyny wad pokazuje diagram Ishikawy, a wady na milion to DPMO.'],
+['Co pokazuje dach Domu Jakości?',['Powiązania między cechami technicznymi','Listę potrzeb zgłoszonych przez klientów','Porównanie firmy z jej konkurentami','Docelowe wartości parametrów produktu'],'Na przykład większa bateria podnosi masę laptopa.'],
+['Co potwierdza certyfikat ISO 9001?',['Że firma ma działający system zarządzania jakością','Że każdy produkt firmy jest wolny od wad','Że firma jest liderem jakości w swojej branży','Że produkty firmy są najtańsze na rynku'],'Norma dotyczy systemu, nie pojedynczego wyrobu.'],
+['Rozpisujesz cel „mniej reklamacji” na coraz mniejsze działania. Jakiego narzędzia używasz?',['Diagramu drzewa','Diagramu Pareto','Wykresu Gantta','Karty kontrolnej'],'Drzewo prowadzi od celu do konkretnych kroków.'],
+['Klient mówi: „ma się szybko ładować”. Co wpiszesz jako cechę techniczną w QFD?',['Pełne ładowanie do 45 minut','Zadowolenie klientów z ładowania','Ładny wygląd ładowarki','Duża liczba dobrych opinii'],'Cecha techniczna musi być mierzalna.']
+]},
+{id:'d_zmiana',d:1,nr:110,n:'Zarządzanie zmianą',o:'Zmiana reaktywna i proaktywna, opór',z:'lista zagadnień z poprzednich lat; model Lewina i przykłady z ogólnej wiedzy',
+m:`<h3>Dwa podejścia</h3><table><tr><th></th><th>Reaktywna</th><th>Proaktywna</th></tr><tr><td>Kiedy</td><td>po zdarzeniu</td><td>zanim coś się stanie</td></tr><tr><td>Powód</td><td>przymus, kryzys</td><td>przewidywanie</td></tr><tr><td>Przykład</td><td>sklep otwiera sprzedaż online, bo klienci odeszli</td><td>sklep otwiera ją, gdy trend dopiero rośnie</td></tr></table>
+<h3>Trzy kroki Lewina</h3><ol><li><b>Rozmrożenie:</b> ludzie rozumieją, że zmiana jest potrzebna.</li><li><b>Zmiana:</b> wprowadzasz nowe zasady.</li><li><b>Zamrożenie:</b> nowe staje się normą.</li></ol>
+<h3>Skąd opór</h3><ul><li>strach przed utratą pracy lub pozycji</li><li>brak informacji</li><li>przyzwyczajenie</li><li>brak zaufania do szefów</li></ul>
+<h3>Co pomaga</h3><p>Wczesna rozmowa, udział ludzi w decyzjach, szkolenie, szybkie małe sukcesy.</p>
+<p class="pul">Pułapka: pominięcie ostatniego kroku sprawia, że ludzie wracają do starych nawyków.</p>`,
+q:[
+['Firma zmienia ofertę dopiero wtedy, gdy straciła połowę klientów. Jaka to zmiana?',['Reaktywna','Proaktywna','Planowana z wyprzedzeniem','Ewolucyjna'],'Zmianę wymusiło zdarzenie.'],
+['Producent aut spalinowych inwestuje w elektryki, zanim wymusi to rynek. Jaka to zmiana?',['Proaktywna','Reaktywna','Kryzysowa','Pozorna'],'Firma uprzedza zdarzenia.'],
+['Jaka jest kolejność kroków w modelu Lewina?',['Rozmrożenie, zmiana, zamrożenie','Zmiana, rozmrożenie, zamrożenie','Planowanie, kontrola, doskonalenie','Zamrożenie, zmiana, rozmrożenie'],'Najpierw trzeba podważyć stare nawyki, na końcu utrwalić nowe.'],
+['Po miesiącu od szkolenia ludzie wracają do starych metod. Którego kroku zabrakło?',['Zamrożenia','Rozmrożenia','Samej zmiany','Analizy rynku'],'Nowy sposób pracy nie stał się normą.'],
+['Co najlepiej zmniejsza opór wobec zmiany?',['Włączenie pracowników w decyzje','Ogłoszenie zmiany w ostatniej chwili','Zakaz rozmów o zmianie w zespole','Kary dla osób, które zadają pytania'],'Człowiek łatwiej przyjmuje zmianę, na którą miał wpływ.']
+]},
+{id:'d_dosk',d:1,nr:111,n:'Funkcje nauki, doskonałe firmy',o:'Peters i Waterman, 8 cech',z:'lista zagadnień i notatki z poprzednich lat; 8 cech według książki z 1982 roku, bo notatki podają inne',
+m:`<h3>Funkcje nauki</h3><ul><li><b>Opisowa:</b> jak jest. Raport o rotacji pracowników.</li><li><b>Wyjaśniająca:</b> dlaczego. Ludzie odchodzą przez brak awansów.</li><li><b>Przewidująca:</b> co będzie. Bez zmian odejdzie kolejne 10%.</li><li><b>Instrumentalna:</b> jak rozwiązać problem. Wprowadź ścieżki kariery.</li><li><b>Ideologiczna:</b> kształtuje wartości i przekonania.</li></ul>
+<h3>8 cech doskonałych przedsiębiorstw</h3><p>Peters i Waterman opisali je w książce „In Search of Excellence” (1982).</p>
+<ol><li>Nastawienie na działanie.</li><li>Blisko klienta.</li><li>Autonomia i przedsiębiorczość.</li><li>Wydajność dzięki ludziom.</li><li>Praktyczne kierowanie się wartościami.</li><li>Trzymanie się tego, na czym firma się zna.</li><li>Prosta struktura, mały sztab.</li><li>Jednocześnie luz i dyscyplina: wspólne wartości są sztywne, sposób pracy swobodny.</li></ol>
+<p>Krytyka: część opisanych firm wkrótce wpadła w kłopoty. Cechy z przeszłości nie gwarantują sukcesu.</p>
+<p class="pul">Pułapka: „trzymanie się tego, na czym się znasz” oznacza ostrożność wobec wchodzenia w obce branże.</p>`,
+q:[
+['Badanie ustala, dlaczego ludzie odchodzą z firmy. Jaka to funkcja nauki?',['Wyjaśniająca','Opisowa','Przewidująca','Ideologiczna'],'Pytanie „dlaczego” dotyczy przyczyn.'],
+['Która cecha należy do listy Petersa i Watermana?',['Prosta struktura i mały sztab','Rozbudowana kontrola centralna','Wejście w wiele obcych branż','Długie analizy przed działaniem'],'Pozostałe odpowiedzi są przeciwieństwem ich zaleceń.'],
+['Co znaczy „jednocześnie luz i dyscyplina”?',['Wartości są wspólne, a sposób pracy swobodny','Praca zdalna w piątki, a biuro w inne dni','Zarząd ma swobodę, a pracownicy ścisłe normy','Luźne cele na początku roku, a sztywne na końcu'],'Firma pilnuje kilku zasad, resztę zostawia ludziom.'],
+['Producent butów odrzuca pomysł otwarcia banku. Którą cechę doskonałych firm to pokazuje?',['Trzymanie się tego, na czym się zna','Silne nastawienie na działanie','Autonomię i przedsiębiorczość','Bliskość klienta'],'Firma rozwija to, co umie.'],
+['Jaki zarzut stawia się książce Petersa i Watermana?',['Część opisanych firm szybko straciła pozycję','Autorzy nie zbadali żadnej prawdziwej firmy','Autorzy opisali tylko firmy z Japonii','Książka zaleca rozbudowę biurokracji'],'Dawne sukcesy nie gwarantują przyszłych.']
+]},
+{id:'d_oceany',d:1,nr:112,n:'Oceany, innowacje, CSR',o:'Kim i Mauborgne, Schumpeter, Carroll',z:'testy i notatki z poprzednich lat; opis uzupełniony ogólną wiedzą',
+m:`<h3>Czerwony i błękitny ocean</h3><p>Pojęcia wprowadzili W. Chan Kim i Renée Mauborgne.</p>
+<ul><li><b>Czerwony ocean:</b> istniejący rynek i ostra walka o tych samych klientów.</li><li><b>Błękitny ocean:</b> nowa przestrzeń rynkowa, w której konkurencja na razie się nie liczy.</li></ul>
+<p>Przykład: Cirque du Soleil połączył cyrk z teatrem i zrezygnował ze zwierząt. Przyciągnął dorosłych, którzy do cyrku nie chodzili.</p>
+<h3>Innowacje według Schumpetera</h3><ol><li>nowy produkt</li><li>nowa metoda produkcji</li><li>nowy rynek zbytu</li><li>nowe źródło surowców</li><li>nowa organizacja branży</li></ol>
+<p><b>Twórcza destrukcja:</b> nowe rozwiązania wypierają stare. Streaming zastąpił wypożyczalnie filmów.</p>
+<h3>Piramida CSR Carrolla, od dołu</h3><ol><li><b>Ekonomiczna:</b> zarabiaj.</li><li><b>Prawna:</b> przestrzegaj prawa.</li><li><b>Etyczna:</b> postępuj uczciwie, także gdy prawo tego nie wymaga.</li><li><b>Filantropijna:</b> pomagaj z własnej woli.</li></ol>
+<h3>ESG</h3><p>Trzy obszary oceny firmy: środowisko (E), społeczeństwo (S), ład korporacyjny (G). ESG da się mierzyć i raportować.</p>
+<p class="pul">Pułapka: według Schumpetera sam pomysł to wynalazek. Innowacja zaczyna się przy pierwszym zastosowaniu na rynku.</p>`,
+q:[
+['Pięć sieci siłowni walczy o tych samych klientów coraz niższą ceną. Co to jest?',['Czerwony ocean','Błękitny ocean','Twórcza destrukcja','Organizacja sieciowa'],'Istniejący rynek i ostra rywalizacja to czerwony ocean.'],
+['Na czym polega strategia błękitnego oceanu?',['Na stworzeniu nowej przestrzeni rynkowej','Na obniżaniu cen poniżej konkurencji','Na przejęciu największego konkurenta','Na kopiowaniu praktyk lidera rynku'],'Firma szuka klientów, o których nikt jeszcze nie walczy.'],
+['Co według Schumpetera jest innowacją?',['Wejście na nowy rynek zbytu','Obniżka ceny starego produktu','Wzrost produkcji tą samą metodą','Zatrudnienie większej liczby osób'],'Nowy rynek to jeden z pięciu rodzajów na jego liście.'],
+['Co jest podstawą piramidy CSR Carrolla?',['Odpowiedzialność ekonomiczna','Odpowiedzialność prawna','Odpowiedzialność etyczna','Odpowiedzialność filantropijna'],'Firma, która nie zarabia, nie utrzyma pozostałych poziomów.'],
+['Firma z własnej woli funduje stypendia. Który to poziom piramidy Carrolla?',['Filantropijny','Prawny','Etyczny','Ekonomiczny'],'Tego nikt nie wymaga ani nie oczekuje jako normy.'],
+['Co oznacza litera G w ESG?',['Ład korporacyjny','Globalizację','Gospodarkę obiegu zamkniętego','Generowanie zysku'],'G pochodzi od „governance”: zarząd, przejrzystość, walka z korupcją.'],
+['Aparaty cyfrowe wyparły klisze i upadły zakłady fotograficzne. Jak nazwałby to Schumpeter?',['Twórcza destrukcja','Rosnący efekt skali','Błękitny ocean','Synergia'],'Nowe rozwiązanie niszczy stare.']
+]}
+);
 window.WSP.TEMATY.sort((a,b)=>(a.nr||99)-(b.nr||99));
+window.WSP.TEMATY.forEach(t=>{if(t.d)delete t.nr});
 if(typeof module!=='undefined')module.exports=window.WSP;

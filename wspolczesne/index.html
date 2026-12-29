@@ -72,7 +72,7 @@ const zap=()=>{try{localStorage.setItem(K,JSON.stringify(D))}catch(e){}};
 const miesz=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const P={};T.forEach(t=>t.q.forEach(q=>P[t.id+'|'+q[0]]={t,q}));
 if(D.ses&&D.ses.z.some(z=>!P[z.p]))D.ses=null;
-const klucze=t=>t.q.map(q=>t.id+'|'+q[0]),wsz=Object.keys(P);
+const klucze=t=>t.q.map(q=>t.id+'|'+q[0]),wsz=Object.keys(P),akt=T.filter(t=>!t.d).flatMap(klucze);
 let widok=D.ses?'ses':'tematy',temat=null;
 function rys(){
   const a=widok==='ses'?D.ses.skad:widok==='mat'?'tematy':widok;
@@ -82,31 +82,31 @@ function rys(){
 const idz=w=>{widok=w;rys();scrollTo(0,0)};
 const start=(skad,tyt,ks,o)=>{D.ses={skad,tyt,z:ks.map(p=>({p,k:miesz([0,1,2,3]),w:null})),i:0,...o};zap();idz('ses')};
 function vTematy(){
-  const ok=wsz.filter(k=>D.u[k]===1).length;
-  M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${wsz.length} pytań. Najpierw przeczytaj materiał, potem zrób pytania.</p>
-  ${T.map(t=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}
+  const ok=akt.filter(k=>D.u[k]===1).length;
+  M.innerHTML=`<h2>Tematy</h2><p class="opis">Umiesz ${ok} z ${akt.length} pytań z tegorocznej listy. Najpierw przeczytaj materiał, potem zrób pytania.</p>
+  ${T.map((t,i)=>{const n=klucze(t).filter(k=>D.u[k]===1).length;return `${t.d&&!T[i-1].d?'<h3>Z poprzednich lat</h3><p class="opis">Tego nie ma na tegorocznej liście 25 zagadnień ani w próbnym teście. Zostaw na koniec.</p>':''}<button class="kafel" data-t="${t.id}"><span><b>${t.n}</b><small>${t.o}</small></span><span class="stan ${n===t.q.length?'ok':''}">${n}/${t.q.length}</span></button>`}).join('')}
   ${WSP.BRAKI.length?`<h3>Czeka na slajdy</h3><p class="opis">${WSP.BRAKI.map(b=>b[1]).join(', ')}.</p>`:''}`;
   M.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{temat=b.dataset.t;idz('mat')});
 }
 function vMat(){
   const t=T.find(x=>x.id===temat);
-  M.innerHTML=`<div class="gora"><button id="x">‹ Tematy</button><span>${t.nr?'Zagadnienie '+t.nr:'Dodatek'}</span></div><h2>${t.n}</h2><div class="mat">${t.m}${t.z?`<p class="opis" style="margin-top:16px">Źródło: ${t.z}.</p>`:''}</div><div class="dol"><button class="glowny" id="s">Zrób ${t.q.length} pytań</button></div>`;
+  M.innerHTML=`<div class="gora"><button id="x">‹ Tematy</button><span>${t.d?'Z poprzednich lat':t.nr?'Zagadnienie '+t.nr:'Dodatek'}</span></div><h2>${t.n}</h2><div class="mat">${t.m}${t.z?`<p class="opis" style="margin-top:16px">Źródło: ${t.z}.</p>`:''}</div><div class="dol"><button class="glowny" id="s">Zrób ${t.q.length} pytań</button></div>`;
   M.querySelectorAll('.mat table').forEach(x=>{const r=document.createElement('div');r.className='ramka';x.replaceWith(r);r.appendChild(x)});
   g('x').onclick=()=>idz('tematy');
   g('s').onclick=()=>start('tematy',t.n,miesz(klucze(t)),{temat:t.id});
 }
 function vPow(){
-  const zl=wsz.filter(k=>D.u[k]===-1),nowe=wsz.filter(k=>!D.u[k]);
+  const zl=wsz.filter(k=>D.u[k]===-1),nowe=akt.filter(k=>!D.u[k]);
   M.innerHTML=`<h2>Powtórka</h2><p class="opis">Pytania z różnych tematów, z wyjaśnieniem po każdym.</p>
   <button class="kafel" id="a" ${zl.length?'':'disabled'}><span><b>Moje błędy</b><small>${zl.length?'Pytanie znika stąd, gdy odpowiesz dobrze':'Na razie pusto'}</small></span><span class="stan">${zl.length}</span></button>
   <button class="kafel" id="b"><span><b>Runda 15 pytań</b><small>Najpierw błędy i nowe pytania</small></span><span class="stan">${nowe.length} nowych</span></button>`;
   g('a').onclick=()=>start('pow','Moje błędy',miesz(zl).slice(0,20),{});
-  g('b').onclick=()=>start('pow','Runda',miesz(wsz).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
+  g('b').onclick=()=>start('pow','Runda',miesz(akt).sort((a,b)=>(D.u[a]||0)-(D.u[b]||0)).slice(0,15),{});
 }
 // Po jednym pytaniu z każdego zagadnienia z listy, reszta losowo, razem 25
 function losTest(){
   const a=T.filter(t=>t.nr).map(t=>miesz(klucze(t))[0]);
-  return miesz(a.concat(miesz(wsz.filter(k=>!a.includes(k))).slice(0,25-a.length)));
+  return miesz(a.concat(miesz(akt.filter(k=>!a.includes(k))).slice(0,25-a.length)));
 }
 function vTest(){
   M.innerHTML=`<h2>Próbny test</h2><p class="opis">25 pytań, jedna dobra odpowiedź, tak jak na egzaminie. Wynik i wyjaśnienia zobaczysz na końcu. Po jednym pytaniu z każdego zagadnienia z listy.</p>
