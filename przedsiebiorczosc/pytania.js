@@ -1,6 +1,6 @@
 // q: [treść, [poprawna, zła, zła, zła], wyjaśnienie]. Apka miesza odpowiedzi sama. z: źródło tematu.
 window.APKA={klucz:'egz_prz_v1',test:40,prog:24,
-BRAKI:['Osobowość przedsiębiorcy (wykład 3)','Innowacje i ich typy','Biznesplan'],
+BRAKI:['Innowacje i ich typy','Biznesplan'],
 TEMATY:[
 {id:'prawo',nr:1,n:'Przedsiębiorca w prawie',o:'Prawo przedsiębiorców i Kodeks cywilny',z:'wykład 1; przykłady pytań własne',
 m:`<p><b>Działalność gospodarcza</b> (art. 3 Prawa przedsiębiorców) to <b>zorganizowana</b> działalność <b>zarobkowa</b>, wykonywana <b>we własnym imieniu</b> i w sposób <b>ciągły</b>. Zapamiętaj cztery cechy.</p>
@@ -201,7 +201,81 @@ q:[
 ['Wędkarz otwiera sklep z przynętami, bo to jego pasja. Jaki to rodzaj?',['Pasjonatów','Intelektualna','Garażowa','Zależna'],'Zarabia na swoim hobby.'],
 ['Który motyw wykład łączy z przedsiębiorczością kobiet?',['Trudny powrót po urlopie macierzyńskim','Brak dostępu do studiów technicznych','Obowiązek przejęcia firmy rodziców','Chęć pracy dla jednego klienta'],'Obok tego wymienia niezależność i potrzeby rodziny.'],
 ['Kawiarnia zatrudnia osoby z niepełnosprawnościami, a zysk przeznacza na ich szkolenia. Jaki to rodzaj?',['Społeczna','Pasjonatów','Garażowa','Intelektualna'],'Celem jest zmiana społeczna, a sprzedaż ją finansuje.']]},
-{id:'pomysl',nr:15,n:'Skąd się biorą pomysły na biznes',o:'Kwestionowanie status quo i pierwszy test',z:'wykład 4; przykład z parasolem własny',
+{id:'intencje',nr:15,n:'Jak bardzo chcę i czy umiem',o:'Cztery typy według Fitzsimmonsa i Douglasa',z:'wykład 3 (na podstawie Fitzsimmons i Douglas, 2011); polskie nazwy typów i przykłady własne',
+m:`<p>Zamiar założenia firmy zależy od dwóch rzeczy:</p><ul><li><b>jak bardzo chcę</b> (motywacja): na ile atrakcyjna wydaje mi się taka praca</li><li><b>czy umiem</b> (kompetencje): poczucie własnej skuteczności, mierzone kwestionariuszem (Chen i in., 1998)</li></ul>
+<table><tr><th></th><th>Chcę mało</th><th>Chcę bardzo</th></tr><tr><td><b>Umiem</b></td><td>przypadkowy (accidental)</td><td>naturalny (natural)</td></tr><tr><td><b>Nie umiem</b></td><td>nie-przedsiębiorca (non-entrepreneur)</td><td>nieunikniony (inevitable)</td></tr></table>
+<p>Zamiar jest <b>bardzo wysoki</b> u naturalnego, <b>niski</b> u nie-przedsiębiorcy, a u dwóch pozostałych <b>wystarczająco wysoki</b>, żeby firma powstała.</p>
+<p>Przykłady. Świetna kucharka nie marzy o firmie, ale znajomi namówili ją na catering: przypadkowa. Kuba marzy o własnej marce ubrań, ale nie wierzy w swoje umiejętności: nieunikniony.</p>
+<p class="pul">Pułapka: badanie mierzy postrzeganie, czyli ocenę własnych umiejętności. Ktoś może umieć dużo i w siebie nie wierzyć.</p>`,
+q:[
+['Ola świetnie zna się na handlu, ale praca na swoim jej nie pociąga. Jaki to typ?',['Przypadkowy','Naturalny','Nieunikniony','Nie-przedsiębiorca'],'Wysokie poczucie umiejętności, niska atrakcyjność.'],
+['Kto ma bardzo wysoki zamiar założenia firmy?',['Naturalny przedsiębiorca','Przypadkowy przedsiębiorca','Nieunikniony przedsiębiorca','Każdy, kto ma kapitał'],'Chce i czuje, że umie.'],
+['Kuba marzy o firmie, ale nie wierzy w swoje umiejętności. Jaki to typ?',['Nieunikniony','Naturalny','Przypadkowy','Nie-przedsiębiorca'],'Wysoka atrakcyjność, niskie poczucie umiejętności.'],
+['Co oznacza wymiar „czy umiem”?',['Poczucie własnej skuteczności','Średnią ocen ze studiów','Liczbę lat doświadczenia','Atrakcyjność pracy na swoim'],'Mierzy się je kwestionariuszem. Atrakcyjność to drugi wymiar.'],
+['Co oznacza wymiar „jak bardzo chcę”?',['Postrzeganą atrakcyjność pracy','Poczucie własnej skuteczności','Gotowość banku do pożyczki','Poparcie rodziny i znajomych'],'Badany ocenia różne scenariusze kariery.']]},
+{id:'gemidea',nr:16,n:'Założenia modelu GEM',o:'Przymus, okazje i dwa założenia',z:'wykład 3 i raport GEM Polska 2025, s. 133-134; przykłady własne',
+m:`<h3>Dwa założenia</h3><ol style="margin-left:20px"><li>Stan gospodarki mocno zależy od osób, które prowadzą działalność. Dotyczy to <b>każdego</b> etapu rozwoju kraju.</li><li>Potencjał gospodarki tworzą jednostki ze <b>zdolnością i motywacją</b>. Pomaga im pozytywny odbiór społeczny.</li></ol>
+<h3>Przymus a okazja</h3><p><b>Przedsiębiorczość z przymusu</b> pojawia się, gdy brakuje pracy. Może wspierać słabsze regiony i gospodarkę w czasie bezrobocia. Bogate gospodarki tworzą więcej <b>okazji</b> biznesowych, ale też więcej etatów.</p>
+<h3>Co wpływa na co</h3><p>Uwarunkowania kraju, wartości społeczne i cechy jednostki wpływają na aktywność przedsiębiorczą. Z niej powstają miejsca pracy i wartość dodana, a potem rozwój społeczno-gospodarczy.</p>
+<h3>Rodzaje aktywności</h3><ul><li><b>TEA</b>: własna działalność</li><li><b>EEA</b>: intraprzedsiębiorczość, czyli przedsiębiorczość pracownika wewnątrz firmy</li></ul>
+<p>Nowe miejsca pracy tworzą głównie firmy o wysokim potencjale wzrostu. Konkurencyjność pobudzają firmy innowacyjne i działające za granicą.</p>
+<p class="pul">Pułapka: przedsiębiorczość z przymusu też pomaga gospodarce. Model GEM nie uznaje jej za bezwartościową.</p>`,
+q:[
+['Po zamknięciu fabryki pan Marek nie może znaleźć pracy i otwiera warsztat. Co to jest?',['Przedsiębiorczość z przymusu','Intraprzedsiębiorczość','Przedsiębiorczość hybrydowa','Przedsiębiorczość akademicka'],'Powodem jest brak innych opcji zatrudnienia.'],
+['Pracowniczka korporacji tworzy w niej nową linię usług. Jak to się nazywa?',['Intraprzedsiębiorczość','Przedsiębiorczość z przymusu','Przedsiębiorczość solo','Przedsiębiorczość zależna'],'W modelu GEM oznacza ją skrót EEA.'],
+['Które firmy według modelu GEM tworzą głównie nowe miejsca pracy?',['O wysokim potencjale wzrostu','Działające dłużej niż 10 lat','Prowadzone bez pracowników','Działające tylko lokalnie'],'Konkurencyjność pobudzają firmy innowacyjne i międzynarodowe.'],
+['Co wzmacnia potencjał przedsiębiorczy gospodarki?',['Pozytywny odbiór społeczny','Brak konkurencji z zagranicy','Wysokie bezrobocie młodych','Mała liczba szkół wyższych'],'Podstawą są zdolności i motywacja jednostek.'],
+['Czego jest więcej w gospodarkach rozwiniętych?',['Okazji biznesowych i miejsc pracy','Przedsiębiorczości z przymusu i bezrobocia','Regionów bez instytucji i firm','Firm bez innowacji i eksportu'],'Dlatego część osób wybiera etat zamiast firmy.']]},
+{id:'zaufanie',nr:17,n:'Zaufanie do biznesu i wizerunek przedsiębiorcy',o:'Edelman Trust Barometer i GEM',z:'wykład 3 (Edelman Trust Barometer 2025, GEM Polska 2025)',
+m:`<h3>Edelman Trust Barometer 2025</h3><p>Badanie w 28 krajach, 33 000 osób.</p><table><tr><th>Instytucja</th><th>Zaufanie</th></tr><tr><td><b>biznes</b></td><td><b>62%</b></td></tr><tr><td>organizacje pozarządowe</td><td>58%</td></tr><tr><td>rząd</td><td>52%</td></tr><tr><td>media</td><td>52%</td></tr></table>
+<p>Tylko biznes jest postrzegany jako <b>kompetentny i etyczny</b> naraz. Organizacje pozarządowe wypadają bardzo etycznie, ale mają zerowy wynik w kompetencjach. Rząd i media są po stronie niekompetentnych i nieetycznych.</p>
+<h3>Polska (GEM, 2024)</h3><ul><li><b>63%</b>: przedsiębiorcom, którzy odnieśli sukces, należy się uznanie</li><li><b>43%</b>: prowadzenie firmy to dobry sposób na życie, w 2018 r. było to 86%</li><li><b>38%</b>: w mediach są pozytywne treści o przedsiębiorcach</li><li><b>83%</b>: firmę zakłada się łatwo, w 2019 r. 90%, a w 2020 r. 59%</li></ul>
+<p class="pul">Pułapka: Polacy uważają, że założyć firmę jest łatwo i że sami coś umieją. Mimo to planuje ją tylko 3,1%. Dobra ocena warunków nie przekłada się na chęć.</p>`,
+q:[
+['Która instytucja cieszy się największym zaufaniem według badania Edelmana z 2025 roku?',['Biznes','Rząd','Media','Organizacje pozarządowe'],'Biznes ma 62%, organizacje pozarządowe 58%.'],
+['Co wyróżnia biznes w badaniu Edelmana?',['Jest uważany za kompetentny i etyczny','Jest uważany za etyczny, ale niekompetentny','Jest uważany za kompetentny, ale nieetyczny','Jest uważany za najmniej kompetentny'],'Żadna inna badana instytucja nie łączy obu cech.'],
+['Jak postrzegane są organizacje pozarządowe?',['Jako etyczne, ale mało kompetentne','Jako kompetentne, ale mało etyczne','Jako nieetyczne i niekompetentne','Tak samo jak rząd'],'Mają najwyższy wynik w etyce.'],
+['W którym roku ocena łatwości założenia firmy w Polsce mocno spadła?',['W 2020','W 2019','W 2023','W 2024'],'Z 90% do 59%, w roku pandemii.'],
+['Ilu Polaków uważa prowadzenie firmy za dobry sposób na życie?',['43%','63%','83%','38%'],'63% docenia sukces, 83% widzi łatwy start, a 38% dostrzega pozytywne treści w mediach.'],
+['Co pokazuje zestawienie 83% i 3,1% w polskich wynikach?',['Łatwy start nie wystarcza, żeby chcieć firmy','Większość Polaków prowadzi już firmę','Polacy uważają zakładanie firmy za trudne','Media zachęcają do zakładania firm'],'83% ocenia start jako prosty, a tylko 3,1% planuje firmę w ciągu 3 lat.']]},
+{id:'powody',nr:18,n:'Rodzaje motywacji i co się zmieniło',o:'Materialne, osobiste, związane z innymi',z:'wykład 3 (inFakt 2018, PIE 2023, GEM 2024 i podział z wykładu); przykłady własne',
+m:`<h3>Trzy grupy motywacji</h3><table><tr><th>Grupa</th><th>Co do niej należy</th></tr><tr><td><b>materialne</b></td><td>wyższy dochód, wpływ na sytuację finansową, większe przyszłe możliwości</td></tr><tr><td><b>osobiste indywidualne</b></td><td>niezależność, poczucie własnej wartości, misja, styl życia</td></tr><tr><td><b>osobiste związane z innymi</b></td><td>życie rodzinne, działanie na rzecz innych</td></tr></table>
+<h3>Badanie inFakt, 2018</h3><ul><li><b>64%</b> niezależność i samodzielność</li><li>55% wyższe zarobki</li><li>41% osiągnięcia niemożliwe bez firmy</li><li>17% wymóg pracodawcy</li></ul><p>Największa korzyść z firmy: „sam sobie jestem szefem” (62%).</p>
+<h3>Przełom w 2020 roku</h3><p>W pandemii mocno spadły w Polsce chęć zmiany świata i tradycja rodzinna. Wzrosły zapewnienie utrzymania i chęć bogacenia się. W 2024 r. na pierwszym miejscu jest <b>utrzymanie (71%)</b>.</p>
+<h3>Osoby 50+</h3><p>71% wskazuje niezależność, a 69% wykorzystanie doświadczenia. Ważna jest też aktywność po utracie pracy.</p>
+<p class="pul">Pułapka: wynik zależy od badania. W inFakt 2018 wygrywa niezależność, a w GEM 2024 utrzymanie. Liczba 71% pojawia się dwa razy: utrzymanie w GEM i niezależność u osób 50+.</p>`,
+q:[
+['Do której grupy należy motyw „chcę mieć więcej czasu dla dzieci”?',['Osobiste związane z innymi','Osobiste indywidualne','Materialne i finansowe','Wymuszone przez rynek'],'Życie rodzinne dotyczy innych ludzi.'],
+['Do której grupy wykład zalicza niezależność?',['Osobiste indywidualne','Osobiste związane z innymi','Materialne','Rodzinne'],'Razem z misją, stylem życia i poczuciem własnej wartości.'],
+['Co najczęściej skłaniało do założenia firmy w badaniu inFakt z 2018 roku?',['Niezależność','Wyższe zarobki','Dotacja','Wymóg pracodawcy'],'Niezależność miała 64%, zarobki 55%.'],
+['Co stało się z motywacjami Polaków w 2020 roku?',['Spadła chęć zmiany świata','Wzrosła rola tradycji rodzinnej','Spadła potrzeba utrzymania','Zniknęła chęć bogacenia się'],'Wzrosły utrzymanie i chęć bogacenia się.'],
+['Który motyw jest typowy dla przedsiębiorców 50+?',['Wykorzystanie doświadczenia','Zdobycie pierwszej pracy','Zwolnienie z podatków','Sukces globalny'],'Wskazało go 69% badanych (PIE 2023).'],
+['Czym polskie motywy różnią się od europejskich?',['Silniejsza jest konieczność','Silniejsza jest chęć zmiany świata','Silniejsza jest tradycja','Słabsza jest potrzeba utrzymania'],'W Europie więcej osób kieruje się chęcią zmiany świata.']]},
+{id:'maslow',nr:19,n:'Motywacje a potrzeby i rodzaj biznesu',o:'Maslow i trzy typy przedsiębiorców',z:'wykład 3 (na podstawie Cieślik, 2014, s. 39); przykłady własne',
+m:`<h3>Hierarchia potrzeb Maslowa</h3><table><tr><th>Grupa motywacji</th><th>Potrzeby</th></tr><tr><td><b>Przetrwania</b></td><td>podstawowe: fizjologiczne, bezpieczeństwa</td></tr><tr><td><b>Rozwoju</b></td><td>wyższego rzędu: społeczne, uznania, samorealizacji</td></tr></table>
+<h3>Motywacja a rodzaj biznesu</h3><table><tr><th></th><th>Liderzy innowacyjni</th><th>Umiarkowane ambicje</th><th>Tradycyjny small business</th></tr><tr><td><b>Pieniądze</b></td><td>szansa na duże pieniądze</td><td>solidna baza dla rodziny</td><td>podstawowe lub dodatkowe źródło utrzymania</td></tr><tr><td><b>Niezależność</b></td><td>kontrola nad losem własnym i innych</td><td>podporządkowana planom rozwoju</td><td>praca na swoim, bez szefa, z rodziną</td></tr><tr><td><b>Ambicja rozwoju</b></td><td>sukces krajowy lub globalny</td><td>pozycja firmy w skali lokalnej</td><td>brak</td></tr></table>
+<p>Dwie pierwsze grupy to <b>ambitni przedsiębiorcy</b>.</p>
+<p>Przykład. Trzy osoby otwierają piekarnie. Jedna chce sieci w całej Europie (lider). Druga chce być najlepsza w mieście (umiarkowane ambicje). Trzecia chce spokojnie zarabiać na życie (tradycyjny small business).</p>
+<p class="pul">Pułapka: potrzeby społeczne należą na slajdzie do motywacji rozwoju. Do przetrwania należą tylko dwa najniższe piętra.</p>`,
+q:[
+['Które potrzeby wykład łączy z motywacją przetrwania?',['Fizjologiczne i bezpieczeństwa','Społeczne i uznania','Uznania i samorealizacji','Bezpieczeństwa i społeczne'],'To potrzeby podstawowe.'],
+['Do której grupy należą potrzeby społeczne?',['Do motywacji rozwoju','Do motywacji przetrwania','Do motywacji materialnych','Do żadnej z grup'],'Razem z uznaniem i samorealizacją.'],
+['Anna chce, żeby jej firma była najbardziej ceniona w mieście. Jaki to typ?',['Umiarkowane ambicje rozwojowe','Tradycyjny small business','Lider innowacyjnej przedsiębiorczości','Przedsiębiorca z przymusu'],'Satysfakcję daje jej pozycja w skali lokalnej.'],
+['Czego według tabeli nie ma w tradycyjnym small businessie?',['Ambicji rozwoju','Motywu ekonomicznego','Motywu niezależności','Pracy z rodziną'],'To pole jest puste.'],
+['Kogo obejmuje pojęcie ambitnych przedsiębiorców?',['Liderów i osoby o umiarkowanych ambicjach','Wyłącznie właścicieli startupów technologicznych','Liderów i tradycyjny small business','Każdego, kto założył firmę'],'Tradycyjny small business jest poza tą grupą.'],
+['Co jest motywem ekonomicznym lidera dynamicznej przedsiębiorczości?',['Szansa na duże pieniądze','Dodatkowe źródło utrzymania','Solidna baza dla rodziny','Praca bez szefa'],'Praca bez szefa to motyw niezależności w small businessie.']]},
+{id:'kompetencje',nr:20,n:'Kompetencje właściciela firmy',o:'Przedsiębiorcze, menedżerskie, techniczne',z:'wykład 3 (tabela za Kamińska, 2016); przykłady własne',
+m:`<table><tr><th>Grupa</th><th>Co obejmuje</th></tr><tr><td><b>Przedsiębiorcze</b></td><td>wytrwałość, umiarkowana skłonność do ryzyka, kreatywność, elastyczność</td></tr><tr><td><b>Menedżerskie</b></td><td>biznesowe, marketingowe, finansowe, zarządzanie zasobami ludzkimi</td></tr><tr><td><b>Techniczne</b></td><td>umiejętności związane z procesem produkcyjnym</td></tr></table>
+<p>Wykład dodaje też wyznaczanie celów, priorytety i planowanie pracy.</p>
+<p>Przykład stolarza. Umie zrobić stół: kompetencja techniczna. Umie policzyć marżę i zatrudnić pomocnika: menedżerska. Nie poddaje się po trzech odmowach klientów: przedsiębiorcza.</p>
+<p class="pul">Pułapka: skłonność do ryzyka ma być <b>umiarkowana</b>. Przedsiębiorca nie jest hazardzistą.</p>`,
+q:[
+['Do której grupy należy wytrwałość?',['Przedsiębiorczych','Menedżerskich','Technicznych','Finansowych'],'Obok kreatywności, elastyczności i umiarkowanej skłonności do ryzyka.'],
+['Właścicielka cukierni umie temperować czekoladę. Jaka to kompetencja?',['Techniczna','Menedżerska','Przedsiębiorcza','Marketingowa'],'Dotyczy procesu produkcji.'],
+['Jaka skłonność do ryzyka należy do kompetencji przedsiębiorczych?',['Umiarkowana','Jak największa','Żadna','Zmienna'],'Przedsiębiorca ocenia ryzyko, zanim je podejmie.'],
+['Właściciel rekrutuje pracowników i planuje budżet reklamy. Jakich kompetencji używa?',['Menedżerskich','Technicznych','Przedsiębiorczych','Produkcyjnych'],'Należą tu finanse, marketing i zarządzanie ludźmi.'],
+['Klient zmienił wymagania, a firma szybko dostosowała ofertę. Która kompetencja pomogła?',['Elastyczność','Wytrwałość','Rachunkowość','Obsługa maszyn'],'Elastyczność należy do kompetencji przedsiębiorczych.']]},
+{id:'pomysl',nr:21,n:'Skąd się biorą pomysły na biznes',o:'Kwestionowanie status quo i pierwszy test',z:'wykład 4; przykład z parasolem własny',
 m:`<h3>Kwestionowanie status quo</h3><p>Zadawaj jak najwięcej pytań <b>dlaczego</b>, żeby dojść do prawdziwych przyczyn:</p><ul><li>Dlaczego ludzie to kupują?</li><li>Dlaczego używają tego w ten sposób?</li><li>Dlaczego zaprojektowano to właśnie tak?</li><li>Dlaczego ludzie mieliby chcieć to zmienić?</li></ul>
 <h3>Przykłady z wykładu</h3><table><tr><th>Firma</th><th>Pytanie</th><th>Odpowiedź</th></tr><tr><td><b>Saule Technologies</b></td><td>Czy panele słoneczne muszą być statyczne?</td><td>elastyczne <b>perowskity</b> na dachu, aucie, telefonie i ubraniu</td></tr><tr><td><b>SunRoof</b></td><td>Czy panele muszą być osobną konstrukcją na dachu?</td><td>dach, który sam jest panelem</td></tr></table>
 <h3>Airbnb, 2007</h3><p>Brian Chesky i Joe Gebbia nie mieli na czynsz w San Francisco. Wynajęli uczestnikom konferencji dmuchane materace i podali śniadanie. Nazwali to AirBed & Breakfast. Skorzystały trzy osoby. Był to <b>pierwszy test koncepcji</b>.</p>
@@ -214,7 +288,7 @@ q:[
 ['Czym był pierwszy nocleg w historii Airbnb?',['Testem koncepcji','Kampanią reklamową','Studium wykonalności','Rundą inwestycyjną'],'Trzech gości pokazało, że pomysł ma potencjał.'],
 ['Od jakiego problemu zaczęli założyciele Airbnb?',['Od braku pieniędzy na czynsz','Od braku hoteli w Europie','Od nadmiaru pustych biur','Od skarg na ceny lotów'],'Wynajęli materace uczestnikom konferencji.'],
 ['Jaka cecha perowskitu pozwala użyć go na ubraniach?',['Elastyczność','Duża waga','Statyczność','Przezroczystość szkła'],'Można go stosować na różnych powierzchniach.']]},
-{id:'pestel',nr:16,n:'Analiza PESTEL',o:'Siły w otoczeniu i wartość oczekiwana',z:'wykład 4; rozwinięcie skrótu z ogólnej wiedzy, przykłady poza lodami własne',
+{id:'pestel',nr:22,n:'Analiza PESTEL',o:'Siły w otoczeniu i wartość oczekiwana',z:'wykład 4; rozwinięcie skrótu z ogólnej wiedzy, przykłady poza lodami własne',
 m:`<p>PESTEL zbiera i porządkuje <b>siły zewnętrzne</b>, które działają na organizację.</p>
 <table><tr><th>Litera</th><th>Czynniki</th><th>Przykład dla kawiarni</th></tr><tr><td>P</td><td>polityczne</td><td>nowe cła na kawę</td></tr><tr><td>E</td><td>ekonomiczne</td><td>inflacja</td></tr><tr><td>S</td><td>społeczne</td><td>moda na napoje roślinne</td></tr><tr><td>T</td><td>technologiczne</td><td>zamówienia w aplikacji</td></tr><tr><td>E</td><td>środowiskowe</td><td>susze na plantacjach</td></tr><tr><td>L</td><td>prawne</td><td>zakaz plastikowych słomek</td></tr></table>
 <h3>Po co</h3><ul><li>szybciej widać szanse i zagrożenia, co pomaga zdobyć przewagę</li><li>łatwiej znaleźć nieoczywiste rozwiązania, powiązania i trendy</li></ul>
@@ -229,7 +303,7 @@ q:[
 ['Co oznacza charakter czynnika w tabeli PESTEL?',['Czy wpływ jest pozytywny, czy negatywny','Czy trend rośnie, czy maleje','Jak bardzo czynnik jest prawdopodobny','Ile lat będzie działał'],'Kierunek zmian to trend, a czas to horyzont.'],
 ['Jakie dwa czynniki oznaczają litery E?',['Ekonomiczne i środowiskowe','Ekonomiczne i etyczne','Edukacyjne i środowiskowe','Etyczne i energetyczne'],'Drugie E pochodzi od angielskiego environmental.'],
 ['Jak PESTEL pomaga zdobyć przewagę konkurencyjną?',['Szybciej widać szanse i zagrożenia','Obniża koszt pozyskania klienta','Ustala najlepszą cenę produktu','Zastępuje rozmowy z klientami'],'Kto wcześniej zauważy zmianę, ten wcześniej zareaguje.']]},
-{id:'wykonalnosc',nr:17,n:'Studium wykonalności',o:'Między pomysłem a biznesplanem, przykład Whisbear',z:'wykład 4; przykład z promem własny',
+{id:'wykonalnosc',nr:23,n:'Studium wykonalności',o:'Między pomysłem a biznesplanem, przykład Whisbear',z:'wykład 4; przykład z promem własny',
 m:`<h3>Trzy kroki</h3><table><tr><th>Krok</th><th>Cel</th></tr><tr><td>1. <b>Badanie możliwości</b></td><td>wstępna ocena na podstawie danych wtórnych (raporty) i wstępnych (dyskusje)</td></tr><tr><td>2. <b>Studium wykonalności</b></td><td>uzasadnienie, czy pomysł jest wykonalny w różnych aspektach</td></tr><tr><td>3. <b>Biznesplan</b></td><td>uruchomienie działalności na bazie rachunku ekonomicznego</td></tr></table>
 <h3>Siedem obszarów</h3><p>Prawny, techniczny, ekonomiczny, społeczny, środowiskowy, organizacyjny i rynkowy.</p>
 <p>Przykład. Chcesz uruchomić prom przez rzekę. Czy wolno (prawny)? Czy silnik wystarczy (techniczny)? Czy bilet pokryje koszty (ekonomiczny)? Czy ktoś będzie pływał (rynkowy)?</p>
@@ -243,7 +317,7 @@ q:[
 ['Co według wykładu było największym problemem firmy Whisbear?',['Spadek liczby urodzeń','Brak rozpoznawalności','Zakaz sprzedaży w Anglii','Awaria produktu'],'Mniej dzieci to mniej klientów na produkty dla niemowląt.'],
 ['Skąd wziął się pomysł na Whisbear?',['Z dźwięku suszarki do włosów','Z raportu o rynku zabawek w Polsce','Z konkursu dla startupów','Z hałasu samolotu'],'Założycielki szukały sposobu na usypianie własnych dzieci.'],
 ['Na czym opiera się biznesplan według wykładu?',['Na rachunku ekonomicznym','Na danych wtórnych','Na dyskusjach ze znajomymi','Na intuicji założyciela'],'Jego celem jest uruchomienie działalności.']]},
-{id:'gallen',nr:18,n:'Model biznesowy St. Gallen',o:'Kto, co, jak, dlaczego',z:'wykład 4; przykład siłowni własny',
+{id:'gallen',nr:24,n:'Model biznesowy St. Gallen',o:'Kto, co, jak, dlaczego',z:'wykład 4; przykład siłowni własny',
 m:`<p>Model opisuje biznes czterema pytaniami. W środku trójkąta jest <b>klient</b>.</p>
 <table><tr><th>Pytanie</th><th>Czego dotyczy</th><th>Siłownia 24h</th></tr><tr><td><b>Kto?</b></td><td>segmenty klientów</td><td>osoby pracujące zmianowo</td></tr><tr><td><b>Co?</b></td><td>wartość dla klienta</td><td>trening o dowolnej porze</td></tr><tr><td><b>Jak?</b></td><td>procesy i działania (łańcuch wartości)</td><td>wejście z kodem, bez recepcji</td></tr><tr><td><b>Dlaczego?</b></td><td>model przychodów, skąd zysk</td><td>abonament i niskie koszty obsługi</td></tr></table>
 <p class="pul">Pułapka: „dlaczego” nie pyta o misję firmy. Pyta, dlaczego to się opłaca. „Co” to wartość, a sam produkt jest tylko jej nośnikiem.</p>`,
@@ -254,7 +328,7 @@ q:[
 ['Firma obiecuje rodzicom niemowląt spokojny sen. Na które pytanie odpowiada „spokojny sen”?',['Co?','Kto?','Jak?','Dlaczego?'],'To wartość dla klienta. Rodzice niemowląt odpowiadają na pytanie „kto”.'],
 ['Z ilu pytań składa się model St. Gallen?',['Z czterech','Z dziewięciu','Z sześciu','Z siedmiu'],'Dziewięć pól ma Business Model Canvas, a sześć liter PESTEL.'],
 ['Które zdanie o wartości jest zgodne z wykładem?',['Wartość to coś innego niż sam produkt','Wartość to cena produktu w sklepie','Wartość to koszt wytworzenia produktu','Wartość to liczba funkcji produktu'],'Klient kupuje to, co produkt mu daje.']]},
-{id:'vpc',nr:19,n:'Value Proposition Canvas',o:'Zadania, korzyści i bóle klienta',z:'wykład 4 (na podstawie Osterwalder i in., 2014); przykład z paczkomatem własny',
+{id:'vpc',nr:25,n:'Value Proposition Canvas',o:'Zadania, korzyści i bóle klienta',z:'wykład 4 (na podstawie Osterwalder i in., 2014); przykład z paczkomatem własny',
 m:`<table><tr><th>Klient</th><th>Oferta</th></tr><tr><td><b>Zadania</b>: co chce zrobić (funkcjonalne, emocjonalne, społeczne)</td><td><b>Produkty i usługi</b></td></tr><tr><td><b>Korzyści</b> (gains)</td><td><b>Tworzenie korzyści</b> (gain creators)</td></tr><tr><td><b>Bóle</b> (pains), czyli problemy</td><td><b>Uśmierzanie bólu</b> (pain relievers)</td></tr></table>
 <p>Kolejność: krok 1 to <b>segment klientów</b>, krok 2 to <b>propozycja wartości</b>.</p>
 <p>Przykład odbioru paczki. Zadanie: odebrać przesyłkę. Ból: kurier przychodzi, gdy nikogo nie ma. Uśmierzenie: automat czynny całą dobę. Na wykładzie porównywano tak DPD, InPost i DHL.</p>
@@ -267,7 +341,7 @@ q:[
 ['Ktoś kupuje drogi zegarek, żeby zrobić wrażenie na znajomych. Jakie to zadanie?',['Społeczne','Funkcjonalne','Techniczne','Finansowe'],'Dotyczy tego, jak widzą go inni.'],
 ['Co w ofercie odpowiada na korzyści klienta?',['Tworzenie korzyści','Uśmierzanie bólu','Segment klientów','Struktura kosztów'],'To para gains i gain creators.'],
 ['Które firmy porównywano na wykładzie za pomocą tego narzędzia?',['DPD, InPost i DHL','Red Bull, Monster i GNC','Apple, Airbnb i Starbucks','Saule, SunRoof i Whisbear'],'Chodziło o zadania i bóle klienta firm kurierskich.']]},
-{id:'nisza',nr:20,n:'Must have i boczne drzwi',o:'Silent Eight, 5-hour Energy, RXBar',z:'wykład 4 (na podstawie „Startupowcy” oraz G. Raz, „Jak zbudowałem firmę”)',
+{id:'nisza',nr:26,n:'Must have i boczne drzwi',o:'Silent Eight, 5-hour Energy, RXBar',z:'wykład 4 (na podstawie „Startupowcy” oraz G. Raz, „Jak zbudowałem firmę”)',
 m:`<h3>Must have czy nice to have</h3><p>Założyciele <b>Silent Eight</b> chcieli zrobić „Google dla korporacji”, czyli wyszukiwarkę wewnętrznych archiwów. Problem był prawdziwy, ale nie był pierwszą potrzebą. Firmy radziły sobie inaczej, na przykład przeszukiwali archiwa praktykanci.</p><ul><li><b>must have</b>: klient musi to mieć</li><li><b>nice to have</b>: miło mieć, ale można bez tego żyć</li></ul><p>Skutek: trudniej o klientów, a przez to o rentowność i skalę.</p>
 <h3>Strategia bocznych drzwi</h3><p>Nie wchodzisz tam, gdzie są giganci. Szukasz <b>niszy</b>.</p><table><tr><th>Produkt</th><th>Czego unikał</th><th>Gdzie wszedł</th></tr><tr><td><b>5-hour Energy</b> (Manoj Bhargava)</td><td>Red Bull i Monster</td><td>kategoria shot energetyczny, sklepy z witaminami GNC</td></tr><tr><td><b>RXBar</b> (Peter Rahal)</td><td>zatłoczone półki marketów</td><td>baton paleo, kluby crossfit i sprzedaż bezpośrednia</td></tr></table>
 <p class="pul">Pułapka: prawdziwy problem nie wystarczy. Musi być na tyle ważny, żeby klient chciał za rozwiązanie zapłacić.</p>`,
@@ -279,7 +353,7 @@ q:[
 ['Jaką kategorię wybrał twórca 5-hour Energy?',['Shot energetyczny','Napój gazowany','Baton proteinowy','Tabletkę z kofeiną'],'Dzięki temu nie stał na półce obok Red Bulla i Monstera.'],
 ['Księgowa mówi: „fajna aplikacja, ale Excel mi wystarcza”. Czym jest ta aplikacja?',['Rozwiązaniem „nice to have”','Rozwiązaniem „must have”','Bocznymi drzwiami','Uśmierzeniem bólu'],'Klientka ma wystarczający zamiennik.'],
 ['Jaki skutek ma oferowanie produktu „nice to have”?',['Trudniej o rentowność i skalę','Łatwiej o wysoką cenę','Szybciej rośnie liczba klientów','Spada ryzyko konkurencji'],'Zaczyna się od trudności z pozyskaniem klientów.']]},
-{id:'zarabianie',nr:21,n:'Modele zarabiania',o:'Siedem sposobów na przychód',z:'wykład 4; część przykładów własna',
+{id:'zarabianie',nr:27,n:'Modele zarabiania',o:'Siedem sposobów na przychód',z:'wykład 4; część przykładów własna',
 m:`<table><tr><th>Model</th><th>Za co płaci klient</th><th>Przykład</th></tr><tr><td><b>Sprzedaż aktywów</b></td><td>za własność fizycznego produktu</td><td>rower w sklepie</td></tr><tr><td><b>Opłata za używanie</b></td><td>im więcej korzysta, tym więcej płaci</td><td>telefon</td></tr><tr><td><b>Abonament</b></td><td>za ciągły dostęp</td><td>karnet na siłownię</td></tr><tr><td><b>Pożyczka, wynajem, leasing</b></td><td>za czasowe prawo do użytkowania</td><td>wynajem samochodu</td></tr><tr><td><b>Licencja</b></td><td>za użycie chronionej własności intelektualnej</td><td>prawo do technologii</td></tr><tr><td><b>Prowizja</b></td><td>za pośrednictwo między stronami</td><td>agent nieruchomości</td></tr><tr><td><b>Reklama</b></td><td>za promowanie produktu lub marki</td><td>banner w serwisie</td></tr></table>
 <p>Jedna firma może łączyć kilka modeli. Serwis z muzyką bierze abonament, a od osób bez abonamentu zarabia na reklamach.</p>
 <p class="pul">Pułapka: abonament płacisz tak samo, gdy korzystasz raz i trzydzieści razy. Opłata za używanie rośnie razem z użyciem.</p>`,
@@ -291,7 +365,7 @@ q:[
 ['Firma wynajmuje koparkę na trzy miesiące. Jaki to model?',['Wynajem','Sprzedaż aktywów','Licencja','Reklama'],'Klient dostaje prawo użytkowania na określony czas.'],
 ['Blog jest darmowy, a producenci butów płacą za bannery. Jaki to model?',['Reklama','Prowizja','Abonament','Opłata za używanie'],'Płaci reklamodawca, a nie czytelnik.'],
 ['Co klient dostaje w modelu sprzedaży aktywów?',['Własność fizycznego produktu','Czasowy dostęp do usługi','Prawo do użycia patentu','Kontakt z drugą stroną transakcji'],'Pozostałe odpowiedzi opisują abonament, licencję i prowizję.']]},
-{id:'ceny',nr:22,n:'Strategie cenowe',o:'Cena oparta na kosztach albo na wartości',z:'wykład 4; przykłady liczbowe własne',
+{id:'ceny',nr:28,n:'Strategie cenowe',o:'Cena oparta na kosztach albo na wartości',z:'wykład 4; przykłady liczbowe własne',
 m:`<table><tr><th></th><th>Oparta na kosztach</th><th>Oparta na wartości</th></tr><tr><td>Jak liczysz</td><td>koszt + marża</td><td>ile produkt jest wart dla klienta</td></tr><tr><td>Zaleta</td><td>łatwo policzyć, gdy znasz koszty</td><td>możesz podnosić postrzeganą wartość i cenę</td></tr><tr><td>Wada</td><td>trudno policzyć przy nowościach, a zbyt niską cenę trudno potem podnieść</td><td>na slajdzie nie podano</td></tr><tr><td>Kiedy</td><td>znane koszty, typowa branża</td><td>usługi, produkty nowe i innowacyjne</td></tr></table>
 <p>Koszty. Kubek kosztuje 20 zł, marża doliczona do kosztu to 50%. Cena: 20 + 10 = <b>30 zł</b>. Marża może być standardowa dla branży albo ustalona przez ciebie.</p>
 <p>Wartość. Program kosztuje cię 50 zł miesięcznie, ale oszczędza klientowi 2 000 zł. Możesz wziąć 400 zł.</p>
@@ -303,7 +377,7 @@ q:[
 ['Jaka jest zaleta ceny opartej na kosztach?',['Łatwo ją policzyć','Pozwala dowolnie podnosić cenę','Zależy od emocji klienta','Nie wymaga znajomości kosztów'],'Pod warunkiem że koszty są znane.'],
 ['Firma dodaje nową funkcję i podnosi cenę, choć koszt prawie się nie zmienił. Jaka to strategia?',['Oparta na wartości','Oparta na kosztach','Oparta na prowizji','Oparta na licencji'],'Wzrosła wartość postrzegana przez klientów.'],
 ['Czyja ocena decyduje przy cenie opartej na wartości?',['Klienta','Księgowego','Dostawcy','Konkurenta'],'Liczy się wartość postrzegana przez klientów.']]},
-{id:'bmc',nr:23,n:'Business Model Canvas',o:'Dziewięć pól jednej kartki',z:'wykład 4; opisy pól i przykłady poza Starbucksem z ogólnej wiedzy',
+{id:'bmc',nr:29,n:'Business Model Canvas',o:'Dziewięć pól jednej kartki',z:'wykład 4; opisy pól i przykłady poza Starbucksem z ogólnej wiedzy',
 m:`<p>Szablon stworzył <b>Alex Osterwalder</b> w 2005 roku na bazie doktoratu, którego promotorem był <b>Yves Pigneur</b>.</p>
 <table><tr><th>Pole</th><th>Pytanie</th></tr><tr><td>1. Segmenty klientów</td><td>dla kogo?</td></tr><tr><td>2. Propozycja wartości</td><td>co im dajesz?</td></tr><tr><td>3. Kanały</td><td>jak do nich docierasz?</td></tr><tr><td>4. Relacje z klientami</td><td>jak utrzymujesz kontakt?</td></tr><tr><td>5. Strumienie przychodów</td><td>za co płacą?</td></tr><tr><td>6. Kluczowe zasoby</td><td>co musisz mieć?</td></tr><tr><td>7. Kluczowe działania</td><td>co musisz robić?</td></tr><tr><td>8. Kluczowi partnerzy</td><td>kto ci pomaga?</td></tr><tr><td>9. Struktura kosztów</td><td>na co wydajesz?</td></tr></table>
 <p>Układ: po prawej klient, po lewej zaplecze, w środku wartość, na dole pieniądze.</p>
@@ -318,7 +392,7 @@ q:[
 ['Czynsz, pensje i mąka. Które to pole?',['Struktura kosztów','Strumienie przychodów','Kluczowe zasoby','Kluczowi partnerzy'],'To wydatki potrzebne do działania.'],
 ['Co na wykładzie wpisano Starbucksowi jako strumień przychodów?',['Licencje','Darmowy internet','Rolników','Kawiarnie'],'Internet to relacje, rolnicy to partnerzy, a kawiarnie to kanał.'],
 ['Które pole jest w środku szablonu?',['Propozycja wartości','Segmenty klientów','Struktura kosztów','Kanały'],'Łączy zaplecze firmy z klientem.']]},
-{id:'lejek',nr:24,n:'Lejek sprzedażowy i leady',o:'Etapy, CPL i liczenie wstecz',z:'wykład 4 (schemat LeadSquared i kalkulatory); wyjaśnienia skrótów i zadania własne',
+{id:'lejek',nr:30,n:'Lejek sprzedażowy i leady',o:'Etapy, CPL i liczenie wstecz',z:'wykład 4 (schemat LeadSquared i kalkulatory); wyjaśnienia skrótów i zadania własne',
 m:`<p><b>Lead</b> to osoba, która zostawiła kontakt i może zostać klientem. Na każdym etapie lejka ludzi ubywa.</p>
 <table><tr><th>Etap</th><th>Kto odpowiada</th></tr><tr><td>1. świadomość (awareness)</td><td>marketing</td></tr><tr><td>2. pozyskanie kontaktu (lead capture)</td><td>marketing</td></tr><tr><td>3. prospekt</td><td>marketing</td></tr><tr><td>4. lead zakwalifikowany przez marketing (MQL)</td><td>marketing</td></tr><tr><td>5. lead zakwalifikowany przez sprzedaż (SQL)</td><td>sprzedaż</td></tr><tr><td>6. szansa sprzedaży</td><td>sprzedaż</td></tr><tr><td>7. klient</td><td>sprzedaż</td></tr></table>
 <h3>Cztery pytania</h3><p>Skąd weźmiesz klientów? Ile leadów pozyskasz miesięcznie? Jaki masz budżet? Jaki będzie <b>CPL</b>, czyli koszt pozyskania leada?</p>
@@ -333,7 +407,7 @@ q:[
 ['Co oznacza skrót CPL?',['Koszt pozyskania leada','Koszt pozyskania klienta','Liczbę kliknięć na stronie','Plan sprzedaży na lato'],'Cost per lead. Lead nie jest jeszcze klientem.'],
 ['Cel to 60 000 zł, a klient płaci średnio 3 000 zł. Ilu klientów potrzebujesz?',['20','18','200','2'],'60 000 : 3 000 = 20.'],
 ['Co jest na samej górze lejka?',['Świadomość','Klient','Szansa sprzedaży','Prospekt'],'Najpierw ktoś musi się dowiedzieć, że istniejesz.']]},
-{id:'bohaterowie',nr:25,n:'Wedel i Gołębiewski',o:'Motywacje, postawy, zachowania w praktyce',z:'dwa artykuły z My Company Polska omawiane na zajęciach (6/2020 i 8/2022); przypisanie do kategorii własne',
+{id:'bohaterowie',nr:31,n:'Wedel i Gołębiewski',o:'Motywacje, postawy, zachowania w praktyce',z:'dwa artykuły z My Company Polska omawiane na zajęciach (6/2020 i 8/2022); przypisanie do kategorii własne',
 m:`<p>Na zajęciach oba teksty analizuje się pytaniami o motywacje, postawy, zachowania, wsparcie i utrudnienia.</p>
 <table><tr><th></th><th>Jan Wedel</th><th>Tadeusz Gołębiewski</th></tr><tr><td>Branża</td><td>czekolada, trzecie pokolenie rodziny</td><td>ciastka TAGO, potem hotele</td></tr><tr><td>Motywacja</td><td>rozwój firmy według zachodnich wzorów</td><td>wyrwać się ze wsi, budować coraz większe rzeczy</td></tr><tr><td>Postawa</td><td>otwartość na nowości, troska o ludzi</td><td>pracowitość, upór i fantazja</td></tr><tr><td>Zachowania</td><td>kupno samolotu, automaty ze słodyczami, żłobek i stołówka</td><td>wafle z naprawionego pieca, hotele z parkami wodnymi</td></tr><tr><td>Wsparcie</td><td>moda na słodycze</td><td>ustawa Wilczka, popyt na konferencje w latach 90.</td></tr><tr><td>Utrudnienia</td><td>Wielki Kryzys, strajki, wojna, upaństwowienie w 1948 r.</td><td>PRL, spory z urzędami, krytyka estetyki</td></tr></table>
 <h3>Cztery zasady Wedla</h3><p>Inwestuj w nowoczesną produkcję. Stawiaj na jakość, a nie ilość. Dbaj o reklamę. Dbaj o pracowników. Dziś to ostatnie nazwalibyśmy społeczną odpowiedzialnością biznesu.</p>
