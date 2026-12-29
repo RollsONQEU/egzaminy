@@ -23,6 +23,7 @@ a span{display:block;font-size:15px;margin-top:3px}
 <body>
 <h1>Egzaminy</h1>
 <!-- Nowy przedmiot: skopiuj jeden odnośnik i dopisz jego pliki w sw.js -->
+<a href="./plan/index.html" style="--k:#1a222b"><b>Plan nauki</b><span id="pln">Dzień po dniu do 17.01, odhaczanie bloków</span></a>
 <a href="./wspolczesne/index.html" style="--k:#6b2438"><b>Współczesne koncepcje</b><span id="wsp">Materiał, pytania ABCD, próbny test</span></a>
 <a href="./metodologia/index.html" style="--k:#7d5c00"><b>Metodologia badań</b><span id="met">Materiał, pytania ABCD, egzamin ustny</span></a>
 <a href="./przedsiebiorczosc/index.html" style="--k:#4a3a6b"><b>Przedsiębiorczość</b><span id="prz">Materiał, pytania ABCD, próbny test</span></a>
@@ -32,6 +33,7 @@ a span{display:block;font-size:15px;margin-top:3px}
 <a href="https://rollsonqeu.github.io/angielski-c1/hiszpanski/" style="--k:#8a4a24"><b>Hiszpański A1</b><span>Słówka, czasowniki, tłumaczenie zdań</span></a>
 <a href="https://rollsonqeu.github.io/angielski-c1/" style="--k:#234a6b"><b>Angielski C1</b><span>Słownictwo biznesowe i testy</span></a>
 <script>
+try{const d=JSON.parse(localStorage.getItem('egz_plan_v1')||'{}').done||{};const n=Object.values(d).filter(Boolean).length;if(n)document.getElementById('pln').textContent='Odhaczone zadania: '+n}catch(e){}
 try{const t=(JSON.parse(localStorage.getItem('egz_stat_v1')||'{}').testy||[]).slice(-1)[0];if(t)document.getElementById('st').textContent='Ostatni próbny test: '+t.p+' z '+t.m+' pkt'}catch(e){}
 try{const t=(JSON.parse(localStorage.getItem('egz_wsp_v1')||'{}').testy||[]).slice(-1)[0];if(t)document.getElementById('wsp').textContent='Ostatni próbny test: '+t.p+' z '+t.m}catch(e){}
 try{const n=Object.values(JSON.parse(localStorage.getItem('egz_met_v1')||'{}').o||{}).filter(x=>x===1).length;if(n)document.getElementById('met').textContent='Pytania ustne, które umiesz: '+n}catch(e){}

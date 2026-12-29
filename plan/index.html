@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Plan nauki</title>
+<link rel="manifest" href="../manifest.json">
+<link rel="apple-touch-icon" href="../icon-192.png">
+<meta name="theme-color" content="#fbfbf9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Egzaminy">
+<style>
+:root{color-scheme:light;--papier:#fbfbf9;--karta:#fff;--tusz:#1a222b;--szary:#5b6470;--akcent:#1a222b;--akcent-tlo:#eef1f4;--linia:#e2dfe0;--dobrze:#166534;--dobrze-tlo:#f0fdf4;--egz:#6b2438;--egz-tlo:#fdf2f4}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--papier);color:var(--tusz);padding-bottom:calc(env(safe-area-inset-bottom) + 48px)}
+header{position:sticky;top:0;z-index:5;background:var(--papier);border-bottom:1px solid var(--linia);padding:calc(env(safe-area-inset-top) + 11px) 16px 11px;display:flex;justify-content:space-between;align-items:center}
+header a{color:var(--szary);text-decoration:none;font-size:14px;font-weight:600;padding:6px 0}
+header b{color:var(--akcent)}
+main{max-width:640px;margin:0 auto;padding:16px 14px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--akcent);outline-offset:2px}
+h2{font-size:22px;line-height:1.3;margin:2px 0 4px;letter-spacing:-.01em}
+h3{font-size:15px;color:var(--szary);margin:24px 0 8px}
+.opis{color:var(--szary);font-size:14.5px;margin-bottom:12px}
+.postep-box{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:13px 14px;margin-bottom:12px}
+.postep-nag{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:14.5px;font-weight:600;margin-bottom:8px;font-variant-numeric:tabular-nums}
+.postep-nag span{color:var(--szary);font-weight:600;font-size:13.5px}
+.postep{height:6px;background:var(--linia);border-radius:3px;overflow:hidden}
+.postep i{display:block;height:100%;background:var(--dobrze);transition:width .2s}
+.narzedzia{display:flex;gap:8px;margin-bottom:14px}
+.filtry{display:flex;background:var(--karta);border:1px solid var(--linia);border-radius:10px;padding:3px;flex:1;min-width:0}
+.filtry button{flex:1;border:0;background:none;border-radius:8px;padding:8px 6px;font-size:14px;font-weight:600;color:var(--szary)}
+.filtry button.akt{background:var(--akcent);color:#fff}
+.dzis-btn{flex:none;border:1px solid var(--linia);background:var(--karta);border-radius:10px;padding:8px 14px;font-size:14px;font-weight:600;color:var(--akcent)}
+.dzis-btn:active{background:var(--akcent-tlo)}
+.karta{background:var(--karta);border:1px solid var(--linia);border-radius:12px;overflow:hidden;margin-bottom:10px}
+.karta.dzis{border:2px solid var(--akcent)}
+.karta.cala{background:var(--dobrze-tlo);border-color:#bbf7d0}
+.dzien-nag{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--linia);background:#f7f6f2}
+.karta.cala .dzien-nag{background:#e7f8ec;border-bottom-color:#bbf7d0}
+.dzien-tyt{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-weight:700;font-size:15px}
+.badge{font-size:11px;font-weight:700;letter-spacing:.03em;padding:2px 6px;border-radius:6px;text-transform:uppercase}
+.badge-dzis{background:var(--akcent);color:#fff}
+.badge-egz{background:var(--egz-tlo);color:var(--egz);border:1px solid #f5cfd6}
+.stan{flex:none;font-size:13.5px;font-weight:700;color:var(--szary);font-variant-numeric:tabular-nums}
+.stan.ok{color:var(--dobrze)}
+.zad{display:flex;align-items:stretch;border-bottom:1px solid var(--linia)}
+.zad:last-child{border-bottom:0}
+.karta.cala .zad{border-bottom-color:#bbf7d0}
+.zad-chk{flex:1;min-width:0;min-height:46px;display:flex;align-items:flex-start;gap:10px;padding:11px 12px 11px 14px;border:0;background:none;text-align:left;font-size:15px;line-height:1.4}
+.zad-chk:active{background:var(--akcent-tlo)}
+.box{flex:none;width:20px;height:20px;margin-top:1px;border-radius:6px;border:1.8px solid #8a939e;background:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff}
+.zad.ok .box{background:var(--dobrze);border-color:var(--dobrze)}
+.zad.ok .zad-t{color:var(--szary);text-decoration:line-through}
+.zad-t{min-width:0;word-wrap:break-word}
+.zad-link{flex:none;display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:600;color:var(--akcent);text-decoration:none;border-left:1px solid var(--linia);white-space:nowrap}
+.zad-link:active{background:var(--akcent-tlo)}
+.karta.cala .zad-link{border-left-color:#bbf7d0}
+.termin{display:flex;flex-direction:column;gap:2px;padding:11px 14px;border-bottom:1px solid var(--linia)}
+.termin:last-child{border-bottom:0}
+.termin b{font-size:14.5px;color:var(--akcent)}
+.termin span{font-size:14.5px;color:var(--tusz)}
+.termin small{font-size:13px;color:var(--szary)}
+.zasady{padding:12px 14px 12px 30px;font-size:14.5px;line-height:1.5}
+.zasady li{margin-bottom:6px}
+.zasady li:last-child{margin-bottom:0}
+.pusto{background:var(--karta);border:1px solid var(--linia);border-radius:12px;padding:16px;text-align:center;color:var(--szary);font-size:14.5px}
+.reset-box{margin-top:26px;text-align:center}
+.reset-btn{border:1px solid var(--linia);background:var(--karta);color:var(--szary);border-radius:10px;padding:10px 16px;font-size:14px;font-weight:600}
+.reset-btn:active{background:var(--akcent-tlo)}
+</style>
+</head>
+<body>
+<header>
+  <a href="../index.html">← Egzaminy</a>
+  <b>Plan nauki</b>
+</header>
+<main id="m"></main>
+<script>
+const KLUCZ = 'egz_plan_v1';
+
+const START = [
+  { id: 's1', t: 'Otwórz stronę raz z internetem, aby zaktualizować pamięć offline' },
+  { id: 's2', t: 'Wyślij gotowy Diagram Ishikawy (termin 15.01, lepiej mieć z głowy)' },
+  { id: 's3', t: 'Potwierdź mailowo termin R (7.01 czy 13.01), Makro (celuj w 14.01) i zaliczenie Mediów' }
+];
+
+const TERMINY = [
+  ['czw 7.01, 11:45', 'Współczesne koncepcje', 'test końcowy'],
+  ['czw 7.01, 13:30', 'Metodologia badań', 'ustny zdalnie, 3 pytania'],
+  ['pt 8.01, 12:00', 'Przedsiębiorczość', 'test, próg 24/40'],
+  ['czw 7.01 albo śr 13.01', 'Statystyka: język R', 'do potwierdzenia'],
+  ['pon 11.01', 'Współczesne koncepcje', 'prezentacja projektu, 10 min'],
+  ['śr 13.01, 14:00', 'Hiszpański A1', 'egzamin z 3 semestrów'],
+  ['czw 14.01 (lub pon 11.01)', 'Makroekonomia', 'ustny, 2 z 38 pytań, 60% oceny'],
+  ['nd 17.01', 'Wylot', 'koniec sesji']
+];
+
+const DNI = [
+  {
+    data: '2026-12-29',
+    etykieta: 'wt 29.12',
+    zadania: [
+      { id: 'd29_1', t: 'R: tematy 1–2 (25 min)', link: '../r/index.html' },
+      { id: 'd29_2', t: 'Współczesne: tematy 1–8 (materiał + ABCD)', link: '../wspolczesne/index.html' },
+      { id: 'd29_3', t: 'Makro Ustny: pytania 1–4 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2026-12-30',
+    etykieta: 'śr 30.12',
+    zadania: [
+      { id: 'd30_1', t: 'R: tematy 3–4 (25 min)', link: '../r/index.html' },
+      { id: 'd30_2', t: 'Współczesne: tematy 9–17 (materiał + ABCD)', link: '../wspolczesne/index.html' },
+      { id: 'd30_3', t: 'Makro Ustny: pytania 5–8 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2026-12-31',
+    etykieta: 'czw 31.12 (Sylwester, lżej)',
+    zadania: [
+      { id: 'd31_1', t: 'R: tematy 5–6 (25 min)', link: '../r/index.html' },
+      { id: 'd31_2', t: 'Współczesne: tematy 18–26 (domknięcie zakresu)', link: '../wspolczesne/index.html' },
+      { id: 'd31_3', t: 'Makro Ustny: pytania 9–10 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-01',
+    etykieta: 'pt 1.01 (Nowy Rok, lżej)',
+    zadania: [
+      { id: 'd01_1', t: 'R: tematy 7–8 (25 min)', link: '../r/index.html' },
+      { id: 'd01_2', t: 'Współczesne: pierwszy Próbny test i powtórka błędów', link: '../wspolczesne/index.html' },
+      { id: 'd01_3', t: 'Makro Ustny: pytania 11–14 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-02',
+    etykieta: 'sob 2.01',
+    zadania: [
+      { id: 'd02_1', t: 'R: tematy 9–10 (25 min)', link: '../r/index.html' },
+      { id: 'd02_2', t: 'Metodologia: tematy 1–13 i pytania w zakładce Ustny na głos', link: '../metodologia/index.html' },
+      { id: 'd02_3', t: 'Makro Ustny: pytania 15–18 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-03',
+    etykieta: 'nd 3.01',
+    zadania: [
+      { id: 'd03_1', t: 'R: tematy 11–12 (25 min)', link: '../r/index.html' },
+      { id: 'd03_2', t: 'Metodologia: tematy 14–26 i pytania w zakładce Ustny na głos', link: '../metodologia/index.html' },
+      { id: 'd03_3', t: 'Makro Ustny: pytania 19–22 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-04',
+    etykieta: 'pon 4.01',
+    zadania: [
+      { id: 'd04_1', t: 'R: tematy 13–15 (domknięcie wszystkich 15 tematów)', link: '../r/index.html' },
+      { id: 'd04_2', t: 'Przedsiębiorczość: tematy 1–23 (materiał + ABCD)', link: '../przedsiebiorczosc/index.html' },
+      { id: 'd04_3', t: 'Makro Ustny: pytania 23–26 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-05',
+    etykieta: 'wt 5.01',
+    zadania: [
+      { id: 'd05_1', t: 'R: próbny test (20 pytań) i analiza błędów', link: '../r/index.html' },
+      { id: 'd05_2', t: 'Przedsiębiorczość: tematy 24–46 + 1–2 Próbne testy (cel 30/40+)', link: '../przedsiebiorczosc/index.html' },
+      { id: 'd05_3', t: 'Makro Ustny: pytania 27–30 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-06',
+    etykieta: 'śr 6.01 (przed kumulacją 7.01)',
+    zadania: [
+      { id: 'd06_1', t: 'Współczesne: Próbny test + wyczyszczenie błędów', link: '../wspolczesne/index.html' },
+      { id: 'd06_2', t: 'Metodologia: 3 losowania po 3 pytania ustne ze stoperem', link: '../metodologia/index.html' },
+      { id: 'd06_3', t: 'R: szybki próbny test (jeśli egzamin 7.01)', link: '../r/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-07',
+    etykieta: 'czw 7.01',
+    egz: 'EGZAMINY',
+    zadania: [
+      { id: 'd07_1', t: '11:45 Egzamin: Współczesne koncepcje', link: '../wspolczesne/index.html' },
+      { id: 'd07_2', t: '13:30 Egzamin ustny: Metodologia badań', link: '../metodologia/index.html' },
+      { id: 'd07_3', t: 'Wieczorem: Przedsiębiorczość — 2 Próbne testy + powtórka błędów', link: '../przedsiebiorczosc/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-08',
+    etykieta: 'pt 8.01',
+    egz: 'EGZAMIN',
+    zadania: [
+      { id: 'd08_1', t: '12:00 Egzamin: Przedsiębiorczość', link: '../przedsiebiorczosc/index.html' },
+      { id: 'd08_2', t: 'Wieczorem: Hiszpański — start powtórki słówek', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd08_3', t: 'Makro Ustny: pytania 31–34 na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-09',
+    etykieta: 'sob 9.01',
+    zadania: [
+      { id: 'd09_1', t: 'Hiszpański: słówka i tłumaczenia zdań', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd09_2', t: 'Współczesne: próba 10-minutowej prezentacji ze stoperem' },
+      { id: 'd09_3', t: 'Makro Ustny: pytania 35–38 (domknięcie wszystkich 38)', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-10',
+    etykieta: 'nd 10.01',
+    zadania: [
+      { id: 'd10_1', t: 'Hiszpański: tłumaczenia zdań i słabsze działy', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd10_2', t: 'Współczesne: druga próba prezentacji ze stoperem' },
+      { id: 'd10_3', t: 'Makro Ustny: 3 losowania po 2 pytania na głos', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-11',
+    etykieta: 'pon 11.01',
+    egz: 'PREZENTACJA',
+    zadania: [
+      { id: 'd11_1', t: 'Prezentacja projektu: Współczesne koncepcje (10 min)' },
+      { id: 'd11_2', t: 'Hiszpański: słówka i tłumaczenia', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd11_3', t: 'Makro Ustny: losowanie par pytań (+ R, jeśli egzamin 13.01)', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-12',
+    etykieta: 'wt 12.01',
+    zadania: [
+      { id: 'd12_1', t: 'Hiszpański: próbny test + słabsze słówka i zdania', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd12_2', t: 'R: ostatni próbny test (jeśli egzamin 13.01)', link: '../r/index.html' },
+      { id: 'd12_3', t: 'Makro Ustny: powtórka pytań oznaczonych Nie umiem / Częściowo', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-13',
+    etykieta: 'śr 13.01',
+    egz: 'EGZAMIN',
+    zadania: [
+      { id: 'd13_1', t: '14:00 Egzamin: Hiszpański A1 (+ R, jeśli ten termin)', link: 'https://rollsonqeu.github.io/angielski-c1/hiszpanski/', zew: 1 },
+      { id: 'd13_2', t: 'Wieczorem: Makro — ostatnie losowania po 2 pytania ze stoperem', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-14',
+    etykieta: 'czw 14.01',
+    egz: 'EGZAMIN',
+    zadania: [
+      { id: 'd14_1', t: 'Egzamin ustny: Makroekonomia (proponowany termin)', link: '../makro/index.html' }
+    ]
+  },
+  {
+    data: '2027-01-15',
+    etykieta: 'pt 15.01 – sob 16.01 (bufor)',
+    zadania: [
+      { id: 'd15_1', t: 'Zapas na ewentualne poślizgi i pakowanie przed wylotem 17.01' }
+    ]
+  }
+];
+
+let D = { done: {} };
+try {
+  const raw = JSON.parse(localStorage.getItem(KLUCZ) || '{}');
+  if (raw && typeof raw.done === 'object' && raw.done) D.done = raw.done;
+} catch (e) {}
+
+let filtr = 'wsz';
+const M = document.getElementById('m');
+
+function dzisiajISO() {
+  const d = new Date();
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return y + '-' + m + '-' + day;
+}
+
+function zapisz() {
+  try { localStorage.setItem(KLUCZ, JSON.stringify(D)); } catch (e) {}
+}
+
+function wszZad() {
+  const arr = [...START];
+  DNI.forEach(d => d.zadania.forEach(z => arr.push(z)));
+  return arr;
+}
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function htmlZad(z) {
+  const ok = !!D.done[z.id];
+  const link = z.link
+    ? `<a class="zad-link" href="${esc(z.link)}"${z.zew ? ' target="_blank" rel="noopener"' : ''}>Otwórz →</a>`
+    : '';
+  return `<div class="zad${ok ? ' ok' : ''}">` +
+    `<button type="button" class="zad-chk" data-id="${esc(z.id)}" aria-pressed="${ok ? 'true' : 'false'}">` +
+    `<span class="box" aria-hidden="true">${ok ? '✓' : ''}</span>` +
+    `<span class="zad-t">${esc(z.t)}</span></button>${link}</div>`;
+}
+
+function rys() {
+  const wsz = wszZad();
+  const ok = wsz.filter(z => D.done[z.id]).length;
+  const pct = wsz.length ? Math.round((ok / wsz.length) * 100) : 0;
+  const dzis = dzisiajISO();
+  const maDzis = DNI.some(d => d.data === dzis);
+
+  const startLista = filtr === 'todo' ? START.filter(z => !D.done[z.id]) : START;
+  const startDone = START.filter(z => D.done[z.id]).length;
+  const startHTML = startLista.length
+    ? `<div class="karta${startDone === START.length ? ' cala' : ''}">${startLista.map(htmlZad).join('')}</div>`
+    : `<div class="pusto">Wszystko z listy startowej odhaczone.</div>`;
+
+  let dniWidoczne = 0;
+  const dniHTML = DNI.map(d => {
+    const lista = filtr === 'todo' ? d.zadania.filter(z => !D.done[z.id]) : d.zadania;
+    if (!lista.length) return '';
+    dniWidoczne++;
+    const dDone = d.zadania.filter(z => D.done[z.id]).length;
+    const cala = dDone === d.zadania.length;
+    const jestDzis = d.data === dzis;
+    return `<div class="karta${jestDzis ? ' dzis' : ''}${cala ? ' cala' : ''}" id="dzien-${d.data}">` +
+      `<div class="dzien-nag">` +
+      `<div class="dzien-tyt"><span>${esc(d.etykieta)}</span>` +
+      `${jestDzis ? '<span class="badge badge-dzis">Dziś</span>' : ''}` +
+      `${d.egz ? `<span class="badge badge-egz">${esc(d.egz)}</span>` : ''}</div>` +
+      `<span class="stan${cala ? ' ok' : ''}">${dDone}/${d.zadania.length}</span></div>` +
+      `${lista.map(htmlZad).join('')}</div>`;
+  }).join('');
+
+  M.innerHTML =
+    `<h2>Plan nauki</h2>` +
+    `<p class="opis">Sesja zimowa do 17.01. Odhaczaj bloki, postęp zapisuje się w telefonie.</p>` +
+    `<div class="postep-box">` +
+    `<div class="postep-nag"><b>Ukończono ${ok} z ${wsz.length} zadań</b><span>${pct}%</span></div>` +
+    `<div class="postep"><i style="width:${pct}%"></i></div></div>` +
+    `<div class="narzedzia">` +
+    `<div class="filtry">` +
+    `<button type="button" data-f="wsz" class="${filtr === 'wsz' ? 'akt' : ''}">Wszystkie</button>` +
+    `<button type="button" data-f="todo" class="${filtr === 'todo' ? 'akt' : ''}">Do zrobienia</button>` +
+    `</div>` +
+    `<button type="button" class="dzis-btn" id="btn-dzis">${maDzis ? 'Dziś' : 'Start'}</button>` +
+    `</div>` +
+    `<h3>Na start</h3>${startHTML}` +
+    `<h3>Terminy</h3>` +
+    `<div class="karta">${TERMINY.map(([kiedy, co, det]) =>
+      `<div class="termin"><b>${esc(kiedy)}</b><span>${esc(co)}</span><small>${esc(det)}</small></div>`
+    ).join('')}</div>` +
+    `<h3>Zasady w aplikacji</h3>` +
+    `<div class="karta"><ul class="zasady">` +
+    `<li>Zostaw sekcje „Z poprzednich lat” na koniec — najpierw tegoroczny materiał na 80%+.</li>` +
+    `<li>Przedmioty testowe (Współczesne, Przedsiębiorczość, R): temat po temacie (materiał i ABCD), potem Próbny test i Powtórka błędów.</li>` +
+    `<li>Przedmioty ustne (Metodologia, Makro): 70% czasu w zakładce Ustny, odpowiadaj na głos przed odsłonięciem wzoru.</li>` +
+    `<li>Gdy dzień się posypie: ratujesz tylko najbliższy egzamin i język R.</li>` +
+    `</ul></div>` +
+    `<h3>Plan dzień po dniu</h3>` +
+    `${dniWidoczne ? dniHTML : '<div class="pusto">Wszystkie zadania z planu są odhaczone.</div>'}` +
+    `<div class="reset-box"><button type="button" class="reset-btn" id="btn-reset">Wyzeruj postęp planu</button></div>`;
+
+  M.querySelectorAll('.zad-chk').forEach(b => {
+    b.onclick = () => {
+      const id = b.dataset.id;
+      if (D.done[id]) delete D.done[id];
+      else D.done[id] = 1;
+      zapisz();
+      const y = window.scrollY;
+      rys();
+      window.scrollTo(0, y);
+    };
+  });
+
+  M.querySelectorAll('[data-f]').forEach(b => {
+    b.onclick = () => {
+      filtr = b.dataset.f;
+      rys();
+    };
+  });
+
+  const btnDzis = document.getElementById('btn-dzis');
+  if (btnDzis) {
+    btnDzis.onclick = () => {
+      const el = document.getElementById('dzien-' + dzis) || M.querySelector('[id^="dzien-"]');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+  }
+
+  const btnReset = document.getElementById('btn-reset');
+  if (btnReset) {
+    btnReset.onclick = () => {
+      if (!Object.keys(D.done).length) return;
+      if (confirm('Wyzerować wszystkie odhaczone zadania w planie?')) {
+        D = { done: {} };
+        zapisz();
+        rys();
+      }
+    };
+  }
+}
+
+rys();
+</script>
+</body>
+</html>
